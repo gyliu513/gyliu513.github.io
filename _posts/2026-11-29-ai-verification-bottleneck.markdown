@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "AI Writes Code 10× Faster. Why Doesn't Your Team Ship 10× Faster?"
-date:   2026-11-29 10:00:00 -0500
+date:   2026-11-29 08:00:00 -0500
 categories: jekyll update
 tags:
   - ai-engineering
