@@ -155,7 +155,7 @@ invariants:                     # things that must always be true
 
 A human can read and approve that in a minute. Each line under `invariants` becomes an automated test. For example, the "never charge twice" rule is checked by a *property-based test*: instead of a handful of hand-picked examples, the testing tool invents 10,000 random sequences of successes, timeouts and errors, and checks that no customer is ever charged twice for the same payment. (The full spec and test are in the [appendix](#a1-the-full-spec-and-property-test).)
 
-One warning: this only pays off if the spec is **much shorter than the code**. If your spec is as long as the implementation, you've just moved the bottleneck into a different document. AI can draft specs, but a named human owns each one. For more on this way of working, see [Code is Cheap, Show Me the Markdown](code-is-cheap-show-me-the-markdown.md).
+One warning: this only pays off if the spec is **much shorter than the code**. If your spec is as long as the implementation, you've just moved the bottleneck into a different document. AI can draft specs, but a named human owns each one. For more on this way of working, see [Code is Cheap, Show Me the Markdown]({% post_url 2025-11-09-code-cheap-markdown %}).
 
 **What you can try this week:**
 
