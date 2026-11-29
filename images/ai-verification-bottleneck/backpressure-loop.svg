@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360"><style>text{font-family:"Red Hat Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style><rect width="980" height="360" rx="12" fill="#111c44"/>
+  <defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#aab4d6"/></marker><marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#f7e463"/></marker></defs>
+  <g font-size="13.5" fill="#e9edf9" text-anchor="middle">
+   <rect x="20" y="130" width="120" height="70" rx="8" fill="#16234f" stroke="#2a3870"/><text x="80" y="160">Work intake</text><text x="80" y="180" fill="#aab4d6">tickets, asks</text>
+   <rect x="170" y="130" width="140" height="70" rx="8" fill="#0f3540" stroke="#4fc1c6"/><text x="240" y="160" font-weight="700">Admission</text><text x="240" y="180" fill="#aab4d6">criteria defined?</text>
+   <rect x="340" y="130" width="150" height="70" rx="8" fill="#0f3540" stroke="#4fc1c6"/><text x="415" y="160" font-weight="700">AI generation</text><text x="415" y="180" fill="#aab4d6">rate + WIP limited</text>
+   <rect x="520" y="130" width="130" height="70" rx="8" fill="#16234f" stroke="#2a3870"/><text x="585" y="160">Verification</text><text x="585" y="180" fill="#aab4d6">automated</text>
+   <rect x="680" y="118" width="140" height="94" rx="8" fill="#16234f" stroke="#2a3870"/><text x="750" y="142">Review queue</text>
+   <rect x="700" y="154" width="100" height="14" rx="3" fill="#2a3870"/><rect x="700" y="154" width="72" height="14" rx="3" fill="#f7e463"/><text x="750" y="194" fill="#aab4d6" font-size="12.5">depth vs. limit</text>
+   <rect x="850" y="130" width="110" height="70" rx="8" fill="#16234f" stroke="#2a3870"/><text x="905" y="160">Production</text><text x="905" y="180" fill="#aab4d6">telemetry</text>
+  </g>
+  <g stroke="#aab4d6" stroke-width="1.6" marker-end="url(#ar3)"><path d="M140,165H168"/><path d="M310,165H338"/><path d="M490,165H518"/><path d="M650,165H678"/><path d="M820,165H848"/></g>
+  <path d="M240,130 V96 H140 V128" fill="none" stroke="#aab4d6" stroke-dasharray="4 4" stroke-width="1.4" marker-end="url(#ar3)"/>
+  <text x="190" y="88" fill="#aab4d6" font-size="12.5" text-anchor="middle">rejected: no acceptance criteria</text>
+  <g fill="none" stroke="#f7e463" stroke-width="2" marker-end="url(#ar4)">
+   <path d="M750,118 V50 H415 V128"/>
+   <path d="M585,200 V262 H440 V202"/>
+   <path d="M905,200 V320 H240 V202"/>
+  </g>
+  <g fill="#f7e463" font-size="13" font-weight="700" text-anchor="middle">
+   <text x="582" y="40">queue depth → rate limit (backpressure)</text>
+   <text x="512" y="282">rework or defect rate high → circuit breaker opens</text>
+   <text x="572" y="342">incidents → new spec cases and tests (feedback loop)</text>
+  </g>
+ </svg>
