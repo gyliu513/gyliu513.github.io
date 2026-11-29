@@ -9,5 +9,5 @@ permalink: /about/
   - [Github](https://github.com/gyliu513)
   - [Linkedin](https://www.linkedin.com/in/guangya-liu-18100710/)
   - [Medium](https://medium.com/@gyliu513)
-- IBM
-- Software Engineer
+- JPMorgan Chase
+- Executive Director, AI Infrastructure
