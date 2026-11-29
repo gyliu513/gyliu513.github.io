@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 312" width="980" height="312"><style>text{font-family:"Red Hat Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style><rect width="980" height="312" rx="12" fill="#111c44"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#aab4d6"/></marker></defs>
+  <text x="20" y="34" fill="#aab4d6" font-size="15" font-weight="700">Today</text>
+  <g font-size="14" fill="#e9edf9">
+   <rect x="20" y="48" width="170" height="60" rx="8" fill="#16234f" stroke="#2a3870"/><text x="105" y="83" text-anchor="middle">Natural-language ask</text>
+   <rect x="230" y="48" width="170" height="60" rx="8" fill="#16234f" stroke="#2a3870"/><text x="315" y="83" text-anchor="middle">AI writes lots of code</text>
+   <rect x="440" y="48" width="300" height="60" rx="8" fill="#4a1a1a" stroke="#e8452c" stroke-width="2"/><text x="590" y="75" text-anchor="middle" font-weight="700">Human reads every line</text><text x="590" y="96" text-anchor="middle" fill="#f3b3a6" font-size="13">understands, verifies, owns it (the bottleneck)</text>
+   <rect x="780" y="48" width="170" height="60" rx="8" fill="#16234f" stroke="#2a3870"/><text x="865" y="83" text-anchor="middle">Ship</text>
+  </g>
+  <g stroke="#aab4d6" stroke-width="1.6" marker-end="url(#ar)"><path d="M190,78H228"/><path d="M400,78H438"/><path d="M740,78H778"/></g>
+  <text x="20" y="168" fill="#4fc1c6" font-size="15" font-weight="700">Target</text>
+  <g font-size="13.5" fill="#e9edf9">
+   <rect x="20" y="182" width="140" height="74" rx="8" fill="#0f3540" stroke="#4fc1c6"/><text x="90" y="212" text-anchor="middle" font-weight="700">Human: intent</text><text x="90" y="232" text-anchor="middle" fill="#aab4d6">constraints, criteria</text>
+   <rect x="180" y="182" width="130" height="74" rx="8" fill="#16234f" stroke="#2a3870"/><text x="245" y="212" text-anchor="middle">Executable</text><text x="245" y="232" text-anchor="middle">specification</text>
+   <rect x="330" y="182" width="120" height="74" rx="8" fill="#16234f" stroke="#2a3870"/><text x="390" y="212" text-anchor="middle">AI implements</text><text x="390" y="232" text-anchor="middle" fill="#aab4d6">agent A</text>
+   <rect x="470" y="182" width="140" height="74" rx="8" fill="#16234f" stroke="#2a3870"/><text x="540" y="212" text-anchor="middle">Independent</text><text x="540" y="232" text-anchor="middle">verification</text>
+   <rect x="630" y="182" width="130" height="74" rx="8" fill="#16234f" stroke="#2a3870"/><text x="695" y="212" text-anchor="middle">Evidence</text><text x="695" y="232" text-anchor="middle">packet</text>
+   <rect x="780" y="182" width="170" height="74" rx="8" fill="#0f3540" stroke="#4fc1c6"/><text x="865" y="212" text-anchor="middle" font-weight="700">Human: decisions</text><text x="865" y="232" text-anchor="middle" fill="#aab4d6">and exceptions only</text>
+  </g>
+  <g stroke="#aab4d6" stroke-width="1.6" marker-end="url(#ar)"><path d="M160,219H178"/><path d="M310,219H328"/><path d="M450,219H468"/><path d="M610,219H628"/><path d="M760,219H778"/></g>
+  <path d="M540,256 C540,282 390,282 390,258" fill="none" stroke="#f7e463" stroke-dasharray="5 4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="465" y="300" text-anchor="middle" fill="#f7e463" font-size="13">fail → regenerate, no human needed</text>
+ </svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" width="980" height="300"><style>text{font-family:"Red Hat Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style><rect width="980" height="300" rx="12" fill="#111c44"/>
+  <g font-size="14" fill="#e9edf9">
+   <rect x="30" y="200" width="210" height="70" fill="#16234f" stroke="#2a3870"/><text x="45" y="228" font-weight="700">L0 · Suggest</text><text x="45" y="250" fill="#aab4d6" font-size="13">AI drafts, human writes</text>
+   <rect x="260" y="150" width="210" height="120" fill="#1e3a8a" opacity=".9" stroke="#3b4fd8"/><text x="275" y="178" font-weight="700">L1 · Full review</text><text x="275" y="200" fill="#d5dcf3" font-size="13">AI opens PR, human</text><text x="275" y="218" fill="#d5dcf3" font-size="13">reviews all of it</text>
+   <rect x="490" y="100" width="210" height="170" fill="#13525a" stroke="#4fc1c6"/><text x="505" y="128" font-weight="700">L2 · Sampled review</text><text x="505" y="150" fill="#d5dcf3" font-size="13">evidence packet always,</text><text x="505" y="168" fill="#d5dcf3" font-size="13">human reviews ~1 in 5</text>
+   <rect x="720" y="50" width="230" height="220" fill="#5c5a14" stroke="#f7e463"/><text x="735" y="78" font-weight="700">L3 · Auto-merge</text><text x="735" y="100" fill="#f3efc0" font-size="13">guarded by flags, canary,</text><text x="735" y="118" fill="#f3efc0" font-size="13">SLO auto-rollback</text>
+  </g>
+  <g fill="#4fc1c6" font-size="13" font-weight="700"><text x="270" y="40">Promote: e.g. at least 100 clean changes in a row (300 for L3), 0 escapes,</text><text x="270" y="58">verifier catch rate at least 90% on seeded bugs</text></g>
+  <path d="M150,195 C200,110 560,60 712,62" fill="none" stroke="#4fc1c6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="30" y="292" fill="#e8452c" font-size="13" font-weight="700">Demote one level automatically on any escaped defect or incident in the category.</text>
+ </svg>
