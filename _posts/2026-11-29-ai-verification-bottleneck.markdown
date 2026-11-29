@@ -11,8 +11,6 @@ tags:
   - opentelemetry
 ---
 
-> 中文版：[AI 写代码快了 10 倍，为什么你的团队交付没有快 10 倍？](https://github.com/gyliu513/blog-incubation/blob/main/ai-verification-bottleneck-zh.md)
-
 It's Friday afternoon. With your AI coding assistant, you opened twelve pull requests this week. Your teammates had time to review three. The other nine are sitting in the queue, and so are the dozens your teammates opened. Monday's standup will be about "unblocking reviews" again. Your manager has read that AI makes engineers ten times more productive and is wondering why the release calendar hasn't moved.
 
 If that sounds familiar, nobody on your team is doing anything wrong. You've hit a structural limit, and once you can see it, you can manage it.
