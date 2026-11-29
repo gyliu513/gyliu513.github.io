@@ -51,8 +51,6 @@ A few words come up again and again. Here is what each one means in this post:
 Here is how one practitioner described it:
 
 > AI has made coding more than ten times faster, but human verification has not been freed up, and companies still expect ten times the output. The bottleneck used to be production; it is moving to acceptance.
->
-> *AI 在编码效能上提升了十倍不止，但是人的验收效率并没有得到解放，而公司依然会按照十倍的效能来要求产研……过去研发的瓶颈在生产端，现在逐渐转移到了验收端。*
 
 Shipping one change costs effort in four places:
 
