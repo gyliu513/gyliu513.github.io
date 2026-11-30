@@ -17,7 +17,7 @@ tags:
 
 1. Background: what the KV cache is and why it matters
 2. Architecture: the layers of a KV cache system
-3. How it works: prefix fingerprints, cache-aware routing, and P/D disaggregation
+3. How it works: prefix fingerprints, cache-aware routing, when cache locality should lose to load, and P/D disaggregation
 4. Use cases
 5. Benefits and costs
 6. Enabling KV-cache-aware routing in llm-d (example)
@@ -157,11 +157,28 @@ Some engineering details:
 - **Events get lost**: an engine restart or network interruption can leave the index out of sync with reality. llm-d can replay missed events through a replay port, or rebuild from the instance's full current cache state through a snapshot port (snapshots are currently experimental).
 - **Multiple router replicas**: the router itself must be highly available. Putting the global index in shared storage such as Redis lets several router replicas see the same index.
 
-### 3.3 The KV cache in P/D disaggregation
+### 3.3 When cache locality should lose to free capacity
+
+Step 4 says the score has to include load, but not *where* the cache should lose. Take one long prompt and two replicas. The **warm** replica already holds the prompt's prefix but has requests queued; the **cold** replica holds nothing but is idle. Hold the prompt and model fixed, vary only the warm replica's queue, and compare time to first token (TTFT):
+
+![Figure 10 When cache locality should lose to free capacity](/images/kv-cache-explained/10-cache-vs-queue.svg)
+
+- **The rule**: the warm replica wins only while its extra queue wait is shorter than the prefill time the cache hit saves. In the figure the hit saves about 400 ms of prefill, so once the warm replica is more than about 400 ms further back in the queue, the cold replica gives the faster first token, even with a 100% hit.
+- **The tier matters**: a hit that must first be loaded from CPU memory or storage (section 2.2) saves less, so the crossover moves left. In the figure, a CPU-tier hit that takes 100 ms to load crosses over at about 300 ms.
+- **The prefix length matters**: a longer shared prefix saves more prefill, so the crossover moves right and the cache can tolerate a longer queue.
+
+llm-d expresses this trade-off in two ways:
+
+- **Weighted sum of scores** (the configuration in section 6): `prefix-cache-scorer` is combined with load scorers such as `queue-scorer` (waiting-queue depth) or `kv-cache-utilization-scorer`. The crossover is not computed in milliseconds; it is set implicitly by the scorer weights, so the weights have to be tuned against real traffic.
+- **Latency-based scoring**: `latency-scorer` ranks instances by predicted TTFT and time per output token (TPOT) against a latency target (SLO), which frames the decision in the same units as Figure 10.
+
+*Thanks to Tim Urista for suggesting this case in a comment on the Medium version of this post.*
+
+### 3.4 The KV cache in P/D disaggregation
 
 Prefill is compute-bound and Decode is memory-bandwidth-bound, so running both on the same instance makes them interfere: one long prompt's Prefill slows down every request decoding on that instance. **Prefill/Decode (P/D) disaggregation** runs the two phases on different nodes, and the KV cache is the data handed over between them:
 
-![Figure 10 P/D disaggregation](/images/kv-cache-explained/10-pd-disaggregation.svg)
+![Figure 11 P/D disaggregation](/images/kv-cache-explained/11-pd-disaggregation.svg)
 
 - The Prefill node computes the full KV cache and sends it to the Decode node over a fast network such as RDMA or NVLink (for example with the NIXL library).
 - The transfer size is prefix length times per-token KV size, so long prompts carry a real network cost.
@@ -173,7 +190,7 @@ Prefill is compute-bound and Decode is memory-bandwidth-bound, so running both o
 
 The benefit of KV cache reuse comes from **long prefixes shared across requests**:
 
-![Figure 11 Use cases](/images/kv-cache-explained/11-use-cases.svg)
+![Figure 12 Use cases](/images/kv-cache-explained/12-use-cases.svg)
 
 | Use case | Shared prefix | Notes |
 |---|---|---|
@@ -192,7 +209,7 @@ A general prompt design rule follows from this: **put stable content first and c
 
 ## 5. Benefits and costs
 
-![Figure 12 Benefits (illustrative)](/images/kv-cache-explained/12-benefits.svg)
+![Figure 13 Benefits (illustrative)](/images/kv-cache-explained/13-benefits.svg)
 
 **Benefits:**
 
@@ -203,7 +220,7 @@ A general prompt design rule follows from this: **put stable content first and c
 
 **Costs and caveats:**
 
-- **Cache affinity and load balance must be traded off**: weighting the cache too heavily creates hot spots; weighting load too heavily lowers the hit rate. Tune the scoring weights to real traffic.
+- **Cache affinity and load balance must be traded off**: weighting the cache too heavily creates hot spots; weighting load too heavily lowers the hit rate. Section 3.3 shows where the crossover lies. Tune the scoring weights to real traffic.
 - **Precise mode adds operational work**: engines must enable KV events, the router must reach every instance's event port, and events far outnumber requests.
 - **The index lags reality**: speculative indexing, event replay, and snapshot recovery are needed as safeguards.
 - **Multi-tenant isolation**: by default, identical prefixes from different tenants share KV. To isolate them, add a cache salt to requests so the same content produces different keys per tenant.
@@ -277,5 +294,7 @@ For SGLang, set `engineType` to `sglang` in `kvEventsConfig`. See each plugin's 
   - Precise Prefix Cache Producer: [`pkg/epp/framework/plugins/requesthandling/dataproducer/preciseprefixcache/README.md`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/requesthandling/dataproducer/preciseprefixcache/README.md)
   - Approximate Prefix Cache Producer: [`pkg/epp/framework/plugins/requesthandling/dataproducer/approximateprefix/README.md`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/requesthandling/dataproducer/approximateprefix/README.md)
   - Prefix Cache Scorer: [`pkg/epp/framework/plugins/scheduling/scorer/prefix/README.md`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/scorer/prefix/README.md)
+  - Queue Depth Scorer: [`pkg/epp/framework/plugins/scheduling/scorer/queuedepth/README.md`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/scorer/queuedepth/README.md)
+  - Latency Scorer: [`pkg/epp/framework/plugins/scheduling/scorer/latency/README.md`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/scorer/latency/README.md)
   - Non-Kubernetes deployment (file discovery): [`docs/discovery.md`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/docs/discovery.md)
 - llm-d-kv-cache (file system offloading backend and more): https://github.com/llm-d/llm-d-kv-cache

@@ -3,7 +3,7 @@
     <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker>
   </defs>
   <rect width="960" height="600" fill="#ffffff"/>
-  <text xml:space="preserve" x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Figure 12  The benefits (illustration)</text>
+  <text xml:space="preserve" x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Figure 13  The benefits (illustration)</text>
   <text x="480" y="62" text-anchor="middle" font-size="14" fill="#4b5563">Left: what makes up the time to first token (TTFT) of one long-prompt request. Right: the effect on the whole service.</text>
 
   <!-- LEFT -->

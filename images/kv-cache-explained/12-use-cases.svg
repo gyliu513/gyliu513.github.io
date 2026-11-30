@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 716" width="960" height="716" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
   <rect width="960" height="716" fill="#ffffff"/>
-  <text xml:space="preserve" x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Figure 11  Who benefits most: requests that share a long prefix</text>
+  <text xml:space="preserve" x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Figure 12  Who benefits most: requests that share a long prefix</text>
   <text x="480" y="62" text-anchor="middle" font-size="14" fill="#4b5563">In each card, the 3 bars show the prompt structure of 3 requests, in token order from left to right</text>
 
   <!-- Card 1: multi-turn -->
