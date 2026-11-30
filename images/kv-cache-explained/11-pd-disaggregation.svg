@@ -6,7 +6,7 @@
     <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
   </defs>
   <rect width="960" height="714" fill="#ffffff"/>
-  <text xml:space="preserve" x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Figure 10  P/D disaggregation: moving the KV Cache between nodes</text>
+  <text xml:space="preserve" x="480" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Figure 11  P/D disaggregation: moving the KV Cache between nodes</text>
   <text x="480" y="62" text-anchor="middle" font-size="13" fill="#4b5563">Prefill (processes the prompt) and Decode (generates token by token) run on different nodes; the router decides each request's path</text>
 
   <!-- request + router -->
