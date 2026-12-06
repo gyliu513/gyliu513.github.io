@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="fcoutcomes-d-c2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="fcoutcomes-s-1b1f2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker><marker id="fcoutcomes-s-c2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 3: How a request can leave flow control, and what the client sees</text>
+<rect x="40" y="80" width="170" height="76" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="125.0" y="113.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Arrive</text>
+<text x="125.0" y="133.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">classify by FlowKey</text>
+<rect x="320" y="80" width="220" height="76" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="430.0" y="113.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Queued</text>
+<text x="430.0" y="133.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">waits while gate is shut</text>
+<rect x="620" y="80" width="200" height="76" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="720.0" y="113.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Dispatched</text>
+<text x="720.0" y="133.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">handed to scheduler</text>
+<rect x="890" y="80" width="180" height="76" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="980.0" y="122.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Sent to model server</text>
+<path d="M210,118 L320,118" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#fcoutcomes-s-1b1f2a)"/>
+<text x="265" y="106" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">capacity check</text>
+<path d="M540,118 L620,118" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#fcoutcomes-s-1b1f2a)"/>
+<path d="M820,118 L890,118" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#fcoutcomes-s-1b1f2a)"/>
+<text x="1060" y="216" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">value of the x-llm-d-request-dropped-reason header</text>
+<rect x="40" y="230" width="1030" height="42" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="257" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">over global / band / flow limit</text>
+<text x="560" y="257" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" text-anchor="start" font-weight="bold">429</text>
+<text x="620" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">rejected-saturated  /  rejected-flow-limit</text>
+<rect x="40" y="282" width="1030" height="42" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="309" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">queued longer than TTL</text>
+<text x="560" y="309" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" text-anchor="start" font-weight="bold">429</text>
+<text x="620" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">rejected-ttl-expired</text>
+<rect x="40" y="334" width="1030" height="42" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="361" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">pool has no endpoints</text>
+<text x="560" y="361" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" text-anchor="start" font-weight="bold">503</text>
+<text x="620" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">rejected-no-endpoints</text>
+<rect x="40" y="386" width="1030" height="42" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="413" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">client disconnected</text>
+<text x="560" y="413" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" text-anchor="start" font-weight="bold">503</text>
+<text x="620" y="413" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">rejected-context-cancelled</text>
+<rect x="40" y="438" width="1030" height="42" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="465" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">EPP graceful shutdown</text>
+<text x="560" y="465" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" text-anchor="start" font-weight="bold">503</text>
+<text x="620" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">rejected-shutting-down</text>
+<rect x="40" y="490" width="1030" height="42" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="517" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">evicted for higher priority (priority &lt; 0 only)</text>
+<text x="560" y="517" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" text-anchor="start" font-weight="bold">429</text>
+<text x="620" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">evicted</text>
+<path d="M125,156 L125,230" fill="none" stroke="#c2362f" stroke-width="2" marker-end="url(#fcoutcomes-s-c2362f)"/>
+<path d="M430,156 L430,230" fill="none" stroke="#c2362f" stroke-width="2" marker-end="url(#fcoutcomes-s-c2362f)"/>
+<path d="M720,156 L720,190 L1086,190 L1086,511 L1072,511" fill="none" stroke="#c2362f" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcoutcomes-d-c2362f)"/>
+<text x="60" y="570" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">If the EPP itself is unreachable none of this applies: FailOpen bypasses it, FailClose fails the request</text>
+</svg>

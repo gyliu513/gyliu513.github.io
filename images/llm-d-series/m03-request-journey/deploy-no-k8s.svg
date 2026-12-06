@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+<marker id="m03nok-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m03nok-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m03nok-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m03nok-pur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m03nok-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m03nok-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="50" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: Running the same components without Kubernetes</text>
+<text x="40" y="78" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Per guides/no-kubernetes-deployment: processes or containers on hosts, the EPP reads its endpoints from a file</text>
+<rect x="30" y="220" width="150" height="80" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="105.0" y="266" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="middle">Client</text>
+<rect x="215" y="110" width="500" height="460" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="235" y="134" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="bold" text-anchor="start">Host A: router node</text>
+<rect x="235" y="148" width="460" height="112" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="465.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Envoy (listener :8081)</text>
+<text x="465.0" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">ext_proc → 127.0.0.1:9002</text>
+<text x="465.0" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">ORIGINAL_DST on x-gateway-destination-endpoint</text>
+<rect x="235" y="300" width="460" height="112" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="465.0" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP (binary or container)</text>
+<text x="465.0" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">--config-file=/etc/epp/config.yaml</text>
+<text x="465.0" y="378" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">gRPC :9002 · health :9003 · metrics :9090</text>
+<rect x="235" y="448" width="215" height="104" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="342.5" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7a4cc2" font-weight="bold" text-anchor="middle">endpoints.yaml</text>
+<text x="342.5" y="502" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">file-discovery</text>
+<text x="342.5" y="524" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">watchFile: true, hot reload</text>
+<rect x="475" y="448" width="220" height="104" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="585.0" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">Slurm / Ray / script</text>
+<text x="585.0" y="502" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">after starting workers,</text>
+<text x="585.0" y="524" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">rewrite the file atomically</text>
+<rect x="770" y="148" width="400" height="90" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="970.0" y="182" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">Host B: vLLM :8000</text>
+<text x="970.0" y="208" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">docker run / systemd</text>
+<rect x="770" y="268" width="400" height="90" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="970.0" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">Host C: vLLM :8000</text>
+<text x="970.0" y="328" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">address must be a literal IPv4</text>
+<rect x="770" y="388" width="310" height="110" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="925.0" y="418" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">With P/D</text>
+<text x="925.0" y="444" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">set llm-d.ai/role in labels</text>
+<text x="925.0" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">run pd-sidecar on decode</text>
+<rect x="770" y="620" width="400" height="112" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="970.0" y="650" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">Prometheus</text>
+<text x="970.0" y="676" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">static_configs: EPP :9090</text>
+<text x="970.0" y="698" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">plus each vLLM /metrics</text>
+<rect x="30" y="610" width="650" height="140" rx="12" fill="#fde8e6" stroke="#c2362f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="50" y="640" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" font-weight="bold" text-anchor="start">Not available without K8s</text>
+<text x="50" y="668" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">· InferenceObjective-driven priority (flow control)</text>
+<text x="50" y="692" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">· InferenceModelRewrite model renaming</text>
+<text x="50" y="716" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">· PodMonitor discovery; KEDA / HPA autoscaling</text>
+<line x1="182" y1="250" x2="231" y2="205" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03nok-arr)"/>
+<line x1="697" y1="185" x2="766" y2="185" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03nok-arr)"/>
+<path d="M697,230 L735,230 L735,305 L766,305" fill="none" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03nok-arr)"/>
+<line x1="465" y1="262" x2="465" y2="296" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03nok-arr)" marker-start="url(#m03nok-arr)"/>
+<text x="475" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">ext_proc</text>
+<line x1="342" y1="446" x2="342" y2="416" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03nok-ctl)"/>
+<text x="352" y="436" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">watch</text>
+<line x1="473" y1="500" x2="454" y2="500" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03nok-amb)"/>
+<text x="463" y="490" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b26a00" font-weight="normal" text-anchor="middle">mv</text>
+<path d="M697,360 L745,360 L745,330 L766,330" fill="none" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03nok-ctl)"/>
+<text x="704" y="380" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">scrape /metrics</text>
+<path d="M700,572 L700,676 L766,676" fill="none" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03nok-ctl)"/>
+<text x="710" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">EPP :9090</text>
+<line x1="1125" y1="360" x2="1125" y2="616" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03nok-ctl)"/>
+<text x="1117" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end">/metrics</text>
+<line x1="40" y1="776" x2="82" y2="776" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03nok-arr)"/>
+<text x="98" y="781" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Request path</text>
+<line x1="225.36" y1="776" x2="267.36" y2="776" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03nok-ctl)"/>
+<text x="283.36" y="781" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Control, discovery, metrics</text>
+</svg>

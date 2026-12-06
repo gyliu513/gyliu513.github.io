@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="504" viewBox="0 0 1180 504">
+<defs>
+<marker id="t09d-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t09d-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t09d-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t09d-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t09d-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: Same duties, who does them with and without K8s</text>
+<rect x="40" y="80" width="252" height="44" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="56" y="109" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">Duty</text>
+<rect x="300" y="80" width="412" height="44" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="316" y="109" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">On K8s</text>
+<rect x="720" y="80" width="412" height="44" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="736" y="109" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">Without K8s</text>
+<rect x="652" y="91" width="44" height="22" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/><text x="674" y="107" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="40" y="136" width="252" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="56" y="167" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Group membership, rank</text>
+<rect x="300" y="136" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="316" y="167" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">LWS injects LWS_WORKER_INDEX etc.</text>
+<rect x="720" y="136" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="736" y="167" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">launcher passes --data-parallel-start-rank</text>
+<rect x="40" y="194" width="252" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="56" y="225" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Rendezvous address</text>
+<rect x="300" y="194" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="316" y="225" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">LWS_LEADER_ADDRESS + headless Service</text>
+<rect x="720" y="194" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="736" y="225" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">fixed IP / hostname in the flags</text>
+<rect x="40" y="252" width="252" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="56" y="283" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Schedule, place together</text>
+<rect x="300" y="252" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="316" y="283" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Kueue TAS, exclusive-topology</text>
+<rect x="720" y="252" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="736" y="283" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Slurm allocation, hand-picked hosts</text>
+<rect x="40" y="310" width="252" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="56" y="341" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Restart as a group</text>
+<rect x="300" y="310" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="316" y="341" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">RecreateGroupOnPodRestart</text>
+<rect x="720" y="310" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="736" y="341" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Slurm job / Ray / your own supervisor</text>
+<rect x="40" y="368" width="252" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="56" y="399" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Update roles in lockstep</text>
+<rect x="300" y="368" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="316" y="399" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">DisaggregatedSet revision</text>
+<rect x="720" y="368" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="736" y="399" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">your release process</text>
+<rect x="40" y="426" width="252" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="56" y="457" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Router endpoint discovery</text>
+<rect x="300" y="426" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="316" y="457" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">InferencePool selector</text>
+<rect x="720" y="426" width="412" height="50" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="736" y="457" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">endpoints.yaml for EPP file-discovery</text>
+</svg>

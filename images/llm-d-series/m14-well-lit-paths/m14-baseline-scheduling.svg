@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="560" viewBox="0 0 1180 560"><defs><marker id="m14f4-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m14f4-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m14f4-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m14f4-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m14f4-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker></defs><rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: Optimized Baseline scheduling: filter, then score</text>
+<text x="36" y="74" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">The four plugins in router/optimized-baseline.values.yaml, all with built-in defaults</text>
+<rect x="36" y="220" width="150" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="111.0" y="248.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Request</text>
+<text x="111.0" y="273.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">prompt + model</text>
+<rect x="224" y="104" width="340" height="300" rx="14" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="394" y="132" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="bold" text-anchor="middle">Data producers (per-endpoint attributes)</text>
+<rect x="244" y="152" width="300" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="394" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">approx-prefix-cache-producer</text>
+<text x="394" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">estimates cached prefix per endpoint</text>
+<rect x="244" y="276" width="300" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="394" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">inflight-load-producer</text>
+<text x="394" y="346" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">counts in-flight tokens per endpoint</text>
+<polyline points="188,255 220,255" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f4-blue)"/>
+<rect x="600" y="104" width="330" height="140" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="765" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">prefix-cache-affinity-filter</text>
+<text x="765" y="176" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">keeps only sticky endpoints (high hit)</text>
+<text x="765" y="204" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="middle">opens the gate when they run hot</text>
+<rect x="600" y="270" width="330" height="110" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="765" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">token-load-scorer</text>
+<text x="765" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">fewer in-flight tokens, higher score</text>
+<polyline points="566,175 596,175" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f4-gray)"/>
+<polyline points="566,325 596,325" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f4-gray)"/>
+<polyline points="765,246 765,266" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f4-blue)"/>
+<rect x="966" y="270" width="180" height="110" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1056.0" y="318.76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Chosen endpoint</text>
+<text x="1056.0" y="342.76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">sent back to Envoy</text>
+<polyline points="932,325 962,325" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f4-blue)"/>
+<rect x="966" y="410" width="54" height="50" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="993" y="441" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">A</text>
+<rect x="1028" y="410" width="54" height="50" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1055" y="441" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">B</text>
+<rect x="1090" y="410" width="54" height="50" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1117" y="441" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">C</text>
+<polyline points="1056,382 1056,406" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-end="url(#m14f4-teal)"/>
+<rect x="36" y="480" width="1108" height="46" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="590" y="509" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="middle">peakPrefillThroughput defaults to 15928, calibrated for Qwen3-32B / H100 / TP=2; re-measure on other hardware</text>
+</svg>

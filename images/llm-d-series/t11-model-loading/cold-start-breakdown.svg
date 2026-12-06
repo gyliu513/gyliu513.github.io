@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+<defs>
+<marker id="t11a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t11a-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t11a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t11a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t11a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t11a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: Where a cold start spends its time</text>
+<text x="36" y="78" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Qwen3-32B on vLLM, 1×H100, GKE image streaming on; node provisioning excluded. Data from the llm-d pod-snapshot benchmark</text>
+<text x="60" y="128" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Cold start: pod scheduled → serving</text>
+<rect x="60.0" y="145" width="14.4" height="56" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<rect x="74.4" y="145" width="256.0" height="56" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="202.38" y="179" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">Start + imports</text>
+<rect x="330.4" y="145" width="311.0" height="56" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="485.88" y="179" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Download weights</text>
+<rect x="641.4" y="145" width="156.2" height="56" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="719.5200000000001" y="179" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Load to HBM</text>
+<rect x="797.6" y="145" width="228.2" height="56" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="911.7600000000001" y="179" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Engine init</text>
+<rect x="1025.9" y="145" width="32.4" height="56" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="1068.2800000000002" y="179" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">277 s</text>
+<text x="202.38" y="223" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">71 s</text>
+<text x="485.88" y="223" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">≈86 s</text>
+<text x="719.5200000000001" y="223" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">43 s</text>
+<text x="911.7600000000001" y="223" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">63 s</text>
+<line x1="67.2" y1="201" x2="67.2" y2="235" stroke="#5b6475" stroke-width="1.5"/>
+<text x="73.2" y="245" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Image pull 4 s</text>
+<line x1="1042.1" y1="145" x2="1042.1" y2="135" stroke="#c2362f" stroke-width="1.5"/>
+<text x="1042.0800000000002" y="129" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="end">CUDA graphs 9 s</text>
+<text x="60" y="299" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Restore from a pod snapshot (same model, same hardware)</text>
+<rect x="60.0" y="316" width="21.6" height="56" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<rect x="81.6" y="316" width="28.8" height="56" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="110.4" y="316" width="14.4" height="56" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="134.8" y="350" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">18 s: pull and start 6 s, stream-restore from GCS 8 s, wake to Ready 4 s</text>
+<rect x="60" y="420" width="22" height="18" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="92" y="434" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Image and process: container start, Python / CUDA imports</text>
+<rect x="600" y="420" width="22" height="18" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="632" y="434" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Network and storage: download 61 GiB from Hugging Face</text>
+<rect x="60" y="450" width="22" height="18" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="92" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">GPU side: read safetensors into HBM</text>
+<rect x="600" y="450" width="22" height="18" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="632" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Engine init: memory profiling, KV cache alloc, compile, warmup</text>
+<rect x="60" y="480" width="22" height="18" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="92" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">CUDA graph capture</text>
+<text x="60" y="535" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Download ≈86 s is 130 s model loading minus 43 s disk read; engine init 63 s is 72 s minus 9 s of CUDA graphs.</text>
+</svg>

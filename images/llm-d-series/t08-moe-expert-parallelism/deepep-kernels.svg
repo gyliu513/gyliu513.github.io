@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t08dep-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker><marker id="t08dep-as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1b1f2a"/></marker><marker id="t08dep-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t08dep-gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#0f8a77"/></marker><marker id="t08dep-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9730d"/></marker><marker id="t08dep-os" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#d9730d"/></marker><marker id="t08dep-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t08dep-bs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2f4fd8"/></marker><marker id="t08dep-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t08dep-ts" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#0f8a77"/></marker><marker id="t08dep-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t08dep-ps" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#7a4cc2"/></marker><marker id="t08dep-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t08dep-rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: DeepEP's two kernel families: high-throughput (normal) and low-latency</text>
+<rect x="30" y="66" width="560" height="390" rx="12" fill="#ffffff" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="310" y="94" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">High-throughput: NVLink + RDMA forwarding</text>
+<rect x="50" y="140" width="240" height="150" rx="10" fill="#fafbfc" stroke="#5b6475" stroke-width="1.6"/>
+<text x="170" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node A</text>
+<rect x="62" y="174" width="216" height="104" rx="8" fill="none" stroke="#7a4cc2" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="170" y="270" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7a4cc2" font-weight="normal" text-anchor="middle">NVLink domain</text>
+<rect x="74" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="94" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G0</text>
+<rect x="124" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="144" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G1</text>
+<rect x="174" y="184" width="40" height="28" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.8"/>
+<text x="194" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G2</text>
+<rect x="224" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="244" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G3</text>
+<rect x="74" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="94" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G4</text>
+<rect x="124" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="144" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G5</text>
+<rect x="174" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="194" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G6</text>
+<rect x="224" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="244" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G7</text>
+<rect x="350" y="140" width="240" height="150" rx="10" fill="#fafbfc" stroke="#5b6475" stroke-width="1.6"/>
+<text x="470" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node B</text>
+<rect x="362" y="174" width="216" height="104" rx="8" fill="none" stroke="#7a4cc2" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="470" y="270" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7a4cc2" font-weight="normal" text-anchor="middle">NVLink domain</text>
+<rect x="374" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="394" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G0</text>
+<rect x="424" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="444" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G1</text>
+<rect x="474" y="184" width="40" height="28" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.8"/>
+<text x="494" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G2</text>
+<rect x="524" y="184" width="40" height="28" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.8"/>
+<text x="544" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G3</text>
+<rect x="374" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="394" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G4</text>
+<rect x="424" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="444" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G5</text>
+<rect x="474" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="494" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G6</text>
+<rect x="524" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="544" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G7</text>
+<polyline points="202,184 202,126 494,126 494,182" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#t08dep-b)"/>
+<polyline points="514,198 522,198" fill="none" stroke="#7a4cc2" stroke-width="2.4" marker-end="url(#t08dep-p)"/>
+<text x="320" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#2f4fd8" font-weight="normal" text-anchor="middle">RDMA (IB / RoCE)</text>
+<text x="50" y="326" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">• Cross node to the same-index GPU, then NVLink</text>
+<text x="50" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">• Exploits the NVLink vs RDMA bandwidth gap</text>
+<text x="50" y="378" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">• Big batches: training, prefill; SM count is tunable</text>
+<text x="50" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="start">• vLLM: --all2all-backend deepep_high_throughput</text>
+<rect x="610" y="66" width="560" height="390" rx="12" fill="#ffffff" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="890" y="94" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Low-latency: direct, pure RDMA</text>
+<rect x="630" y="140" width="240" height="150" rx="10" fill="#fafbfc" stroke="#5b6475" stroke-width="1.6"/>
+<text x="750" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node A</text>
+<rect x="642" y="174" width="216" height="104" rx="8" fill="none" stroke="#7a4cc2" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="750" y="270" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7a4cc2" font-weight="normal" text-anchor="middle">NVLink domain</text>
+<rect x="654" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="674" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G0</text>
+<rect x="704" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="724" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G1</text>
+<rect x="754" y="184" width="40" height="28" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.8"/>
+<text x="774" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G2</text>
+<rect x="804" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="824" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G3</text>
+<rect x="654" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="674" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G4</text>
+<rect x="704" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="724" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G5</text>
+<rect x="754" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="774" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G6</text>
+<rect x="804" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="824" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G7</text>
+<rect x="930" y="140" width="240" height="150" rx="10" fill="#fafbfc" stroke="#5b6475" stroke-width="1.6"/>
+<text x="1050" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node B</text>
+<rect x="942" y="174" width="216" height="104" rx="8" fill="none" stroke="#7a4cc2" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="1050" y="270" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7a4cc2" font-weight="normal" text-anchor="middle">NVLink domain</text>
+<rect x="954" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="974" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G0</text>
+<rect x="1004" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="1024" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G1</text>
+<rect x="1054" y="184" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="1074" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G2</text>
+<rect x="1104" y="184" width="40" height="28" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.8"/>
+<text x="1124" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G3</text>
+<rect x="954" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="974" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G4</text>
+<rect x="1004" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="1024" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G5</text>
+<rect x="1054" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="1074" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G6</text>
+<rect x="1104" y="220" width="40" height="28" rx="5" fill="#ffffff" stroke="#5b6475" stroke-width="1"/>
+<text x="1124" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">G7</text>
+<polyline points="782,184 782,126 1124,126 1124,182" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#t08dep-b)"/>
+<text x="900" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#2f4fd8" font-weight="normal" text-anchor="middle">RDMA (IB / RoCE)</text>
+<text x="630" y="326" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">• Every GPU writes straight to the target GPU</text>
+<text x="630" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">• Few tokens per batch (decode), latency matters</text>
+<text x="630" y="378" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">• Hook-based overlap: no SMs held while data moves</text>
+<text x="630" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="start">• vLLM: --all2all-backend deepep_low_latency</text>
+<rect x="30" y="474" width="1140" height="66" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.6"/>
+<text x="48" y="500" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">DeepEP V2 merges both APIs into one EPBuffer on the NCCL Gin backend (V2.5 drops V1 and the NVSHMEM dependency).</text>
+<text x="48" y="526" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="normal" text-anchor="start">vLLM exposes it as --all2all-backend deepep_v2; the default llm-d wide-ep guide uses it for both prefill and decode.</text>
+</svg>

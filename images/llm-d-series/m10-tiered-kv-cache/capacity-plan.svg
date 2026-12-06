@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" width="1160" height="640">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m10c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m10c-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: Capacity planning in five steps (Qwen3-32B, TP=2, 2 × H100)</text>
+<circle cx="70" cy="122" r="22" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="70" y="129" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#0f8a77" text-anchor="middle" font-weight="bold">1</text>
+<rect x="110" y="80" width="1010" height="84" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="130" y="114" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="start" font-weight="bold">KV per token</text>
+<text x="130" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">2 × 64 layers × 8 heads × 128 × 2 B = 256 KiB</text>
+<line x1="700" y1="94" x2="700" y2="150" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="720" y="129" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">from the model config or the startup log</text>
+<line x1="70" y1="146" x2="70" y2="184" stroke="#5b6475" stroke-width="2" marker-end="url(#m10c-a)"/>
+<circle cx="70" cy="230" r="22" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="70" y="237" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#0f8a77" text-anchor="middle" font-weight="bold">2</text>
+<rect x="110" y="188" width="1010" height="84" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="130" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="start" font-weight="bold">KV in HBM</text>
+<text x="130" y="252" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">~79 GiB, ~0.32M tokens per instance</text>
+<line x1="700" y1="202" x2="700" y2="258" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="720" y="237" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">grows faster than linearly with TP</text>
+<line x1="70" y1="254" x2="70" y2="292" stroke="#5b6475" stroke-width="2" marker-end="url(#m10c-a)"/>
+<circle cx="70" cy="338" r="22" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="70" y="345" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#7a4cc2" text-anchor="middle" font-weight="bold">3</text>
+<rect x="110" y="296" width="1010" height="84" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="130" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#7a4cc2" text-anchor="start" font-weight="bold">CPU tier</text>
+<text x="130" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">cpu_bytes_to_use = 300 GiB (~3.8x HBM)</text>
+<line x1="700" y1="310" x2="700" y2="366" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="720" y="345" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">≥ 2x HBM; memory request 360Gi, limit 400Gi</text>
+<line x1="70" y1="362" x2="70" y2="400" stroke="#5b6475" stroke-width="2" marker-end="url(#m10c-a)"/>
+<circle cx="70" cy="446" r="22" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="70" y="453" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#2f4fd8" text-anchor="middle" font-weight="bold">4</text>
+<rect x="110" y="404" width="1010" height="84" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="130" y="438" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" text-anchor="start" font-weight="bold">Router capacity</text>
+<text x="130" y="468" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">300 GiB / (64 × 256 KiB) = 19200</text>
+<line x1="700" y1="418" x2="700" y2="474" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="720" y="453" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">lruCapacityPerServer; podCacheSize if precise</text>
+<line x1="70" y1="470" x2="70" y2="508" stroke="#5b6475" stroke-width="2" marker-end="url(#m10c-a)"/>
+<circle cx="70" cy="554" r="22" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="70" y="561" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#b26a00" text-anchor="middle" font-weight="bold">5</text>
+<rect x="110" y="512" width="1010" height="84" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="130" y="546" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#b26a00" text-anchor="start" font-weight="bold">Does the working set fit</text>
+<text x="130" y="576" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">200 sessions × 32K tokens = 6.4M tokens ≈ 1.53 TiB</text>
+<line x1="700" y1="526" x2="700" y2="582" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="720" y="561" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">&gt; 3.1M in 2 instances' HBM+CPU: add fs</text>
+</svg>

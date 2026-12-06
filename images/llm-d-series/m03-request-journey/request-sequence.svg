@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1124" viewBox="0 0 1200 1124">
+<defs>
+<marker id="m03seq-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m03seq-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m03seq-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m03seq-pur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m03seq-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m03seq-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="50" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: The full sequence of one request (aggregated serving)</text>
+<text x="40" y="78" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Numbers match the steps in section 3; the IPP only appears with several models or pools</text>
+<rect x="25.0" y="100" width="120" height="62" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="85" y="137" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="middle">Client</text>
+<rect x="165.0" y="100" width="170" height="62" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="250" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Proxy</text>
+<text x="250" y="147" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5b6475" font-weight="normal" text-anchor="middle">Envoy or another L7</text>
+<rect x="355.0" y="100" width="110" height="62" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="410" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">IPP</text>
+<text x="410" y="147" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5b6475" font-weight="normal" text-anchor="middle">optional</text>
+<rect x="545.0" y="100" width="150" height="62" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="620" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="620" y="147" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5b6475" font-weight="normal" text-anchor="middle">llm-d-router</text>
+<rect x="750.0" y="100" width="240" height="62" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="870" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">EPP internal state</text>
+<text x="870" y="147" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5b6475" font-weight="normal" text-anchor="middle">data layer, KV index, predictor</text>
+<rect x="1010.0" y="100" width="170" height="62" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1095" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Model server</text>
+<text x="1095" y="147" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5b6475" font-weight="normal" text-anchor="middle">vLLM / SGLang</text>
+<line x1="85" y1="162" x2="85" y2="1010" stroke="#c3c9d4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="250" y1="162" x2="250" y2="1010" stroke="#c3c9d4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="410" y1="162" x2="410" y2="1010" stroke="#c3c9d4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="620" y1="162" x2="620" y2="1010" stroke="#c3c9d4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="870" y1="162" x2="870" y2="1010" stroke="#c3c9d4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="1095" y1="162" x2="1095" y2="1010" stroke="#c3c9d4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="89" y1="196" x2="244" y2="196" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="167.5" y="188" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">HTTP request</text>
+<circle cx="67" cy="196" r="12" fill="#1b1f2a"/>
+<text x="67" y="200.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+<line x1="254" y1="240" x2="404" y2="240" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="330.0" y="232" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">ext_proc (optional)</text>
+<circle cx="232" cy="240" r="12" fill="#1b1f2a"/>
+<text x="232" y="244.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+<line x1="406" y1="284" x2="256" y2="284" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="330.0" y="276" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">picks model / pool</text>
+<line x1="254" y1="328" x2="614" y2="328" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="475.0" y="320" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">ext_proc: headers + body</text>
+<circle cx="232" cy="328" r="12" fill="#1b1f2a"/>
+<text x="232" y="332.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text>
+<rect x="470.0" y="355" width="300" height="30" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="630" y="375" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Parser: build InferenceRequest</text>
+<circle cx="470.0" cy="370" r="12" fill="#1b1f2a"/>
+<text x="470.0" y="374.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text>
+<rect x="470.0" y="399" width="300" height="30" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="630" y="419" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Flow control: queue while saturated</text>
+<circle cx="470.0" cy="414" r="12" fill="#1b1f2a"/>
+<text x="470.0" y="418.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text>
+<line x1="624" y1="460" x2="864" y2="460" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="745.0" y="452" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">read attributes, prefix hits</text>
+<circle cx="602" cy="460" r="12" fill="#1b1f2a"/>
+<text x="602" y="464.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">6</text>
+<line x1="866" y1="504" x2="626" y2="504" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="757.0" y="496" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">PrefixCacheMatchInfo, TTFT / TPOT</text>
+<rect x="470.0" y="531" width="300" height="30" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="630" y="551" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Schedule: filter → score → pick</text>
+<circle cx="470.0" cy="546" r="12" fill="#1b1f2a"/>
+<text x="470.0" y="550.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">7</text>
+<rect x="470.0" y="575" width="300" height="30" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="630" y="595" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">PreRequest: in-flight count +1</text>
+<line x1="616" y1="636" x2="256" y2="636" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="475.0" y="628" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">x-gateway-destination-endpoint</text>
+<circle cx="638" cy="636" r="12" fill="#1b1f2a"/>
+<text x="638" y="640.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">8</text>
+<line x1="254" y1="680" x2="1089" y2="680" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="732.5" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">forward the original request to the chosen pod</text>
+<circle cx="232" cy="680" r="12" fill="#1b1f2a"/>
+<text x="232" y="684.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">9</text>
+<line x1="1091" y1="724" x2="256" y2="724" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m03seq-teal)"/>
+<text x="732.5" y="716" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">stream tokens back</text>
+<circle cx="1113" cy="724" r="12" fill="#1b1f2a"/>
+<text x="1113" y="728.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">10</text>
+<line x1="254" y1="768" x2="614" y2="768" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m03seq-teal)"/>
+<text x="475.0" y="760" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">ext_proc: response headers / body chunks</text>
+<circle cx="232" cy="768" r="12" fill="#1b1f2a"/>
+<text x="232" y="772.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">11</text>
+<rect x="455.0" y="795" width="330" height="30" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="630" y="815" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Response plugins: count -1, usage, metrics</text>
+<line x1="246" y1="856" x2="91" y2="856" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m03seq-teal)"/>
+<text x="167.5" y="848" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">stream to the client</text>
+<circle cx="268" cy="856" r="12" fill="#1b1f2a"/>
+<text x="268" y="860.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ffffff" font-weight="bold" text-anchor="middle">12</text>
+<rect x="20" y="896" width="1160" height="168" rx="10" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1"/>
+<text x="36" y="916" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="bold" text-anchor="start">Background, asynchronous to the request</text>
+<line x1="1091" y1="958" x2="876" y2="958" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03seq-ctl)"/>
+<text x="856" y="962" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="end">scrape /metrics (queue, KV usage)</text>
+<line x1="1091" y1="1002" x2="876" y2="1002" stroke="#7a4cc2" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03seq-pur)"/>
+<text x="856" y="1006" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="end">KV events (ZMQ) for the precise prefix index</text>
+<text x="40" y="1046" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Endpoint discovery: watch InferencePool and pods on K8s, read endpoints.yaml elsewhere (not via the model server)</text>
+<line x1="40" y1="1098" x2="82" y2="1098" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03seq-arr)"/>
+<text x="98" y="1103" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Request and routing decision</text>
+<line x1="341.84000000000003" y1="1098" x2="383.84000000000003" y2="1098" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m03seq-teal)"/>
+<text x="399.84000000000003" y="1103" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Response token stream</text>
+<line x1="592.72" y1="1098" x2="634.72" y2="1098" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03seq-ctl)"/>
+<text x="650.72" y="1103" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Background metrics and events</text>
+</svg>

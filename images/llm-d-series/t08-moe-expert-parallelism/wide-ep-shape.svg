@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t08wide-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker><marker id="t08wide-as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1b1f2a"/></marker><marker id="t08wide-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t08wide-gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#0f8a77"/></marker><marker id="t08wide-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9730d"/></marker><marker id="t08wide-os" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#d9730d"/></marker><marker id="t08wide-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t08wide-bs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2f4fd8"/></marker><marker id="t08wide-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t08wide-ts" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#0f8a77"/></marker><marker id="t08wide-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t08wide-ps" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#7a4cc2"/></marker><marker id="t08wide-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t08wide-rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: the default llm-d wide-ep guide (DeepSeek-R1-0528 on 32 H200 GPUs)</text>
+<rect x="30" y="72" width="150" height="56" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.6"/>
+<text x="105" y="106" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Client</text>
+<polyline points="180,100 238,100" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t08wide-b)"/>
+<rect x="240" y="72" width="170" height="56" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.6"/>
+<text x="325" y="106" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Envoy proxy</text>
+<polyline points="410,100 468,100" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t08wide-b)"/>
+<rect x="470" y="66" width="300" height="68" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="620" y="94" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">llm-d Router (EPP)</text>
+<text x="620" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">picks a prefill rank + a decode rank</text>
+<rect x="30" y="170" width="520" height="420" rx="12" fill="#fbfefd" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="46" y="196" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="start">Prefill: DP16/EP, 2 nodes</text>
+<text x="46" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">one LeaderWorkerSet group</text>
+<rect x="494" y="182" width="40" height="20" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="514" y="197" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="46" y="280" width="488" height="82" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="60" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Pod 1 (leader): ranks 0-7, ports 8000-8007</text>
+<rect x="60" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="85" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r0</text>
+<rect x="118" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="143" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r1</text>
+<rect x="176" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="201" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r2</text>
+<rect x="234" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="259" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r3</text>
+<rect x="292" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="317" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r4</text>
+<rect x="350" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="375" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r5</text>
+<rect x="408" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="433" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r6</text>
+<rect x="466" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="491" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r7</text>
+<rect x="46" y="408" width="488" height="82" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="60" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Pod 2 (worker): ranks 8-15, ports 8000-8007</text>
+<rect x="60" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="85" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r8</text>
+<rect x="118" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="143" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r9</text>
+<rect x="176" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="201" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r10</text>
+<rect x="234" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="259" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r11</text>
+<rect x="292" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="317" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r12</text>
+<rect x="350" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="375" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r13</text>
+<rect x="408" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="433" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r14</text>
+<rect x="466" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="491" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r15</text>
+<polyline points="150,364 150,406" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-start="url(#t08wide-ts)" marker-end="url(#t08wide-t)"/>
+<text x="166" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="start">dispatch / combine: DeepEP over RDMA</text>
+<text x="46" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">--enable-expert-parallel  --tensor-parallel-size 1</text>
+<text x="46" y="533" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">--data-parallel-size 16  --all2all-backend deepep_v2</text>
+<text x="46" y="550" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">kv_role: kv_producer</text>
+<rect x="650" y="170" width="520" height="420" rx="12" fill="#fbfefd" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="666" y="196" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="start">Decode: DP16/EP, 2 nodes</text>
+<text x="666" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">one LeaderWorkerSet group</text>
+<rect x="1114" y="182" width="40" height="20" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="1134" y="197" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="666" y="236" width="488" height="34" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.6"/>
+<text x="910" y="259" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">routing sidecar: listens on 8000-8007</text>
+<rect x="666" y="280" width="488" height="82" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="680" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Pod 1 (leader): ranks 0-7, vLLM ports 8200-8207</text>
+<rect x="680" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="705" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r0</text>
+<rect x="738" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="763" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r1</text>
+<rect x="796" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="821" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r2</text>
+<rect x="854" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="879" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r3</text>
+<rect x="912" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="937" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r4</text>
+<rect x="970" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="995" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r5</text>
+<rect x="1028" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="1053" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r6</text>
+<rect x="1086" y="314" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="1111" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r7</text>
+<rect x="666" y="408" width="488" height="82" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="680" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Pod 2 (worker): ranks 8-15, vLLM ports 8200-8207</text>
+<rect x="680" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="705" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r8</text>
+<rect x="738" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="763" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r9</text>
+<rect x="796" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="821" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r10</text>
+<rect x="854" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="879" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r11</text>
+<rect x="912" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="937" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r12</text>
+<rect x="970" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="995" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r13</text>
+<rect x="1028" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="1053" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r14</text>
+<rect x="1086" y="442" width="50" height="36" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="1111" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0f8a77" font-weight="normal" text-anchor="middle">r15</text>
+<polyline points="770,364 770,406" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-start="url(#t08wide-ts)" marker-end="url(#t08wide-t)"/>
+<text x="786" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="start">dispatch / combine: DeepEP over RDMA</text>
+<text x="666" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">--enable-expert-parallel  --tensor-parallel-size 1</text>
+<text x="666" y="533" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">--data-parallel-size 16  --all2all-backend deepep_v2</text>
+<text x="666" y="550" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">kv_role: kv_consumer</text>
+<polyline points="770,100 900,100 900,234" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t08wide-b)"/>
+<polyline points="666,253 552,253" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t08wide-b)"/>
+<text x="600" y="244" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#2f4fd8" font-weight="normal" text-anchor="middle">prefill</text>
+<text x="600" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#2f4fd8" font-weight="normal" text-anchor="middle">first</text>
+<polyline points="550,420 648,420" fill="none" stroke="#7a4cc2" stroke-width="3" marker-end="url(#t08wide-p)"/>
+<rect x="30" y="606" width="1140" height="66" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.6"/>
+<text x="48" y="632" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="start">KV cache: NIXL over RDMA (prefill produces, decode pulls)</text>
+<text x="48" y="656" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="normal" text-anchor="start">Both roles are managed as one DisaggregatedSet</text>
+<text x="599" y="410" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="middle">KV</text>
+</svg>

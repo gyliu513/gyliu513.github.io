@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs>
+<marker id="m02e-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m02e-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m02e-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m02e-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m02e-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: The three pillars of well-lit paths and the maturity ladder</text>
+<rect x="40" y="76" width="320" height="290" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#2f4fd8" font-weight="bold" text-anchor="start">Foundations</text>
+<text x="340" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="end">one capability</text>
+<rect x="60" y="126" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="72" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">optimized-baseline</text>
+<rect x="60" y="166" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="72" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">precise-prefix-cache-routing</text>
+<rect x="60" y="206" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="72" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">tiered-prefix-cache</text>
+<rect x="60" y="246" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="72" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">pd-disaggregation</text>
+<rect x="60" y="286" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="72" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">wide-ep</text>
+<text x="60" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="start">targets Tier 1 to 3</text>
+<rect x="390" y="76" width="320" height="290" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="410" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#0f8a77" font-weight="bold" text-anchor="start">Models</text>
+<text x="690" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="end">full recipe</text>
+<rect x="410" y="126" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="422" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">DeepSeek-V4 on GB200</text>
+<rect x="410" y="166" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="422" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">GLM-5.2 on H200</text>
+<rect x="410" y="206" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="422" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Kimi-K3.1-Pro on GB300</text>
+<rect x="410" y="246" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="422" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Qwen3.5-397B on TPU 7x</text>
+<text x="410" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="start">targets Tier 4 to 5</text>
+<rect x="740" y="76" width="320" height="290" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="760" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#b26a00" font-weight="bold" text-anchor="start">Operations</text>
+<text x="1040" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="end">day 2</text>
+<rect x="760" y="126" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="772" y="147" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">workload-autoscaling</text>
+<rect x="760" y="166" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="772" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">flow-control</text>
+<rect x="760" y="206" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="772" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">multi-model-routing</text>
+<rect x="760" y="246" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="772" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">batch-serving</text>
+<rect x="760" y="286" width="280" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.2"/>
+<text x="772" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">rollouts</text>
+<text x="760" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">may be docs only</text>
+<text x="40" y="408" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Maturity ladder (strict and cumulative, no skipping)</text>
+<rect x="40" y="516" width="160" height="74" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="54" y="542" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Tier 0</text>
+<text x="54" y="562" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Planned</text>
+<text x="54" y="582" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">proposal</text>
+<rect x="212" y="498" width="160" height="92" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="226" y="524" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Tier 1</text>
+<text x="226" y="544" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Experimental</text>
+<text x="226" y="564" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">docs only</text>
+<rect x="384" y="480" width="160" height="110" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="398" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Tier 2</text>
+<text x="398" y="526" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Deployable</text>
+<text x="398" y="546" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">installs</text>
+<rect x="556" y="462" width="160" height="128" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="570" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Tier 3</text>
+<text x="570" y="508" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Validated</text>
+<text x="570" y="528" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">nightly e2e</text>
+<rect x="728" y="444" width="160" height="146" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="742" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">Tier 4</text>
+<text x="742" y="490" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Benchmarked</text>
+<text x="742" y="510" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">sane numbers</text>
+<rect x="900" y="426" width="160" height="164" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="914" y="452" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">Tier 5</text>
+<text x="914" y="472" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="start">Proven</text>
+<text x="914" y="492" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">blog shows win</text>
+</svg>

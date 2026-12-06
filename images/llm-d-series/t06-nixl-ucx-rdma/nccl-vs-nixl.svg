@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="f4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="f4-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="f4-ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="f4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="f4-at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="f4-am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="44" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: NCCL collectives versus NIXL point-to-point transfers</text>
+<rect x="24" y="66" width="540" height="470" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<rect x="596" y="66" width="540" height="470" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="294" y="98" font-size="18" fill="#0f8a77" text-anchor="middle" font-weight="bold">NCCL: collectives (e.g. all-reduce)</text>
+<text x="866" y="98" font-size="18" fill="#7a4cc2" text-anchor="middle" font-weight="bold">NIXL: point-to-point, one-sided, async</text>
+<line x1="319.4558441227157" y1="165.45584412271572" x2="347.1299423149112" y2="193.1299423149112" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#f4-at)"/>
+<line x1="348.5441558772843" y1="245.45584412271572" x2="320.8700576850888" y2="273.1299423149112" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#f4-at)"/>
+<line x1="268.5441558772843" y1="274.5441558772843" x2="240.8700576850888" y2="246.8700576850888" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#f4-at)"/>
+<line x1="239.45584412271572" y1="194.54415587728428" x2="267.1299423149112" y2="166.8700576850888" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#f4-at)"/>
+<circle cx="294.0" cy="140.0" r="34" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="294.0" y="138.0" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU</text>
+<text x="294.0" y="156.0" font-size="13" fill="#1b1f2a" text-anchor="middle">rank 0</text>
+<circle cx="374.0" cy="220.0" r="34" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="374.0" y="218.0" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU</text>
+<text x="374.0" y="236.0" font-size="13" fill="#1b1f2a" text-anchor="middle">rank 1</text>
+<circle cx="294.0" cy="300.0" r="34" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="294.0" y="298.0" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU</text>
+<text x="294.0" y="316.0" font-size="13" fill="#1b1f2a" text-anchor="middle">rank 2</text>
+<circle cx="214.0" cy="220.0" r="34" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="214.0" y="218.0" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU</text>
+<text x="214.0" y="236.0" font-size="13" fill="#1b1f2a" text-anchor="middle">rank 3</text>
+<text x="48" y="370" font-size="15" fill="#1b1f2a" text-anchor="start">• Membership is fixed at init in a communicator</text>
+<text x="48" y="406" font-size="15" fill="#1b1f2a" text-anchor="start">• Every rank must call the same collective</text>
+<text x="48" y="442" font-size="15" fill="#1b1f2a" text-anchor="start">• Runs as GPU kernels that occupy SMs</text>
+<text x="48" y="478" font-size="15" fill="#1b1f2a" text-anchor="start">• Good for: TP / EP sync inside one model</text>
+<rect x="616" y="124" width="196" height="196" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="714.0" y="150" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Prefill GPU memory</text>
+<text x="714.0" y="170" font-size="13" fill="#5b6475" text-anchor="middle">registered with NIXL</text>
+<rect x="920" y="124" width="196" height="196" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1018.0" y="150" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Decode GPU memory</text>
+<text x="1018.0" y="170" font-size="13" fill="#5b6475" text-anchor="middle">registered with NIXL</text>
+<rect x="630" y="186" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="673" y="186" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="716" y="186" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="759" y="186" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="630" y="218" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="673" y="218" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="716" y="218" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="759" y="218" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="630" y="250" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="673" y="250" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="716" y="250" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="759" y="250" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="630" y="282" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="673" y="282" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="716" y="282" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="759" y="282" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="934" y="186" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="977" y="186" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1020" y="186" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1063" y="186" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="934" y="218" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="977" y="218" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1020" y="218" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1063" y="218" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="934" y="250" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="977" y="250" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1020" y="250" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1063" y="250" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="934" y="282" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="977" y="282" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<rect x="1020" y="282" width="40" height="24" rx="4" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="1063" y="282" width="40" height="24" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<line x1="816" y1="224" x2="914" y2="224" stroke="#7a4cc2" stroke-width="3" marker-end="url(#f4-ap)"/>
+<text x="866.0" y="214" font-size="13" fill="#7a4cc2" text-anchor="middle" font-weight="bold">KV</text>
+<line x1="916" y1="274" x2="818" y2="274" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#f4-am)"/>
+<text x="866.0" y="296" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="bold">READ</text>
+<text x="866.0" y="314" font-size="13" fill="#5b6475" text-anchor="middle">block list</text>
+<text x="620" y="370" font-size="15" fill="#1b1f2a" text-anchor="start">• Instances come and go; connect on demand</text>
+<text x="620" y="406" font-size="15" fill="#1b1f2a" text-anchor="start">• Decode issues READ; prefill compute is idle</text>
+<text x="620" y="442" font-size="15" fill="#1b1f2a" text-anchor="start">• One request moves a list of scattered blocks</text>
+<text x="620" y="478" font-size="15" fill="#1b1f2a" text-anchor="start">• Good for: P/D KV handoff, KV offload</text>
+</svg>

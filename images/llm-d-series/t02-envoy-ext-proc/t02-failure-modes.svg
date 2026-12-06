@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t02f5-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t02f5-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t02f5-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t02f5-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t02f5-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t02f5-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t02f5-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 5: What the proxy does when the EPP is unavailable</text>
+<rect x="28" y="200" width="200" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="128.0" y="235.977" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Envoy ext_proc</text>
+<text x="128.0" y="254.661" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">no answer from EPP</text>
+<rect x="28" y="70" width="210" height="80" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="133.0" y="106.31450000000001" font-size="16" fill="#c2362f" text-anchor="middle" font-weight="700">EPP unreachable</text>
+<text x="133.0" y="124.51250000000002" font-size="12.5" fill="#1b1f2a" text-anchor="middle" font-weight="400">connect fail / reset / timeout</text>
+<line x1="128" y1="198" x2="128" y2="152" stroke="#c2362f" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t02f5-arr-red)"/>
+<text x="140" y="180" font-size="18" fill="#c2362f" text-anchor="start" font-weight="700">✕</text>
+<rect x="300" y="200" width="240" height="80" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="420.0" y="235.977" font-size="16" fill="#b26a00" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">failure_mode_allow</text>
+<text x="420.0" y="254.661" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">InferencePool: failureMode</text>
+<line x1="228" y1="240" x2="298" y2="240" stroke="#5b6475" stroke-width="2" marker-end="url(#t02f5-arr-ink)"/>
+<rect x="620" y="80" width="450" height="80" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="845.0" y="115.005" font-size="15" fill="#c2362f" text-anchor="middle" font-weight="700">false / FailClose (API default)</text>
+<text x="845.0" y="134.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">local reply 500, or 504 on timeout</text>
+<rect x="620" y="200" width="450" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="845.0" y="235.00500000000002" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700">true / FailOpen (llm-d chart default)</text>
+<text x="845.0" y="254.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">skip the EPP, keep processing</text>
+<rect x="620" y="320" width="450" height="80" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="845.0" y="355.68" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">standalone chart: inference_pool_fallback</text>
+<text x="845.0" y="373.98600000000005" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">STRICT_DNS + LEAST_REQUEST, no scheduling or queuing</text>
+<path d="M 540 225 L 580 225 L 580 120 L 618 120" fill="none" stroke="#c2362f" stroke-width="2" marker-end="url(#t02f5-arr-red)"/>
+<line x1="540" y1="240" x2="618" y2="240" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f5-arr-blue)"/>
+<line x1="845" y1="280" x2="845" y2="318" stroke="#0f8a77" stroke-width="2" marker-end="url(#t02f5-arr-teal)"/>
+<rect x="28" y="340" width="512" height="150" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="284.0" y="400.555" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Contrast: the EPP is alive and says no</text>
+<text x="284.0" y="419.833" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">ImmediateResponse 429 (overload / eviction) or 503 (no endpoints)</text>
+<text x="284.0" y="438.733" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">a normal EPP answer, failure mode is not involved</text>
+</svg>

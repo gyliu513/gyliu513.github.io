@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580"><rect width="100%" height="100%" rx="16" fill="#ffffff"/><defs><marker id="disaggregatedset-rollout-arr-2f4fd8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f4fd8"/></marker><marker id="disaggregatedset-rollout-arr-7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7a4cc2"/></marker><marker id="disaggregatedset-rollout-arr-c2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: during a rollout, P and D must come from the same revision</text>
+<rect x="30" y="170" width="250" height="130" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="155" y="200" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="155" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#1b1f2a" font-weight="normal" text-anchor="middle">disaggregatedset-rollout-screener</text>
+<text x="155" y="252" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">one revision per request</text>
+<text x="155" y="276" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">weighted by Ready Pods</text>
+<rect x="400" y="70" width="770" height="400" rx="14" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="420" y="100" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">DisaggregatedSet pd-disagg-vllm (slice 0)</text>
+<rect x="1110" y="82" width="44" height="22" rx="5" fill="#fdf0dc"/>
+<text x="1132" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="420" y="120" width="350" height="240" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="438" y="148" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">revision r1 (old)</text>
+<rect x="435" y="170" width="150" height="76" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="510" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">prefill</text>
+<text x="510" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">LeaderWorkerSet</text>
+<rect x="605" y="170" width="150" height="76" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="680" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">decode</text>
+<text x="680" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">LeaderWorkerSet</text>
+<path d="M 585 208 L 601 208" fill="none" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#disaggregatedset-rollout-arr-7a4cc2)"/>
+<text x="595" y="272" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">same version, same KV layout</text>
+<rect x="800" y="120" width="350" height="240" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="818" y="148" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">revision r2 (new)</text>
+<rect x="815" y="170" width="150" height="76" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="890" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">prefill</text>
+<text x="890" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">LeaderWorkerSet</text>
+<rect x="985" y="170" width="150" height="76" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1060" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">decode</text>
+<text x="1060" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">LeaderWorkerSet</text>
+<path d="M 965 208 L 981 208" fill="none" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#disaggregatedset-rollout-arr-7a4cc2)"/>
+<text x="975" y="272" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">same version, same KV layout</text>
+<path d="M 455 246 L 455 320 L 1110 320 L 1110 250" fill="none" stroke="#c2362f" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#disaggregatedset-rollout-arr-c2362f)"/>
+<circle cx="785" cy="320" r="14" fill="#ffffff" stroke="#c2362f" stroke-width="2"/>
+<text x="785" y="326" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" font-weight="bold" text-anchor="middle">✕</text>
+<text x="785" y="392" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" font-weight="bold" text-anchor="middle">blocked: P and D from different revisions</text>
+<path d="M 280 210 L 416 210" fill="none" stroke="#2f4fd8" stroke-width="3" marker-end="url(#disaggregatedset-rollout-arr-2f4fd8)"/>
+<text x="290" y="196" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">most traffic</text>
+<path d="M 155 300 L 155 440 L 975 440 L 975 364" fill="none" stroke="#2f4fd8" stroke-width="1.8" marker-end="url(#disaggregatedset-rollout-arr-2f4fd8)"/>
+<text x="420" y="432" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">the new revision gains traffic as its Pods turn Ready</text>
+<text x="30" y="515" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Every Pod of both roles carries disaggregatedset.x-k8s.io/revision; changing either role's template creates a new revision for both.</text>
+<text x="30" y="545" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">A revision gets traffic only when every required role has a Ready Pod; if none is complete, the EPP returns 503 (fails closed).</text>
+</svg>

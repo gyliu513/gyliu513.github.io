@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<defs>
+<marker id="m16-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m16-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m16-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m16-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: plan before deploying, validate and evaluate after</text>
+<rect x="32" y="76" width="270" height="44" rx="10" fill="#2f4fd8" stroke="#2f4fd8" stroke-width="2"/>
+<text x="167.0" y="104" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">1 Plan</text>
+<line x1="304" y1="98" x2="326" y2="98" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="32" y="140" width="270" height="84" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="46" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">llm-d-planner</text>
+<text x="46" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Requirements to GPUs, replicas</text>
+<rect x="32" y="238" width="270" height="84" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="46" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">BLIS (perf-simulator)</text>
+<text x="46" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Simulate, find Pareto configs</text>
+<rect x="32" y="336" width="270" height="84" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="46" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">hermes</text>
+<text x="46" y="394" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Scan RDMA and GPU topology</text>
+<rect x="32" y="434" width="270" height="84" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="46" y="464" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">pd-utils skills</text>
+<text x="46" y="492" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Preflight and network tests</text>
+<rect x="328" y="76" width="270" height="44" rx="10" fill="#2f4fd8" stroke="#2f4fd8" stroke-width="2"/>
+<text x="463.0" y="104" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">2 Deploy</text>
+<line x1="600" y1="98" x2="622" y2="98" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="328" y="140" width="270" height="84" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="342" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">well-lit path guides</text>
+<text x="342" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Tested deployment recipes</text>
+<rect x="328" y="238" width="270" height="84" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="342" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">fast-model-actuation</text>
+<text x="342" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Sleep/wake and launcher</text>
+<rect x="328" y="336" width="270" height="84" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="342" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">resiliency-operator</text>
+<text x="342" y="394" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Multi-node fault recovery</text>
+<rect x="624" y="76" width="270" height="44" rx="10" fill="#2f4fd8" stroke="#2f4fd8" stroke-width="2"/>
+<text x="759.0" y="104" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">3 Validate and load test</text>
+<line x1="896" y1="98" x2="918" y2="98" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="624" y="140" width="270" height="84" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="638" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d-inference-sim</text>
+<text x="638" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">vLLM stand-in, no GPU</text>
+<rect x="624" y="238" width="270" height="84" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="638" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">llm-d-validate</text>
+<text x="638" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Real requests, layer by layer</text>
+<rect x="624" y="336" width="270" height="84" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="638" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d-benchmark</text>
+<text x="638" y="394" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Deploy, load test, report</text>
+<rect x="920" y="76" width="270" height="44" rx="10" fill="#2f4fd8" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1055.0" y="104" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">4 Analyze and improve</text>
+<rect x="920" y="140" width="270" height="84" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="934" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d-prism</text>
+<text x="934" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Collect, compare, share runs</text>
+<rect x="920" y="238" width="270" height="84" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="934" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">autoscaling skills</text>
+<text x="934" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Stepwise KEDA config review</text>
+<path d="M1055.0,322 L1055.0,540 L167.0,540 L167.0,522" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m16-ctl)"/>
+<text x="611.0" y="530" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">results feed the next round of planning</text>
+<rect x="40" y="590" width="36" height="20" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="86" y="605" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">llm-d org</text>
+<rect x="181.46000000000004" y="590" width="36" height="20" rx="4" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="227.46000000000004" y="605" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">llm-d-incubation (incubating)</text>
+<rect x="457.6" y="590" width="36" height="20" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="503.6" y="605" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">agent skill</text>
+</svg>

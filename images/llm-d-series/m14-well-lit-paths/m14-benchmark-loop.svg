@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="660" viewBox="0 0 1180 660"><defs><marker id="m14f5-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m14f5-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m14f5-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m14f5-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m14f5-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker></defs><rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: Benchmarking with llm-d-benchmark and reading results</text>
+<text x="36" y="74" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Run-only mode: the stack is already deployed; the CLI only drives load and collects results</text>
+<rect x="36" y="104" width="300" height="110" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="186" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="middle">llmdbenchmark</text>
+<text x="186" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">--spec guides/optimized-baseline</text>
+<text x="186" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">run --harness inference-perf</text>
+<rect x="420" y="104" width="320" height="110" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="580.0" y="140.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Harness launcher pod</text>
+<text x="580.0" y="165.12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">llmdbench-harness-launcher</text>
+<text x="580.0" y="190.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">replays the workload profile</text>
+<rect x="824" y="104" width="320" height="110" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="984.0" y="140.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Stack under test</text>
+<text x="984.0" y="165.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">Envoy + EPP + model servers</text>
+<text x="984.0" y="190.12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">--endpoint-url</text>
+<polyline points="338,159 416,159" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f5-gray)"/>
+<polyline points="742,159 820,159" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f5-blue)"/>
+<text x="781" y="148" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">load</text>
+<polyline points="984,216 984,250 580,250 580,218" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f5-gray)"/>
+<text x="782" y="272" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">--monitoring: scrape vLLM /metrics into the report</text>
+<rect x="36" y="300" width="520" height="230" rx="12" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="56" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Local workspace</text>
+<text x="56" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">runner-&lt;timestamp&gt;/results/&lt;experiment-id&gt;_&lt;i&gt;/</text>
+<rect x="56" y="382" width="480" height="34" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="70" y="405" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">summary_lifecycle_metrics.json</text>
+<rect x="56" y="426" width="480" height="34" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="70" y="449" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">stage_N_lifecycle_metrics.json</text>
+<rect x="56" y="470" width="480" height="34" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="70" y="493" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="start">benchmark_report,_stage_*.yaml</text>
+<polyline points="500,216 500,296" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f5-blue)"/>
+<text x="510" y="276" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">copy results</text>
+<rect x="600" y="300" width="544" height="280" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="620" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" font-weight="bold" text-anchor="start">Read these first (benchmark report)</text>
+<text x="636" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">latency.time_to_first_token</text>
+<text x="636" y="398" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">latency.time_per_output_token</text>
+<text x="636" y="428" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">latency.inter_token_latency</text>
+<text x="636" y="458" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">latency.request_latency</text>
+<text x="636" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">throughput.output_token_rate</text>
+<text x="636" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">throughput.request_rate</text>
+<text x="620" y="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">each has mean, p50, p90, p99 and more</text>
+<polyline points="538,461 596,461" fill="none" stroke="#7a4cc2" stroke-width="2.4" marker-end="url(#m14f5-purple)"/>
+<rect x="36" y="556" width="520" height="60" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="296.0" y="579.76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">llm-d-prism</text>
+<text x="296.0" y="603.76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">compare runs visually</text>
+<polyline points="296,532 296,552" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f5-blue)"/>
+<polyline points="600,626 644,626" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f5-blue)"/>
+<text x="654" y="631" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Request / data flow</text>
+<polyline points="839.24,626 883.24,626" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f5-gray)"/>
+<text x="893.24" y="631" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Control, metrics, config</text>
+</svg>

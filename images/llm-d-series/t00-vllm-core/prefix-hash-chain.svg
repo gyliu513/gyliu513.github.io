@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t00hs-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t00hs-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t00hs-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t00hs-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="t00hs-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t00hs-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: Prefix-cache block hashes form a chain</text>
+<text x="30" y="84" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Request 1: system prompt + question A</text>
+<rect x="30" y="92" width="186" height="62" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="123" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">System prompt</text>
+<text x="123" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">0–15</text>
+<text x="123" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h1 = H(seed, T1)</text>
+<line x1="216" y1="123" x2="238" y2="123" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="240" y="92" width="186" height="62" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="333" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">System prompt</text>
+<text x="333" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">16–31</text>
+<text x="333" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h2 = H(h1, T2)</text>
+<line x1="426" y1="123" x2="448" y2="123" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="450" y="92" width="186" height="62" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="543" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">System prompt</text>
+<text x="543" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">32–47</text>
+<text x="543" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h3 = H(h2, T3)</text>
+<line x1="636" y1="123" x2="658" y2="123" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="660" y="92" width="186" height="62" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="753" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Question A</text>
+<text x="753" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" text-anchor="middle">48–63</text>
+<text x="753" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h4 = H(h3, T4)</text>
+<line x1="846" y1="123" x2="868" y2="123" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="870" y="92" width="186" height="62" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="963" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="middle" font-weight="bold">Partial block</text>
+<text x="963" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" text-anchor="middle">64–70</text>
+<text x="963" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">not hashed or cached</text>
+<text x="30" y="254" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Request 2: same system prompt + question B</text>
+<rect x="30" y="262" width="186" height="62" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="123" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">System prompt</text>
+<text x="123" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">0–15</text>
+<text x="123" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h1 hit, reused</text>
+<line x1="216" y1="293" x2="238" y2="293" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="240" y="262" width="186" height="62" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="333" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">System prompt</text>
+<text x="333" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">16–31</text>
+<text x="333" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h2 hit, reused</text>
+<line x1="426" y1="293" x2="448" y2="293" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="450" y="262" width="186" height="62" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="543" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">System prompt</text>
+<text x="543" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">32–47</text>
+<text x="543" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">h3 hit, reused</text>
+<line x1="636" y1="293" x2="658" y2="293" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="660" y="262" width="186" height="62" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="753" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="middle" font-weight="bold">Question B</text>
+<text x="753" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c2362f" text-anchor="middle">48–63</text>
+<text x="753" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="middle">h4' = H(h3, T4')</text>
+<line x1="846" y1="293" x2="868" y2="293" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00hs-arr-gray)"/>
+<rect x="870" y="262" width="186" height="62" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="963" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="middle" font-weight="bold">Partial block</text>
+<text x="963" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" text-anchor="middle">64–66</text>
+<text x="963" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">not hashed or cached</text>
+<rect x="30" y="392" width="1040" height="72" rx="10" fill="#ffffff" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="52" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Block i's hash folds in block i-1's hash (T = tokens in the block; extra keys may add LoRA name, media hashes, cache_salt).</text>
+<text x="52" y="448" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Change any earlier token and every later hash changes, so only a contiguous prefix from token 0 can hit.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="f5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="f5-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="f5-ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="f5-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="f5-at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="f5-am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="44" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 5: One KV handoff through NixlConnector in llm-d P/D</text>
+<rect x="250" y="64" width="590" height="556" rx="12" fill="none" stroke="#0f8a77" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="545" y="84" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">decode instance (one Pod on K8s)</text>
+<rect x="25.0" y="92" width="170" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="110" y="116" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Gateway + EPP</text>
+<line x1="110" y1="150" x2="110" y2="600" stroke="#d5dae3" stroke-width="2"/>
+<rect x="295.0" y="92" width="190" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="390" y="116" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">pd-sidecar</text>
+<text x="390" y="138" font-size="13" fill="#5b6475" text-anchor="middle">(in the decode instance)</text>
+<line x1="390" y1="150" x2="390" y2="600" stroke="#d5dae3" stroke-width="2"/>
+<rect x="595.0" y="92" width="190" height="58" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="690" y="116" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">decode vLLM</text>
+<text x="690" y="138" font-size="13" fill="#5b6475" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">kv_consumer</text>
+<line x1="690" y1="150" x2="690" y2="600" stroke="#d5dae3" stroke-width="2"/>
+<rect x="915.0" y="92" width="190" height="58" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1010" y="116" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">prefill vLLM</text>
+<text x="1010" y="138" font-size="13" fill="#5b6475" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">kv_producer</text>
+<line x1="1010" y1="150" x2="1010" y2="600" stroke="#d5dae3" stroke-width="2"/>
+<line x1="114" y1="196" x2="384" y2="196" stroke="#1b1f2a" stroke-width="2" marker-end="url(#f5-a)"/>
+<rect x="118.0" y="172.0" width="419.6" height="20" fill="#ffffff"/>
+<text x="122" y="186" font-size="14" fill="#1b1f2a" text-anchor="start">① Request goes to decode with x-llm-d-prefiller-host-port</text>
+<line x1="394" y1="254" x2="1004" y2="254" stroke="#1b1f2a" stroke-width="2" marker-end="url(#f5-a)"/>
+<rect x="398.0" y="230.0" width="472.8" height="20" fill="#ffffff"/>
+<text x="402" y="244" font-size="14" fill="#1b1f2a" text-anchor="start">② kv_transfer_params: do_remote_decode=true, generate 1 token</text>
+<line x1="1006" y1="312" x2="396" y2="312" stroke="#1b1f2a" stroke-width="2" marker-end="url(#f5-a)"/>
+<rect x="398.0" y="288.0" width="558.5" height="20" fill="#ffffff"/>
+<text x="402" y="302" font-size="14" fill="#1b1f2a" text-anchor="start">③ Returns remote_engine_id / remote_block_ids / remote_host / remote_port</text>
+<line x1="394" y1="370" x2="684" y2="370" stroke="#1b1f2a" stroke-width="2" marker-end="url(#f5-a)"/>
+<rect x="398.0" y="346.0" width="430.8" height="20" fill="#ffffff"/>
+<text x="402" y="360" font-size="14" fill="#1b1f2a" text-anchor="start">④ Original request + those params (do_remote_prefill=true)</text>
+<line x1="696" y1="428" x2="1004" y2="428" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-start="url(#f5-am)" marker-end="url(#f5-am)"/>
+<rect x="698.0" y="404.0" width="405.6" height="20" fill="#ffffff"/>
+<text x="702" y="418" font-size="14" fill="#5b6475" text-anchor="start">⑤ First time: NIXL metadata via side channel (TCP 5600)</text>
+<line x1="1006" y1="486" x2="696" y2="486" stroke="#7a4cc2" stroke-width="4" marker-end="url(#f5-ap)"/>
+<rect x="698.0" y="462.0" width="313.8" height="20" fill="#ffffff"/>
+<text x="702" y="476" font-size="14" fill="#7a4cc2" text-anchor="start">⑥ NIXL READ: pull the KV block list (RDMA)</text>
+<line x1="686" y1="544" x2="116" y2="544" stroke="#1b1f2a" stroke-width="2" marker-end="url(#f5-a)"/>
+<rect x="118.0" y="520.0" width="382.6" height="20" fill="#ffffff"/>
+<text x="122" y="534" font-size="14" fill="#1b1f2a" text-anchor="start">⑦ Decode generates from token 2 on and streams back</text>
+<line x1="60" y1="650" x2="100" y2="650" stroke="#1b1f2a" stroke-width="2"/>
+<text x="110" y="655" font-size="13" fill="#5b6475" text-anchor="start">HTTP request / response</text>
+<line x1="400" y1="650" x2="440" y2="650" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="450" y="655" font-size="13" fill="#5b6475" text-anchor="start">Control and metadata</text>
+<line x1="740" y1="650" x2="780" y2="650" stroke="#7a4cc2" stroke-width="4"/>
+<text x="790" y="655" font-size="13" fill="#5b6475" text-anchor="start">KV data (NIXL)</text>
+</svg>

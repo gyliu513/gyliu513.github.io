@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 620" width="1160" height="620">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m10r-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m10r-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 5: Where the KV code lives now (2026-11-21)</text>
+<rect x="40" y="90" width="340" height="300" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="210" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">llm-d/llm-d-kv-cache</text>
+<text x="60" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">kv_connectors/pvc_evictor</text>
+<text x="60" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">PVC evictor (maintained)</text>
+<text x="60" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">kv_connectors/llmd_fs_backend</text>
+<text x="60" y="236" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">final release 0.23</text>
+<text x="60" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">services/uds_tokenizer</text>
+<text x="60" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">tokenizer service</text>
+<text x="60" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">pkg/kvcache, pkg/kvevents</text>
+<text x="60" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">deprecated leftovers</text>
+<rect x="480" y="90" width="310" height="190" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="635" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="bold">llm-d/llm-d-router</text>
+<text x="500" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">pkg/kvcache, pkg/kvevents</text>
+<text x="500" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">precise-prefix-cache-producer</text>
+<text x="500" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">approx-prefix-cache-producer</text>
+<text x="500" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">p2p-source-producer</text>
+<text x="500" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">prefix-cache-scorer</text>
+<line x1="380" y1="190" x2="478" y2="180" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m10r-a)"/>
+<text x="428" y="168" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#2f4fd8" text-anchor="middle" font-weight="bold">indexer moved</text>
+<text x="430" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">#1886</text>
+<rect x="480" y="310" width="310" height="130" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="635" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM</text>
+<text x="500" y="370" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">OffloadingConnector</text>
+<text x="500" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">TieringOffloadingSpec</text>
+<text x="500" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">secondary tiers: fs / obj / p2p</text>
+<line x1="380" y1="250" x2="478" y2="360" stroke="#0f8a77" stroke-width="2" marker-end="url(#m10r-a)"/>
+<text x="452" y="300" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" text-anchor="start" font-weight="bold">upstreamed</text>
+<rect x="850" y="90" width="280" height="190" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="990" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#1b1f2a" text-anchor="middle" font-weight="bold">llm-d/llm-d</text>
+<text x="866" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" text-anchor="start" font-weight="normal">docs/architecture/kv-management</text>
+<text x="866" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" text-anchor="start" font-weight="normal">guides/tiered-prefix-cache</text>
+<text x="866" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" text-anchor="start" font-weight="normal">guides/p2p-kv-cache-sharing</text>
+<text x="866" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" text-anchor="start" font-weight="normal">guides/hyperconverged-cephfs</text>
+<rect x="850" y="300" width="280" height="170" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="990" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="bold">llm-d-incubation/</text>
+<text x="990" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="bold">kv-cache-evictor</text>
+<text x="870" y="380" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">Go filesystem evictor</text>
+<text x="870" y="403" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">starts at 85%, stops at 70%</text>
+<text x="870" y="426" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">can publish BlockRemoved on</text>
+<text x="870" y="449" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" text-anchor="start" font-weight="normal">kv@SHARED_STORAGE@&lt;model&gt;</text>
+<path d="M210,390 C210,470 990,470 990,473" stroke="#b26a00" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#m10r-ad)"/>
+<text x="600" y="498" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" text-anchor="middle" font-weight="normal">incubating successor (same threshold logic)</text>
+<rect x="40" y="524" width="1090" height="70" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="60" y="554" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Routing and indexing: llm-d-router. Offloading itself: vLLM. Shared-storage capacity: PVC Evictor or kv-cache-evictor.</text>
+<text x="60" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Deployment recipes and design notes: docs and guides in the main llm-d repo.</text>
+</svg>

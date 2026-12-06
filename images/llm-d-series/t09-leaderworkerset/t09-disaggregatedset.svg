@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580">
+<defs>
+<marker id="t09c-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t09c-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t09c-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t09c-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t09c-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: A DisaggregatedSet binds per-role LWSs into one versioned unit</text>
+<rect x="40" y="80" width="420" height="70" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="250" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">DisaggregatedSet  wide-ep</text>
+<text x="250" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">slices: 2 · roles: prefill, decode</text>
+<rect x="470" y="103" width="44" height="22" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/><text x="492" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="40" y="190" width="540" height="210" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="60" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">slice 0 · revision r1</text>
+<rect x="60" y="235" width="240" height="145" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="180" y="262" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">child LWS</text>
+<text x="180" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">wide-ep-0-r1-prefill</text>
+<text x="180" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">leader + workers</text>
+<rect x="320" y="235" width="240" height="145" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="440" y="262" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">child LWS</text>
+<text x="440" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">wide-ep-0-r1-decode</text>
+<text x="440" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">leader + workers</text>
+<polyline points="250,150 250,170 310,170 310,188" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t09c-gray)"/>
+<rect x="600" y="190" width="540" height="210" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="620" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">slice 1 · revision r1</text>
+<rect x="620" y="235" width="240" height="145" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="740" y="262" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">child LWS</text>
+<text x="740" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">wide-ep-1-r1-prefill</text>
+<text x="740" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">leader + workers</text>
+<rect x="880" y="235" width="240" height="145" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1000" y="262" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">child LWS</text>
+<text x="1000" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">wide-ep-1-r1-decode</text>
+<text x="1000" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">leader + workers</text>
+<polyline points="250,150 250,170 870,170 870,188" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t09c-gray)"/>
+<text x="40" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Pod labels: disaggregatedset.x-k8s.io/{name,role,slice,revision}</text>
+<text x="40" y="456" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">placementPolicy: roles of one slice share a topology domain</text>
+<rect x="40" y="480" width="1100" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="512" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d Router</text>
+<text x="240" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">disaggregatedset-rollout-screener</text>
+<text x="60" y="542" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">pairs P and D inside one revision per request</text>
+</svg>

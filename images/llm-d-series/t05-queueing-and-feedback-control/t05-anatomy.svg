@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t05anatomy-s-1b1f2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker><marker id="t05anatomy-s-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30.0" y="42.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 1: The four quantities of a queue, and Little's law</text>
+<rect x="250" y="80" width="640" height="230" rx="10" fill="#fafbfd" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="570.0" y="104.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">Whole system: mean number in system L, mean time in system W = Wq + 1/μ</text>
+<rect x="40" y="150" width="170" height="90" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="125.0" y="190.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Arrivals</text>
+<text x="125.0" y="210.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">rate λ (requests/s)</text>
+<rect x="280" y="140" width="260" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="410.0" y="180.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Waiting queue</text>
+<text x="410.0" y="200.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">mean length Lq</text>
+<text x="410.0" y="220.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">mean wait Wq</text>
+<text x="710.0" y="136.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">c servers, each with rate μ</text>
+<circle cx="710" cy="168" r="20" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="710.0" y="174.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">μ</text>
+<circle cx="710" cy="214" r="20" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="710.0" y="220.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">μ</text>
+<circle cx="710" cy="260" r="20" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="710.0" y="266.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">μ</text>
+<text x="710.0" y="290.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">⋮</text>
+<rect x="930" y="150" width="150" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1005.0" y="182.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">Departures</text>
+<text x="1005.0" y="200.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">throughput = λ</text>
+<text x="1005.0" y="218.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">(steady state)</text>
+<path d="M210.0,195.0 L280.0,195.0" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t05anatomy-s-1b1f2a)"/>
+<path d="M540.0,195.0 L688.0,168.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#t05anatomy-s-5b6475)"/>
+<path d="M732.0,168.0 L930.0,195.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#t05anatomy-s-5b6475)"/>
+<path d="M540.0,195.0 L688.0,214.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#t05anatomy-s-5b6475)"/>
+<path d="M732.0,214.0 L930.0,195.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#t05anatomy-s-5b6475)"/>
+<path d="M540.0,195.0 L688.0,260.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#t05anatomy-s-5b6475)"/>
+<path d="M732.0,260.0 L930.0,195.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#t05anatomy-s-5b6475)"/>
+<rect x="40" y="340" width="1040" height="150" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="60.0" y="378.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">Utilization  ρ = λ / (c·μ), must stay &lt; 1 or the queue grows without bound</text>
+<text x="60.0" y="418.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="start" font-weight="bold">Little's law  L = λ · W   (also holds for the queue alone: Lq = λ · Wq)</text>
+<text x="60.0" y="458.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Example from tuning_wizard.py: 12.5 rps × 3.45 s latency = 43 requests in flight</text>
+</svg>

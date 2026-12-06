@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470"><rect width="100%" height="100%" rx="16" fill="#ffffff"/><defs><marker id="pd-interference-arr-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5b6475"/></marker><marker id="pd-interference-arr-7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7a4cc2"/></marker></defs>
+<text x="30" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: when mixed, a long prefill stalls requests that are decoding</text>
+<rect x="30" y="70" width="560" height="300" rx="14" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="50" y="102" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" font-weight="bold" text-anchor="start">Aggregated: one GPU group takes turns</text>
+<text x="50" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">GPU</text>
+<rect x="110" y="145" width="36" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="128" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">D</text>
+<rect x="152" y="145" width="36" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="170" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">D</text>
+<rect x="194" y="145" width="36" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="212" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">D</text>
+<rect x="452" y="145" width="36" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="470" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">D</text>
+<rect x="494" y="145" width="36" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="512" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">D</text>
+<rect x="536" y="145" width="36" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="554" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">D</text>
+<rect x="236" y="145" width="210" height="44" rx="6" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="341" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" font-weight="bold" text-anchor="middle">new long prefill (8k)</text>
+<text x="50" y="232" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">output tokens of request A</text>
+<circle cx="128" cy="260" r="6" fill="#0f8a77"/>
+<circle cx="170" cy="260" r="6" fill="#0f8a77"/>
+<circle cx="212" cy="260" r="6" fill="#0f8a77"/>
+<circle cx="470" cy="260" r="6" fill="#0f8a77"/>
+<circle cx="512" cy="260" r="6" fill="#0f8a77"/>
+<circle cx="554" cy="260" r="6" fill="#0f8a77"/>
+<path d="M 110 280 L 572 280" fill="none" stroke="#5b6475" stroke-width="1.5" marker-end="url(#pd-interference-arr-5b6475)"/>
+<path d="M 212 300 L 212 312 L 470 312 L 470 300" fill="none" stroke="#c2362f" stroke-width="2"/>
+<text x="341" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="bold" text-anchor="middle">ITL spike: A gets no token during this window</text>
+<rect x="610" y="70" width="560" height="300" rx="14" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="630" y="102" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" font-weight="bold" text-anchor="start">P/D disaggregated: one job per GPU group</text>
+<text x="630" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">Prefill</text>
+<rect x="720" y="145" width="135" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="787" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">P1</text>
+<rect x="865" y="145" width="135" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="932" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">P2</text>
+<rect x="1010" y="145" width="135" height="44" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="1077" y="173" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">P3</text>
+<text x="630" y="272" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">Decode</text>
+<rect x="720" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="756" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="792" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="828" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="864" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="900" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="936" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="972" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="1008" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="1044" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="1080" y="245" width="30" height="44" rx="5" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<path d="M 855 189 L 855 241" fill="none" stroke="#7a4cc2" stroke-width="2" marker-end="url(#pd-interference-arr-7a4cc2)"/>
+<path d="M 1000 189 L 1000 241" fill="none" stroke="#7a4cc2" stroke-width="2" marker-end="url(#pd-interference-arr-7a4cc2)"/>
+<text x="630" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" font-weight="normal" text-anchor="start">KV moves to decode over NIXL</text>
+<text x="720" y="320" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="start">steady decode steps, even token gaps</text>
+<text x="30" y="410" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">prefill: processes the whole prompt at once, compute (FLOPs) bound, sets TTFT</text>
+<text x="30" y="440" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">decode: one token per step, memory-bandwidth bound, sets ITL / TPOT</text>
+</svg>

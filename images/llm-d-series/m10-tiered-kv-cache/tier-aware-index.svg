@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" width="1160" height="640">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m10i-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m10i-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 2: How the Router knows which tier holds a prefix</text>
+<rect x="40" y="90" width="250" height="84" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="165.0" y="114.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM instance A</text>
+<text x="165.0" y="137.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">BlockStored</text>
+<text x="165.0" y="160.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">medium=GPU</text>
+<line x1="290" y1="132" x2="378" y2="170" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m10i-ad)"/>
+<rect x="40" y="200" width="250" height="84" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="165.0" y="224.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM instance B</text>
+<text x="165.0" y="247.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">BlockStored</text>
+<text x="165.0" y="270.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">medium=CPU</text>
+<line x1="290" y1="242" x2="378" y2="230" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m10i-ad)"/>
+<rect x="40" y="310" width="250" height="84" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="165.0" y="334.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM instance C</text>
+<text x="165.0" y="357.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">BlockRemoved</text>
+<text x="165.0" y="380.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">medium=CPU</text>
+<line x1="290" y1="352" x2="378" y2="290" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m10i-ad)"/>
+<text x="300" y="82" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">KV events over ZMQ</text>
+<rect x="380" y="110" width="390" height="240" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="575" y="140" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Precise index (llm-d-router pkg/kvcache)</text>
+<text x="575" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">block key → {(instance, tier)}</text>
+<text x="420" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">B0 → (A,gpu) (B,cpu)</text>
+<text x="420" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">B1 → (A,gpu) (B,cpu)</text>
+<text x="420" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">B2 → (B,cpu)</text>
+<text x="420" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">B3 → (B,cpu)</text>
+<text x="575" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">podCacheSize: holders kept per block</text>
+<line x1="770" y1="230" x2="818" y2="230" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10i-a)"/>
+<rect x="820" y="90" width="300" height="300" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="970" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">prefix-cache-scorer</text>
+<text x="970" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">longest chain × tier weight</text>
+<text x="970" y="168" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">max weight if on several tiers</text>
+<text x="850" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">gpu</text>
+<text x="1090" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">1.0</text>
+<text x="850" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">cpu</text>
+<text x="1090" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.8</text>
+<text x="850" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">cpu_pinned</text>
+<text x="1090" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.8</text>
+<text x="850" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">storage</text>
+<text x="1090" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.6</text>
+<text x="850" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">shared_storage</text>
+<text x="1090" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.4</text>
+<text x="850" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">object_store</text>
+<text x="1090" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.2</text>
+<text x="970" y="376" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">defaults, see backend.go</text>
+<rect x="40" y="430" width="1080" height="170" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="64" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Approximate mode (what the tiered-prefix-cache guide ships)</text>
+<rect x="64" y="482" width="300" height="96" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="214.0" y="524.75" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="bold">gpu-prefix-cache-producer</text>
+<text x="214.0" y="545.75" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">estimates HBM from routing history</text>
+<rect x="400" y="482" width="300" height="96" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="550.0" y="524.75" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="bold">cpu-prefix-cache-producer</text>
+<text x="550.0" y="545.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">lruCapacityPerServer: 19200</text>
+<text x="730" y="500" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">• no KV events needed, simple to run</text>
+<text x="730" y="524" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">• vLLM does not report the CPU tier size,</text>
+<text x="730" y="548" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">• so capacity is computed by hand</text>
+<text x="730" y="572" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">• each tier gets its own scorer</text>
+</svg>

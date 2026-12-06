@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660" width="1160" height="660">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m10f-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m10f-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 1: Growing cache capacity from one GPU to the whole fleet</text>
+<rect x="60" y="76" width="1040" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="102.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="bold">llm-d Router (EPP)</text>
+<text x="580.0" y="125.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tier-weighted prefix index + P2P source selection</text>
+<rect x="60" y="190" width="300" height="230" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="210" y="216" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">vLLM instance A</text>
+<rect x="80" y="230" width="260" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="210.0" y="259.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU HBM</text>
+<text x="210.0" y="282.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">~0.32M tokens</text>
+<rect x="80" y="326" width="260" height="76" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="210.0" y="358.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU tier (/dev/shm)</text>
+<text x="210.0" y="381.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">300 GiB, ~1.23M tokens</text>
+<line x1="170" y1="140" x2="170" y2="188" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10f-a)"/>
+<line x1="250" y1="188" x2="250" y2="142" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m10f-ad)"/>
+<line x1="210" y1="300" x2="210" y2="324" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10f-a)"/>
+<line x1="210" y1="402" x2="210" y2="476" stroke="#7a4cc2" stroke-width="2" marker-end="url(#m10f-a)"/>
+<rect x="430" y="190" width="300" height="230" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="580" y="216" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">vLLM instance B</text>
+<rect x="450" y="230" width="260" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="580.0" y="259.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU HBM</text>
+<text x="580.0" y="282.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">~0.32M tokens</text>
+<rect x="450" y="326" width="260" height="76" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="580.0" y="358.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU tier (/dev/shm)</text>
+<text x="580.0" y="381.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">300 GiB, ~1.23M tokens</text>
+<line x1="540" y1="140" x2="540" y2="188" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10f-a)"/>
+<line x1="620" y1="188" x2="620" y2="142" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m10f-ad)"/>
+<line x1="580" y1="300" x2="580" y2="324" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10f-a)"/>
+<line x1="580" y1="402" x2="580" y2="476" stroke="#7a4cc2" stroke-width="2" marker-end="url(#m10f-a)"/>
+<rect x="800" y="190" width="300" height="230" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="950" y="216" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">vLLM instance C</text>
+<rect x="820" y="230" width="260" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="950.0" y="259.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU HBM</text>
+<text x="950.0" y="282.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">~0.32M tokens</text>
+<rect x="820" y="326" width="260" height="76" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="950.0" y="358.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU tier (/dev/shm)</text>
+<text x="950.0" y="381.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">300 GiB, ~1.23M tokens</text>
+<line x1="910" y1="140" x2="910" y2="188" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10f-a)"/>
+<line x1="990" y1="188" x2="990" y2="142" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m10f-ad)"/>
+<line x1="950" y1="300" x2="950" y2="324" stroke="#1b1f2a" stroke-width="2" marker-end="url(#m10f-a)"/>
+<line x1="950" y1="402" x2="950" y2="476" stroke="#7a4cc2" stroke-width="2" marker-end="url(#m10f-a)"/>
+<text x="260" y="470" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">cascade / promote</text>
+<line x1="362" y1="364" x2="428" y2="364" stroke="#7a4cc2" stroke-width="2.5" marker-start="url(#m10f-a)" marker-end="url(#m10f-a)"/>
+<text x="395" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="bold">P2P</text>
+<line x1="732" y1="364" x2="798" y2="364" stroke="#7a4cc2" stroke-width="2.5" marker-start="url(#m10f-a)" marker-end="url(#m10f-a)"/>
+<text x="765" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="bold">P2P</text>
+<rect x="60" y="478" width="1040" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="580.0" y="507.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Shared filesystem tier (fs)</text>
+<text x="580.0" y="530.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">CephFS / Lustre / EFS / NFS, TB scale, read and written by every instance, independent of fleet size</text>
+<text x="60" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Example: Qwen3-32B, TP=2, 2 × H100, 256 KiB of KV per token. One instance holds ~0.32M tokens in HBM, ~1.5M with the CPU tier;</text>
+<text x="60" y="608" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">three instances ~4.6M; the shared tier below is sized in TB (3 TiB is ~12.6M tokens)</text>
+<line x1="700" y1="640" x2="740" y2="640" stroke="#1b1f2a" stroke-width="2"/>
+<text x="750" y="645" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">request / data</text>
+<line x1="870" y1="640" x2="910" y2="640" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="920" y="645" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">KV events / control</text>
+</svg>

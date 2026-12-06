@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="560" viewBox="0 0 1140 560">
+<defs>
+<marker id="t11c-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t11c-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t11c-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t11c-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t11c-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t11c-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: ModelExpress P2P: one replica downloads, the rest pull from its HBM</text>
+<rect x="40" y="100" width="200" height="80" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="140" y="136" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Hugging Face Hub</text>
+<text x="140" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">or an internal model registry</text>
+<rect x="40" y="250" width="260" height="170" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="170" y="282" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Seed replica</text>
+<text x="170" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">vllm serve --load-format=mx</text>
+<rect x="70" y="330" width="200" height="64" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="170" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">GPU HBM</text>
+<text x="170" y="380" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">tensors registered with NIXL</text>
+<line x1="140" y1="182" x2="140" y2="246" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#t11c-purple)"/>
+<text x="152" y="220" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="normal" text-anchor="start">download once</text>
+<rect x="440" y="90" width="320" height="110" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="590" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="middle">ModelExpress server</text>
+<text x="600" y="150" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">metadata broker, no weight bytes</text>
+<text x="600" y="174" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">tracks which replicas are READY</text>
+<rect x="708" y="98" width="44" height="22" rx="5" fill="#fdf0dc"/><text x="730" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<path d="M300,280 L380,280 L380,150 L436,150" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t11c-gray)"/>
+<text x="308" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">publish as READY</text>
+<rect x="800" y="230" width="290" height="120" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="945" y="262" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Receiver 1</text>
+<rect x="845" y="280" width="200" height="50" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="945" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">GPU HBM</text>
+<rect x="800" y="380" width="290" height="120" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="945" y="412" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Receiver 2</text>
+<rect x="845" y="430" width="200" height="50" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="945" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">GPU HBM</text>
+<path d="M900,226 L900,150 L764,150" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t11c-gray)"/>
+<text x="910" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">ListSources / GetMetadata</text>
+<line x1="272" y1="350" x2="842" y2="305" stroke="#0f8a77" stroke-width="4" marker-end="url(#t11c-teal)"/>
+<line x1="272" y1="372" x2="842" y2="455" stroke="#0f8a77" stroke-width="4" marker-end="url(#t11c-teal)"/>
+<text x="560" y="368" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">RDMA: HBM → HBM (NIXL)</text>
+<text x="560" y="392" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">receivers skip disk and HF</text>
+<text x="40" y="460" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Observed: gpt-oss-120b TP2, 33.5 GB per rank in 0.93 s;</text>
+<text x="40" y="486" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">the default loader from NFS took 30.3 s.</text>
+<text x="40" y="512" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Pod Ready still includes engine init and CUDA graphs.</text>
+<line x1="520" y1="486" x2="566" y2="486" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#t11c-teal)"/>
+<text x="578" y="491" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Data flow (weight bytes)</text>
+<line x1="520" y1="512" x2="566" y2="512" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t11c-gray)"/>
+<text x="578" y="517" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Control, metadata</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t08a2a-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker><marker id="t08a2a-as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1b1f2a"/></marker><marker id="t08a2a-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t08a2a-gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#0f8a77"/></marker><marker id="t08a2a-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9730d"/></marker><marker id="t08a2a-os" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#d9730d"/></marker><marker id="t08a2a-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t08a2a-bs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2f4fd8"/></marker><marker id="t08a2a-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t08a2a-ts" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#0f8a77"/></marker><marker id="t08a2a-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t08a2a-ps" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#7a4cc2"/></marker><marker id="t08a2a-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t08a2a-rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: one MoE layer under DP/EP: dispatch and combine</text>
+<text x="30" y="100" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">1 Attention</text>
+<text x="30" y="121" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">each DP rank on</text>
+<text x="30" y="139" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">its own requests</text>
+<text x="30" y="170" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">2 Gate picks</text>
+<text x="30" y="191" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">top-k: topk_id</text>
+<text x="30" y="235" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">3 dispatch</text>
+<text x="30" y="256" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">send each token to</text>
+<text x="30" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">its experts' EP rank</text>
+<text x="30" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">4 Expert compute</text>
+<text x="30" y="351" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">local experts only</text>
+<text x="30" y="445" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">5 combine</text>
+<text x="30" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">send results home,</text>
+<text x="30" y="484" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">weighted sum</text>
+<rect x="250" y="70" width="200" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="350.0" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 0</text>
+<text x="350.0" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Attention + Gate</text>
+<circle cx="320" cy="142" r="8" fill="#aab3c2"/>
+<circle cx="350" cy="142" r="8" fill="#aab3c2"/>
+<circle cx="380" cy="142" r="8" fill="#aab3c2"/>
+<rect x="250" y="300" width="200" height="82" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="350.0" y="372" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 0: experts</text>
+<rect x="268" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="304" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E0</text>
+<rect x="360" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="396" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E1</text>
+<rect x="250" y="440" width="200" height="60" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="350.0" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">combine → next layer</text>
+<rect x="480" y="70" width="200" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="580.0" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 1</text>
+<text x="580.0" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Attention + Gate</text>
+<circle cx="550" cy="142" r="8" fill="#aab3c2"/>
+<circle cx="580" cy="142" r="8" fill="#0f8a77"/>
+<circle cx="610" cy="142" r="8" fill="#aab3c2"/>
+<rect x="480" y="300" width="200" height="82" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="580.0" y="372" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 1: experts</text>
+<rect x="498" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="534" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E2</text>
+<rect x="590" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="626" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E3</text>
+<rect x="480" y="440" width="200" height="60" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="580.0" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">combine → next layer</text>
+<rect x="710" y="70" width="200" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="810.0" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 2</text>
+<text x="810.0" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Attention + Gate</text>
+<circle cx="780" cy="142" r="8" fill="#aab3c2"/>
+<circle cx="810" cy="142" r="8" fill="#aab3c2"/>
+<circle cx="840" cy="142" r="8" fill="#aab3c2"/>
+<rect x="710" y="300" width="200" height="82" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="810.0" y="372" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 2: experts</text>
+<rect x="728" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="764" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E4</text>
+<rect x="820" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="856" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E5</text>
+<rect x="710" y="440" width="200" height="60" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="810.0" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">combine → next layer</text>
+<rect x="940" y="70" width="200" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="1040.0" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 3</text>
+<text x="1040.0" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Attention + Gate</text>
+<circle cx="1010" cy="142" r="8" fill="#aab3c2"/>
+<circle cx="1040" cy="142" r="8" fill="#d9730d"/>
+<circle cx="1070" cy="142" r="8" fill="#aab3c2"/>
+<rect x="940" y="300" width="200" height="82" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="1040.0" y="372" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">rank 3: experts</text>
+<rect x="958" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="994" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E6</text>
+<rect x="1050" y="310" width="72" height="38" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.6"/>
+<text x="1086" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">E7</text>
+<rect x="940" y="440" width="200" height="60" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.6"/>
+<text x="1040.0" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">combine → next layer</text>
+<rect x="250" y="186" width="890" height="90" rx="10" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="6,5"/>
+<text x="1132" y="206" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="end">all-to-all</text>
+<rect x="250" y="394" width="890" height="36" rx="10" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="6,5"/>
+<text x="1132" y="417" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="end">all-to-all</text>
+<polyline points="574,150 406,308" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-end="url(#t08a2a-g)"/>
+<polyline points="586,150 846,308" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-end="url(#t08a2a-g)"/>
+<polyline points="1034,150 548,308" fill="none" stroke="#d9730d" stroke-width="2.4" marker-end="url(#t08a2a-o)"/>
+<polyline points="1046,150 994,308" fill="none" stroke="#d9730d" stroke-width="2.4" marker-end="url(#t08a2a-o)"/>
+<polyline points="396,348 560,438" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-end="url(#t08a2a-g)"/>
+<polyline points="856,348 600,438" fill="none" stroke="#0f8a77" stroke-width="2.4" marker-end="url(#t08a2a-g)"/>
+<polyline points="534,348 1020,438" fill="none" stroke="#d9730d" stroke-width="2.4" marker-end="url(#t08a2a-o)"/>
+<polyline points="994,348 1000,438" fill="none" stroke="#d9730d" stroke-width="2.4" marker-end="url(#t08a2a-o)"/>
+<text x="30" y="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Data moves only for selected (token, target rank) pairs, so traffic is sparse enough for IB / RoCE across nodes.</text>
+<text x="30" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Each token shows 2 experts here; DeepSeek uses 8. Several experts on one rank need only one copy.</text>
+</svg>

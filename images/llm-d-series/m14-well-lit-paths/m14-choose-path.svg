@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760"><defs><marker id="m14f1-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m14f1-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m14f1-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m14f1-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m14f1-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker></defs><rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: Choosing a well-lit path</text>
+<text x="36" y="74" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Get Optimized Baseline working first, then add what your bottleneck needs; Operations guides layer onto any path</text>
+<rect x="330" y="96" width="420" height="74" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="540.0" y="126.48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Start: Optimized Baseline</text>
+<text x="540.0" y="152.48000000000002" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="normal" text-anchor="middle">Prefix-affinity + token-load-aware routing</text>
+<text x="160" y="210" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="middle">What hurts</text>
+<text x="565" y="210" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="middle">Foundations guide</text>
+<text x="1000" y="210" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="middle">Operations (layered)</text>
+<polyline points="540,170 540,188" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f1-blue)"/>
+<rect x="36" y="228" width="250" height="48" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="161.0" y="257.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Approx. prefix hits miss</text>
+<polyline points="288,252 414,252" fill="none" stroke="#5b6475" stroke-width="2.4" marker-end="url(#m14f1-gray)"/>
+<rect x="418" y="228" width="300" height="48" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="568.0" y="257.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Precise Prefix Cache Routing</text>
+<rect x="36" y="292" width="250" height="48" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="161.0" y="321.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">KV working set &gt; HBM</text>
+<polyline points="288,316 414,316" fill="none" stroke="#5b6475" stroke-width="2.4" marker-end="url(#m14f1-gray)"/>
+<rect x="418" y="292" width="300" height="48" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="568.0" y="321.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Tiered Prefix Cache</text>
+<rect x="36" y="356" width="250" height="48" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="161.0" y="385.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Route by predicted latency</text>
+<polyline points="288,380 414,380" fill="none" stroke="#5b6475" stroke-width="2.4" marker-end="url(#m14f1-gray)"/>
+<rect x="418" y="356" width="300" height="48" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="568.0" y="385.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Predicted Latency Routing</text>
+<rect x="36" y="420" width="250" height="48" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="161.0" y="449.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Prefill starves decode</text>
+<polyline points="288,444 414,444" fill="none" stroke="#5b6475" stroke-width="2.4" marker-end="url(#m14f1-gray)"/>
+<rect x="418" y="420" width="300" height="48" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="568.0" y="449.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">P/D Disaggregation</text>
+<rect x="36" y="484" width="250" height="48" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="161.0" y="513.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Large MoE across nodes</text>
+<polyline points="288,508 414,508" fill="none" stroke="#5b6475" stroke-width="2.4" marker-end="url(#m14f1-gray)"/>
+<rect x="418" y="484" width="300" height="48" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="568.0" y="513.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Wide Expert-Parallelism</text>
+<rect x="36" y="548" width="250" height="48" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="161.0" y="577.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Image, audio, video input</text>
+<polyline points="288,572 414,572" fill="none" stroke="#5b6475" stroke-width="2.4" marker-end="url(#m14f1-gray)"/>
+<rect x="418" y="548" width="300" height="48" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="568.0" y="577.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Multimodal / Omni Serving</text>
+<rect x="800" y="228" width="344" height="368" rx="14" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<rect x="820" y="244" width="304" height="44" rx="8" fill="#ffffff" stroke="#e2b97a" stroke-width="1.5"/>
+<text x="972" y="272" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Workload Autoscaling</text>
+<rect x="820" y="302" width="304" height="44" rx="8" fill="#ffffff" stroke="#e2b97a" stroke-width="1.5"/>
+<text x="972" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Flow Control</text>
+<rect x="820" y="360" width="304" height="44" rx="8" fill="#ffffff" stroke="#e2b97a" stroke-width="1.5"/>
+<text x="972" y="388" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Multi-Model Routing</text>
+<rect x="820" y="418" width="304" height="44" rx="8" fill="#ffffff" stroke="#e2b97a" stroke-width="1.5"/>
+<text x="972" y="446" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Batch Serving</text>
+<rect x="820" y="476" width="304" height="44" rx="8" fill="#ffffff" stroke="#e2b97a" stroke-width="1.5"/>
+<text x="972" y="504" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Rollouts</text>
+<rect x="820" y="534" width="304" height="44" rx="8" fill="#ffffff" stroke="#e2b97a" stroke-width="1.5"/>
+<text x="972" y="562" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Fast Model Actuation</text>
+<polyline points="750,133 972,133 972,188" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f1-gray)"/>
+<rect x="36" y="640" width="1108" height="80" rx="12" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="590.0" y="673.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Models: tuned recipe for one model on one accelerator</text>
+<text x="590.0" y="698.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">DeepSeek-V4, GLM-5.2, Kimi-K3.1-Pro and more, composing several Foundations</text>
+<text x="36" y="744" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">guides/README.md · docs/well-lit-paths/guides.yaml</text>
+</svg>

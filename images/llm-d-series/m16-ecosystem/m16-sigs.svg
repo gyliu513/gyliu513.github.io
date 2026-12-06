@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710">
+<defs>
+<marker id="m16-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m16-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m16-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m16-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: who owns what, and how to get involved</text>
+<rect x="32" y="80" width="560" height="206" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="52" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="start">Request path</text>
+<rect x="52" y="124" width="520" height="32" rx="6" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.2"/>
+<text x="68" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Router</text>
+<rect x="52" y="164" width="520" height="32" rx="6" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.2"/>
+<text x="68" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Inference Payload Processor</text>
+<rect x="52" y="204" width="520" height="32" rx="6" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.2"/>
+<text x="68" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG PD-Disaggregation</text>
+<rect x="52" y="244" width="520" height="32" rx="6" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.2"/>
+<text x="68" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG KV-Disaggregation</text>
+<rect x="32" y="300" width="560" height="206" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="52" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="start">Operations and evaluation</text>
+<rect x="52" y="344" width="520" height="32" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1.2"/>
+<text x="68" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Autoscaling</text>
+<rect x="52" y="384" width="520" height="32" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1.2"/>
+<text x="68" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Observability</text>
+<rect x="52" y="424" width="520" height="32" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1.2"/>
+<text x="68" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Installation</text>
+<rect x="52" y="464" width="520" height="32" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1.2"/>
+<text x="68" y="486" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Benchmarking</text>
+<rect x="32" y="520" width="560" height="166" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="52" y="550" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="start">Workloads</text>
+<rect x="52" y="564" width="520" height="32" rx="6" fill="#ffffff" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="68" y="586" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Batch Inference</text>
+<rect x="52" y="604" width="520" height="32" rx="6" fill="#ffffff" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="68" y="626" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG Agentic Inference</text>
+<rect x="52" y="644" width="520" height="32" rx="6" fill="#ffffff" stroke="#0f8a77" stroke-width="1.2"/>
+<text x="68" y="666" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">SIG RL</text>
+<text x="640" y="104" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" font-weight="bold" text-anchor="start">How to get involved</text>
+<rect x="640" y="124" width="528" height="74" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<circle cx="672" cy="161" r="16" fill="#2f4fd8"/>
+<text x="672" y="167" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+<text x="702" y="155" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">Join Slack and the calendar</text>
+<text x="702" y="180" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">llm-d.ai/slack, one channel per SIG</text>
+<line x1="904" y1="200" x2="904" y2="216" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="640" y="218" width="528" height="74" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<circle cx="672" cy="255" r="16" fill="#2f4fd8"/>
+<text x="672" y="261" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+<text x="702" y="249" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">Sit in on SIG meetings</text>
+<text x="702" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Weekly or biweekly, recordings in Drive</text>
+<line x1="904" y1="294" x2="904" y2="310" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="640" y="312" width="528" height="74" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<circle cx="672" cy="349" r="16" fill="#2f4fd8"/>
+<text x="672" y="355" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text>
+<text x="702" y="343" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">Open an issue or RFC first</text>
+<text x="702" y="368" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Especially for features, deps, new tests</text>
+<line x1="904" y1="388" x2="904" y2="404" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="640" y="406" width="528" height="74" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<circle cx="672" cy="443" r="16" fill="#2f4fd8"/>
+<text x="672" y="449" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text>
+<text x="702" y="437" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">Write a proposal for big changes</text>
+<text x="702" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Required for new public APIs, components</text>
+<line x1="904" y1="482" x2="904" y2="498" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<rect x="640" y="500" width="528" height="74" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<circle cx="672" cy="537" r="16" fill="#2f4fd8"/>
+<text x="672" y="543" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text>
+<text x="702" y="531" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">Open a PR</text>
+<text x="702" y="556" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">DCO sign-off, approved by another maintainer</text>
+</svg>

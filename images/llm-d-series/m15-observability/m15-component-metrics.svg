@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m15f2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m15f2-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m15f2-gry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="30" y="44" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: Metric prefixes and ports per component, and where they flow</text>
+<rect x="30" y="72" width="480" height="54" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="94" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">EPP (llm-d-router)</text>
+<text x="46" y="115" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_*</text>
+<text x="494" y="94" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">:9090/metrics</text>
+<path d="M510,99 C545,99 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="136" width="480" height="54" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="158" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">coordinator</text>
+<text x="46" y="179" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_coordinator_*</text>
+<text x="494" y="158" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">/metrics</text>
+<path d="M510,163 C545,163 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="200" width="480" height="54" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="222" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">pd-sidecar</text>
+<text x="46" y="243" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_disagg_sidecar_*</text>
+<text x="494" y="222" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--metrics-port, off by default</text>
+<path d="M510,227 C545,227 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="264" width="480" height="54" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="286" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">IPP</text>
+<text x="46" y="307" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ipp_*</text>
+<text x="494" y="286" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">:9090/metrics</text>
+<path d="M510,291 C545,291 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="328" width="480" height="54" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="46" y="350" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">vLLM / SGLang</text>
+<text x="46" y="371" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:*  sglang:*</text>
+<text x="494" y="350" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">:8000/metrics</text>
+<path d="M510,355 C545,355 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="392" width="480" height="54" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="46" y="414" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">llm-d-async</text>
+<text x="46" y="435" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_async_async_*</text>
+<text x="494" y="414" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">:9090/metrics</text>
+<path d="M510,419 C545,419 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="456" width="480" height="54" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="46" y="478" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">batch gateway</text>
+<text x="46" y="499" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">unprefixed: jobs_processed_total…</text>
+<text x="494" y="478" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="end">filter by namespace</text>
+<path d="M510,483 C545,483 550,290 586,290" fill="none" stroke="#b26a00" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="586" y1="290" x2="596" y2="290" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m15f2-ctl)"/>
+<rect x="600" y="210" width="252" height="160" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="616" y="244" font-size="18" fill="#b26a00" font-weight="bold" text-anchor="start">Prometheus</text>
+<rect x="616" y="260" width="40" height="20" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="636" y="275" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<text x="662" y="275" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start"></text>
+<text x="616" y="302" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ServiceMonitor / PodMonitor</text>
+<text x="616" y="336" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">No K8s: static_configs</text>
+<rect x="892" y="90" width="258" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="908" y="120" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">Grafana dashboards</text>
+<text x="908" y="146" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">12 JSON files</text>
+<text x="908" y="172" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">grafana/dashboards/</text>
+<path d="M852,290 C872,290 868,140 888,140" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m15f2-ctl)"/>
+<rect x="892" y="230" width="258" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="908" y="260" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">Alert rules</text>
+<text x="908" y="286" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">EPP / coordinator / batch gateway</text>
+<text x="908" y="312" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">alerts/*.yaml</text>
+<path d="M852,290 C872,290 868,280 888,280" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m15f2-ctl)"/>
+<rect x="892" y="370" width="258" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="908" y="400" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">Recording rules → KEDA</text>
+<text x="908" y="426" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Autoscaling signal, see M12</text>
+<text x="908" y="452" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">workload-autoscaling/</text>
+<path d="M852,290 C872,290 868,420 888,420" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m15f2-ctl)"/>
+<text x="892" y="500" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Path prefix: guides/recipes/observability/</text>
+</svg>

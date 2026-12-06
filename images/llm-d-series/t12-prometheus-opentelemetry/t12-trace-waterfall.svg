@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 660" width="1180" height="660" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t12f4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t12f4-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t12f4-gry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="30" y="44" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: How one request's trace crosses llm-d (P/D disaggregation, schematic)</text>
+<rect x="30" y="80" width="1120" height="56" rx="8" fill="#f5f7fa" opacity="0.55"/>
+<text x="42" y="104" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="start">Envoy (optional)</text>
+<text x="42" y="124" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">envoy-proxy</text>
+<rect x="30" y="146" width="1120" height="86" rx="8" fill="#e8edff" opacity="0.55"/>
+<text x="42" y="170" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">IPP</text>
+<text x="42" y="190" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm-d-ipp</text>
+<rect x="30" y="242" width="1120" height="126" rx="8" fill="#e8edff" opacity="0.55"/>
+<text x="42" y="266" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">EPP</text>
+<text x="42" y="286" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm-d-router/epp</text>
+<rect x="30" y="378" width="1120" height="96" rx="8" fill="#e8edff" opacity="0.55"/>
+<text x="42" y="402" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">pd-sidecar</text>
+<text x="42" y="422" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm-d-disagg-sidecar</text>
+<rect x="30" y="484" width="1120" height="56" rx="8" fill="#e0f4f0" opacity="0.55"/>
+<text x="42" y="508" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">vLLM prefill</text>
+<text x="42" y="528" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm-prefill</text>
+<rect x="30" y="550" width="1120" height="56" rx="8" fill="#e0f4f0" opacity="0.55"/>
+<text x="42" y="574" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">vLLM decode</text>
+<text x="42" y="594" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm-decode</text>
+<rect x="220" y="96" width="920" height="24" rx="4" fill="#ffffff" stroke="#5b6475" stroke-width="2"/>
+<text x="227" y="113" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ingress (Envoy)</text>
+<rect x="230" y="162" width="910" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="237" y="179" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">gateway.request</text>
+<rect x="240" y="192" width="150" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="247" y="209" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">request_plugins</text>
+<rect x="400" y="192" width="130" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="407" y="209" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">model_selector</text>
+<rect x="480" y="258" width="660" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="487" y="275" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">request</text>
+<rect x="495" y="288" width="645" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="502" y="305" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">request_orchestration</text>
+<rect x="510" y="318" width="95" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="517" y="335" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">tokenize</text>
+<rect x="615" y="318" width="250" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="622" y="335" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">run_scheduler_profile</text>
+<rect x="615" y="344" width="75" height="20" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="622" y="357" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">filter</text>
+<rect x="695" y="344" width="80" height="20" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="702" y="357" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">scoring</text>
+<rect x="780" y="344" width="85" height="20" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="787" y="357" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">pick</text>
+<rect x="880" y="394" width="260" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="887" y="411" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">POST /v1/chat/completions</text>
+<rect x="890" y="422" width="250" height="24" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="897" y="439" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">forward_request</text>
+<rect x="900" y="448" width="110" height="22" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="907" y="463" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">prefill</text>
+<rect x="1020" y="448" width="120" height="22" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1027" y="463" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">decode</text>
+<rect x="905" y="500" width="100" height="24" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="912" y="517" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_request</text>
+<rect x="1025" y="566" width="110" height="24" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="1032" y="583" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_request</text>
+<line x1="225" y1="120" x2="225" y2="162" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#t12f4-gry)"/>
+<line x1="538" y1="186" x2="538" y2="258" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#t12f4-gry)"/>
+<line x1="875" y1="312" x2="875" y2="394" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#t12f4-gry)"/>
+<line x1="955" y1="470" x2="955" y2="500" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#t12f4-gry)"/>
+<line x1="1080" y1="470" x2="1080" y2="566" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#t12f4-gry)"/>
+<text x="550" y="210" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">extracts traceparent from ext_proc headers</text>
+<text x="885" y="336" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">parent: traceparent set by IPP</text>
+<text x="230" y="440" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">EPP injects a new traceparent via header mutation</text>
+<text x="230" y="520" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">otelhttp Transport injects it</text>
+<text x="1140" y="640" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="end">time →</text>
+<line x1="40" y1="635" x2="80" y2="635" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="90" y="640" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Vertical lines: parent/child links within one trace_id</text>
+</svg>

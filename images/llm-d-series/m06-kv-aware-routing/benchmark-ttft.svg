@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m06bench-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m06bench-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m06bench-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m06bench-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m06bench-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="m06bench-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: Published benchmark (P90 TTFT, lower is better)</text>
+<text x="32" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">Source: llm-d blog "KV-Cache Wins You Can See" (2025-09-24), 8 vLLM pods (2 × H100 each), Qwen3-32B</text>
+<line x1="300.0" y1="110" x2="300.0" y2="400" stroke="#d5dae3" stroke-width="1"/>
+<text x="300.0" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">0 s</text>
+<line x1="420.0" y1="110" x2="420.0" y2="400" stroke="#d5dae3" stroke-width="1"/>
+<text x="420.0" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">25 s</text>
+<line x1="540.0" y1="110" x2="540.0" y2="400" stroke="#d5dae3" stroke-width="1"/>
+<text x="540.0" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">50 s</text>
+<line x1="660.0" y1="110" x2="660.0" y2="400" stroke="#d5dae3" stroke-width="1"/>
+<text x="660.0" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">75 s</text>
+<line x1="780.0" y1="110" x2="780.0" y2="400" stroke="#d5dae3" stroke-width="1"/>
+<text x="780.0" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">100 s</text>
+<text x="286" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">precise-scheduling</text>
+<rect x="300" y="134" width="3.0" height="36" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="313" y="158" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="start" font-weight="bold">0.542 s</text>
+<text x="286" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">approximate-scheduling</text>
+<rect x="300" y="202" width="149.2" height="36" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="459.1984" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" text-anchor="start" font-weight="bold">31.083 s</text>
+<text x="286" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">load-scheduling</text>
+<rect x="300" y="270" width="455.4" height="36" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="765.352" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" text-anchor="start" font-weight="bold">94.865 s</text>
+<text x="286" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">random-scheduling</text>
+<rect x="300" y="338" width="444.2" height="36" rx="4" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="754.2448" y="362" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="bold">92.551 s</text>
+<rect x="900" y="110" width="268" height="290" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="1034" y="140" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="bold">Mean TTFT / output tok/s</text>
+<text x="920" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">precise</text>
+<text x="1150" y="176" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.298 s</text>
+<text x="1150" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">8730 tok/s</text>
+<text x="920" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">approximate</text>
+<text x="1150" y="232" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">13.316 s</text>
+<text x="1150" y="254" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">6944.4 tok/s</text>
+<text x="920" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">load</text>
+<text x="1150" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">46.987 s</text>
+<text x="1150" y="310" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">4428.7 tok/s</text>
+<text x="920" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">random</text>
+<text x="1150" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">45.281 s</text>
+<text x="1150" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">4428.7 tok/s</text>
+<rect x="32" y="448" width="1136" height="86" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="52" y="478" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">The post reports ~57x lower P90 TTFT than approximate and ~25% more throughput. Workload: 150 customers,</text>
+<text x="52" y="506" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">6,000-token contexts, 1,200-token queries, 3 to 60 QPS. Measured on a Sept 2025 llm-d build, not today's defaults.</text>
+</svg>

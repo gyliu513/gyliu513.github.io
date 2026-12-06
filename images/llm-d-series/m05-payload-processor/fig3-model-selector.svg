@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="m05f3-arr-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m05f3-arr-2f4fd8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m05f3-arr-0f8a77" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m05f3-arr-7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m05f3-arr-b26a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m05f3-arr-c2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: The model selection framework, Filter → Score → Pick</text>
+<text x="30" y="70" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Scores are illustrative. The output is a model, not a pod; the target pool's EPP still picks the pod</text>
+<rect x="30" y="100" width="180" height="120" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="120" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Request</text>
+<text x="120" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">"model":</text>
+<text x="120" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">"auto/fast"</text>
+<rect x="240" y="100" width="190" height="120" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="335" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Candidates</text>
+<text x="335" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-a</text>
+<text x="335" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-b</text>
+<text x="335" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-c</text>
+<rect x="460" y="100" width="190" height="120" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="555" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Filter</text>
+<text x="555" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-group-name-filter</text>
+<text x="555" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-a, model-b</text>
+<text x="555" y="202" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c2362f" font-weight="normal" text-anchor="middle">model-c is not in group fast</text>
+<rect x="680" y="100" width="390" height="120" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="875" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Score (weighted)</text>
+<text x="700" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">inflight-requests-scorer  w=2</text>
+<text x="700" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">costguard                 w=1</text>
+<text x="700" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">session-affinity          w=1</text>
+<polyline points="211,160 238,160" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<polyline points="431,160 458,160" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<polyline points="651,160 678,160" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<rect x="680" y="250" width="390" height="76" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="875" y="278" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Weighted total</text>
+<text x="875" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-a: 0.83    model-b: 0.41</text>
+<polyline points="875,221 875,248" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<rect x="680" y="360" width="390" height="110" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="875" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Pick</text>
+<text x="875" y="414" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">Default max-score-picker, or</text>
+<text x="875" y="436" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">weighted-random-picker / random-picker</text>
+<text x="875" y="458" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="bold" text-anchor="middle">=&gt; model-a</text>
+<polyline points="875,327 875,358" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<rect x="370" y="360" width="260" height="110" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="500" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Rewrite the body</text>
+<text x="500" y="416" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">"model":"model-a"</text>
+<text x="500" y="442" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">Saved in CycleState for later</text>
+<polyline points="678,415 632,415" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<rect x="30" y="360" width="300" height="110" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="180" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Later plugins run as usual</text>
+<text x="180" y="416" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">base-model-to-header</text>
+<text x="180" y="440" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">Routing header from the new name</text>
+<polyline points="368,415 332,415" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f3-arr-2f4fd8)"/>
+<text x="30" y="510" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">If no Picker is referenced the loader adds max-score-picker; if Filters leave zero candidates the request fails.</text>
+<text x="30" y="532" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Every Scorer reference must carry a weight or the config fails to load.</text>
+</svg>

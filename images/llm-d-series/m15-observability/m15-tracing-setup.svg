@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 600" width="1180" height="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m15f4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m15f4-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m15f4-gry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="30" y="44" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: The tracing switch on each component, and where spans go</text>
+<rect x="30" y="70" width="560" height="52" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="102" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">EPP</text>
+<text x="180" y="92" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--tracing (on by default)</text>
+<text x="180" y="112" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Helm: router.tracing.enabled</text>
+<path d="M590,96 C640,96 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="132" width="560" height="52" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="164" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">IPP</text>
+<text x="180" y="164" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--tracing (on by default)</text>
+<path d="M590,158 C640,158 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="194" width="560" height="52" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="226" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">pd-sidecar</text>
+<text x="180" y="226" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--tracing (off by default)</text>
+<path d="M590,220 C640,220 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="256" width="560" height="52" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="288" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">coordinator</text>
+<text x="180" y="288" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--tracing (off by default)</text>
+<path d="M590,282 C640,282 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="318" width="560" height="52" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="46" y="350" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">vLLM</text>
+<text x="180" y="340" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--otlp-traces-endpoint</text>
+<text x="180" y="360" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--collect-detailed-traces=all</text>
+<path d="M590,344 C640,344 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="380" width="560" height="52" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="46" y="412" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">llm-d-async</text>
+<text x="180" y="412" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">on once OTEL_EXPORTER_OTLP_ENDPOINT is set</text>
+<path d="M590,406 C640,406 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="30" y="442" width="560" height="52" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="46" y="474" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">batch gateway</text>
+<text x="180" y="474" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">OTEL_TRACES_EXPORTER (default otlp)</text>
+<path d="M590,468 C640,468 640,300 690,300" fill="none" stroke="#5b6475" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="690" y1="300" x2="706" y2="300" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m15f4-gry)"/>
+<rect x="710" y="230" width="210" height="140" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="726" y="264" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">OTel Collector</text>
+<text x="726" y="292" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">OTLP gRPC :4317</text>
+<text x="726" y="320" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Drops /metrics spans,</text>
+<text x="726" y="342" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">batches and forwards</text>
+<line x1="920" y1="300" x2="956" y2="300" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m15f4-gry)"/>
+<rect x="960" y="240" width="190" height="120" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="976" y="274" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Tracing backend</text>
+<text x="976" y="302" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Jaeger, Tempo,</text>
+<text x="976" y="326" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Google Cloud Trace</text>
+<rect x="30" y="512" width="1120" height="64" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="46" y="538" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">Shared standard environment variables</text>
+<text x="46" y="562" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">OTEL_SERVICE_NAME  OTEL_EXPORTER_OTLP_ENDPOINT  OTEL_TRACES_SAMPLER  OTEL_TRACES_SAMPLER_ARG</text>
+</svg>

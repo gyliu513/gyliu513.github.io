@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+<defs>
+<marker id="m12e-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m12e-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m12e-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m12e-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m12e-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="m12e-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="28" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: Scaling prefill and decode separately on the token-aware path</text>
+<rect x="20" y="64" width="470" height="420" rx="14" fill="#fbfcfd" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="38" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">P+D co-located: one ScaledObject, two triggers</text>
+<rect x="510" y="64" width="630" height="420" rx="14" fill="#fbfcfd" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="528" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">P/D disaggregated: one ScaledObject per role</text>
+<rect x="40" y="110" width="210" height="110" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="145.0" y="152.7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">prefill-backlog-seconds</text>
+<text x="145.0" y="168.89999999999998" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">sum(inflight_tokens)/V_P</text>
+<text x="145.0" y="185.09999999999997" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">threshold 1.5 s per replica</text>
+<rect x="262" y="110" width="210" height="110" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="367.0" y="152.7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">decode-kv-utilization</text>
+<text x="367.0" y="168.89999999999998" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">sum(kv_cache_usage_perc)</text>
+<text x="367.0" y="185.09999999999997" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">threshold 0.8 per replica</text>
+<rect x="120" y="270" width="270" height="64" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="255.0" y="306.875" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">HPA takes the max of both</text>
+<rect x="344" y="259" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="365" y="275" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="120" y="384" width="270" height="70" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="255.0" y="415.425" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">one Deployment</text>
+<text x="255.0" y="434.02500000000003" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">prefill + decode</text>
+<path d="M145,222 L200,266" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<path d="M367,222 L310,266" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<path d="M255,336 L255,380" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<rect x="534" y="110" width="286" height="110" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="677.0" y="153.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">prefill ScaledObject</text>
+<text x="677.0" y="171.25" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">tokens on prefill endpoints only</text>
+<text x="677.0" y="187.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">endpoint_name=~".*prefill.*"</text>
+<rect x="774" y="99" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="795" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="552" y="270" width="250" height="64" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="677.0" y="306.875" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">HPA</text>
+<rect x="534" y="384" width="286" height="70" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="677.0" y="416.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">prefill role</text>
+<text x="677.0" y="433.70000000000005" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">DisaggregatedSetRoleScaler</text>
+<path d="M677,222 L677,266" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<path d="M677,336 L677,380" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<rect x="840" y="110" width="286" height="110" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="983.0" y="153.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">decode ScaledObject</text>
+<text x="983.0" y="171.25" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">KV on decode pods only</text>
+<text x="983.0" y="187.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">pod=~".*decode.*"</text>
+<rect x="1080" y="99" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="1101" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="858" y="270" width="250" height="64" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="983.0" y="306.875" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">HPA</text>
+<rect x="840" y="384" width="286" height="70" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="983.0" y="416.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">decode role</text>
+<text x="983.0" y="433.70000000000005" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">DisaggregatedSetRoleScaler</text>
+<path d="M983,222 L983,266" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<path d="M983,336 L983,380" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m12e-amber)"/>
+<text x="30" y="520" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Both topologies: scale up at most +1 pod per 180 s, down at most −1 per 300 s, 300 s down window</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 400" width="1160" height="400" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t12f5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t12f5-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t12f5-gry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="30" y="44" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 5: Exemplars tie one histogram sample to its trace</text>
+<rect x="30" y="80" width="250" height="120" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="112" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="start">EPP records latency</text>
+<text x="46" y="142" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ObserveWithTraceExemplar</text>
+<text x="46" y="172" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">trace_id only for sampled spans</text>
+<rect x="320" y="80" width="250" height="120" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="336" y="112" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="start">Prometheus</text>
+<text x="336" y="142" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">exemplar-storage feature on</text>
+<text x="336" y="172" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">enableFeatures</text>
+<rect x="610" y="80" width="250" height="120" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="626" y="112" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="start">Grafana latency panel</text>
+<text x="626" y="142" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">exemplarTraceIdDestinations</text>
+<text x="626" y="172" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">turns trace_id into a link</text>
+<rect x="900" y="80" width="250" height="120" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="916" y="112" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Jaeger / Tempo</text>
+<text x="916" y="142" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">opens that request's full trace</text>
+<line x1="280" y1="140" x2="316" y2="140" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f5-ctl)"/>
+<line x1="570" y1="140" x2="606" y2="140" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f5-ctl)"/>
+<line x1="860" y1="140" x2="896" y2="140" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f5-ctl)"/>
+<text x="30" y="250" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="start">/metrics must use the OpenMetrics format</text>
+<rect x="30" y="264" width="1100" height="40" rx="6" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="44" y="290" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_duration_seconds_bucket{model_name="m",le="2"} 17 # {trace_id="4bf92f35…",span_id="00f067aa…"} 1.73</text>
+<text x="30" y="350" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="start">The Prometheus feature, the Grafana link and a trace backend are all required, and none errors when missing</text>
+</svg>

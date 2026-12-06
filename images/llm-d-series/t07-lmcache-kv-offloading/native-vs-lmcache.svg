@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" width="1160" height="700">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t07c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t07c-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 2: Two integration patterns: vLLM's native OffloadingConnector vs the LMCache engine</text>
+<text x="300.0" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="middle" font-weight="bold">Native (llm-d default, CONNECTOR=native)</text>
+<text x="860.0" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#7a4cc2" text-anchor="middle" font-weight="bold">External engine (CONNECTOR=lmcache-connector)</text>
+<rect x="50" y="110" width="500" height="56" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="300.0" y="143.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM: V1 KV Connector API</text>
+<rect x="610" y="110" width="500" height="56" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="860.0" y="143.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM: V1 KV Connector API</text>
+<rect x="50" y="196" width="500" height="78" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="300.0" y="229.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">OffloadingConnector</text>
+<text x="300.0" y="252.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">CPUOffloadingSpec (default) / TieringOffloadingSpec</text>
+<line x1="300.0" y1="166" x2="300.0" y2="194" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="50" y="304" width="500" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="300.0" y="337.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU memory primary tier</text>
+<text x="300.0" y="360.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">pinned, in /dev/shm, eviction lru or arc</text>
+<line x1="300.0" y1="274" x2="300.0" y2="302" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<text x="316.0" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">GPU DMA, async</text>
+<rect x="50.0" y="420" width="153.33333333333334" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="126.66666666666667" y="449.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">fs</text>
+<text x="126.66666666666667" y="472.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">POSIX filesystem</text>
+<line x1="300.0" y1="382" x2="126.66666666666667" y2="418" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="223.33333333333334" y="420" width="153.33333333333334" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="300.0" y="449.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">obj</text>
+<text x="300.0" y="472.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">S3-compatible store</text>
+<line x1="300.0" y1="382" x2="300.0" y2="418" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="396.6666666666667" y="420" width="153.33333333333334" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="473.33333333333337" y="449.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">p2p</text>
+<text x="473.33333333333337" y="472.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">peers' CPU tiers</text>
+<line x1="300.0" y1="382" x2="473.33333333333337" y2="418" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<text x="300.0" y="518" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">secondary_tiers: looked up in order, promoted via CPU</text>
+<rect x="610" y="196" width="500" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="860.0" y="229.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">LMCacheConnectorV1</text>
+<text x="860.0" y="252.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">adapter: forwards lookup / store / load</text>
+<line x1="860.0" y1="166" x2="860.0" y2="194" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="610" y="304" width="500" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="860.0" y="337.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">LMCache engine</text>
+<text x="860.0" y="360.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">own index, memory pool, eviction, async I/O</text>
+<line x1="860.0" y1="274" x2="860.0" y2="302" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="610.0" y="420" width="153.33333333333334" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="686.6666666666666" y="449.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU</text>
+<text x="686.6666666666666" y="472.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">local DRAM</text>
+<line x1="860.0" y1="382" x2="686.6666666666666" y2="418" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="783.3333333333334" y="420" width="153.33333333333334" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="860.0" y="449.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Disk</text>
+<text x="860.0" y="472.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">local SSD</text>
+<line x1="860.0" y1="382" x2="860.0" y2="418" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<rect x="956.6666666666667" y="420" width="153.33333333333334" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1033.3333333333335" y="449.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Remote</text>
+<text x="1033.3333333333335" y="472.45" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">Redis, S3, ...</text>
+<line x1="860.0" y1="382" x2="1033.3333333333335" y2="418" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07c-a)"/>
+<text x="860.0" y="518" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">also non-prefix reuse such as CacheBlend (LMCache docs)</text>
+<rect x="50" y="548" width="1060" height="126" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="76" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">• Native: ships with vLLM, no extra process, one flag: --kv-offloading-backend native; SGLang's equivalent is HiCache</text>
+<text x="76" y="618" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">• LMCache: versioned on its own, more backends and features, but one more component to upgrade, tune and watch</text>
+<text x="76" y="652" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">• llm-d's stance: start with native; switch to LMCache or Mooncake Store only for a capability native lacks</text>
+</svg>

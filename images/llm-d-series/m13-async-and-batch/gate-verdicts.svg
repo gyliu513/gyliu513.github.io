@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620">
+<defs><marker id="m13f3-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m13f3-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m13f3-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m13f3-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="m13f3-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m13f3-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker></defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold">Figure 3: Four ways a message can leave a gate, and six priority lanes</text>
+<rect x="30" y="90" width="150" height="56" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="105.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Pulled from queue</text>
+<rect x="210" y="90" width="160" height="56" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="290.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Queue-level gate</text>
+<rect x="400" y="90" width="140" height="56" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="470.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Merged lane</text>
+<rect x="570" y="90" width="160" height="56" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="650.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Pool-level gate</text>
+<rect x="760" y="90" width="160" height="56" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="840.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Send to Router</text>
+<rect x="950" y="90" width="170" height="56" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1035.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Write result</text>
+<path d="M180,118.0 L206,118.0" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m13f3-blue)"/>
+<path d="M370,118.0 L396,118.0" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m13f3-blue)"/>
+<path d="M540,118.0 L566,118.0" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m13f3-blue)"/>
+<path d="M730,118.0 L756,118.0" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m13f3-blue)"/>
+<path d="M920,118.0 L946,118.0" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m13f3-blue)"/>
+<rect x="150" y="200" width="260" height="56" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="280" y="224" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="middle">Refuse: back to queue</text>
+<text x="280" y="244" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">redelivered later</text>
+<rect x="440" y="200" width="230" height="56" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="555" y="224" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">Wait: worker parks</text>
+<text x="555" y="244" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">(pool level only)</text>
+<rect x="700" y="200" width="230" height="56" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="815" y="224" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="bold" text-anchor="middle">Drop: error result</text>
+<text x="815" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">GATE_DROPPED</text>
+<path d="M270,146 L270,196" fill="none" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m13f3-amber)"/>
+<path d="M620,146 L620,160 L330,160 L330,196" fill="none" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m13f3-amber)"/>
+<path d="M650,146 L650,170 L560,170 L560,196" fill="none" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#m13f3-teal)"/>
+<path d="M680,146 L680,170 L800,170 L800,196" fill="none" stroke="#c2362f" stroke-width="2.5" marker-end="url(#m13f3-red)"/>
+<path d="M230,146 L230,175 L750,175 L750,196" fill="none" stroke="#c2362f" stroke-width="2.5" marker-end="url(#m13f3-red)"/>
+<rect x="950" y="200" width="200" height="56" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="1050" y="233" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" font-weight="bold" text-anchor="middle">429 / 5xx / conn. failure</text>
+<path d="M840,146 L840,165 L1050,165 L1050,196" fill="none" stroke="#c2362f" stroke-width="2.5" marker-end="url(#m13f3-red)"/>
+<rect x="950" y="290" width="200" height="46" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="1050" y="319" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Deadline passed?</text>
+<path d="M1050,256 L1050,286" fill="none" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m13f3-gray)"/>
+<rect x="640" y="290" width="270" height="56" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="775" y="313" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="middle">No: retry with backoff</text>
+<text x="775" y="333" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">(from 2s, capped at 60s)</text>
+<path d="M950,313 L914,313" fill="none" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m13f3-amber)"/>
+<path d="M640,318 L280,318 L280,260" fill="none" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m13f3-amber)"/>
+<rect x="950" y="360" width="200" height="40" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="1050" y="385" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c2362f" font-weight="bold" text-anchor="middle">Yes: DEADLINE_EXCEEDED</text>
+<path d="M1050,336 L1050,356" fill="none" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m13f3-gray)"/>
+<text x="32" y="420" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">The horizontal main line is Continue: let it through</text>
+<text x="32" y="460" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="start">tier-priority merge policy: classification x tier = six strict lanes (0 goes first)</text>
+<rect x="32" y="480" width="172" height="80" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="54" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#0f8a77" font-weight="bold" text-anchor="middle">0</text>
+<text x="132" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">reserved</text>
+<text x="132" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">interactive</text>
+<path d="M204,520 L219,520" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#m13f3-gray)"/>
+<rect x="222" y="480" width="172" height="80" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="244" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#0f8a77" font-weight="bold" text-anchor="middle">1</text>
+<text x="322" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">reserved</text>
+<text x="322" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">async</text>
+<path d="M394,520 L409,520" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#m13f3-gray)"/>
+<rect x="412" y="480" width="172" height="80" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="434" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#0f8a77" font-weight="bold" text-anchor="middle">2</text>
+<text x="512" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">reserved</text>
+<text x="512" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">batch</text>
+<path d="M584,520 L599,520" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#m13f3-gray)"/>
+<rect x="602" y="480" width="172" height="80" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="624" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#b26a00" font-weight="bold" text-anchor="middle">3</text>
+<text x="702" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">overflow</text>
+<text x="702" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">interactive</text>
+<path d="M774,520 L789,520" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#m13f3-gray)"/>
+<rect x="792" y="480" width="172" height="80" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="814" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#b26a00" font-weight="bold" text-anchor="middle">4</text>
+<text x="892" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">overflow</text>
+<text x="892" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">async</text>
+<path d="M964,520 L979,520" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#m13f3-gray)"/>
+<rect x="982" y="480" width="172" height="80" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="1004" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#b26a00" font-weight="bold" text-anchor="middle">5</text>
+<text x="1082" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="middle">overflow</text>
+<text x="1082" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">batch</text>
+<text x="32" y="595" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">reserved / overflow comes from redis-quota in classifying mode; tier comes from queue labels</text>
+</svg>

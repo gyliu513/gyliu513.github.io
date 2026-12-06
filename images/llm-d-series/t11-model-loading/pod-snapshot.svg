@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="520" viewBox="0 0 1160 520">
+<defs>
+<marker id="t11d-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t11d-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t11d-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t11d-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t11d-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t11d-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: Pod snapshots: the first pod checkpoints, later pods restore</text>
+<rect x="1080" y="30" width="44" height="22" rx="5" fill="#fdf0dc"/><text x="1102" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<text x="36" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">First pod: cold start, then create the snapshot (about 5.5 min)</text>
+<rect x="36" y="110" width="196" height="86" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="134.0" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Load weights</text>
+<text x="134.0" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">download + to HBM</text>
+<line x1="234" y1="153" x2="260" y2="153" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="262" y="110" width="196" height="86" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="360.0" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Init engine</text>
+<text x="360.0" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">KV cache, CUDA graphs</text>
+<line x1="460" y1="153" x2="486" y2="153" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="488" y="110" width="196" height="86" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="586.0" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Offload weights</text>
+<text x="586.0" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">engine.sleep(level=1)</text>
+<line x1="686" y1="153" x2="712" y2="153" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="714" y="110" width="196" height="86" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="812.0" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Purge disk copy</text>
+<text x="812.0" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">MODEL_CACHE_DIR</text>
+<line x1="912" y1="153" x2="938" y2="153" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="940" y="110" width="196" height="86" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1038.0" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Checkpoint, upload</text>
+<text x="1038.0" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">/proc/gvisor/checkpoint</text>
+<rect x="940" y="260" width="196" height="70" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1038.0" y="291" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Snapshot in GCS</text>
+<text x="1038.0" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">pages.img</text>
+<line x1="1038.0" y1="198" x2="1038.0" y2="256" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#t11d-purple)"/>
+<text x="36" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Every later pod: restore from the snapshot</text>
+<rect x="36" y="400" width="196" height="86" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="134.0" y="436" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">Pull and start</text>
+<text x="134.0" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">about 6 s</text>
+<line x1="234" y1="443" x2="260" y2="443" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="262" y="400" width="196" height="86" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="360.0" y="436" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Stream-restore</text>
+<text x="360.0" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">about 8 s</text>
+<line x1="460" y1="443" x2="486" y2="443" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="488" y="400" width="196" height="86" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="586.0" y="436" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Weights to GPU</text>
+<text x="586.0" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">engine.wake_up()</text>
+<line x1="686" y1="443" x2="712" y2="443" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t11d-gray)"/>
+<rect x="714" y="400" width="196" height="86" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="812.0" y="436" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Ready</text>
+<text x="812.0" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">GET /v1/models</text>
+<path d="M940,295 L442,295 L442,396" fill="none" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#t11d-purple)"/>
+<text x="454" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" font-weight="normal" text-anchor="start">streamed on demand</text>
+<text x="940" y="436" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="start">18 s total</text>
+<text x="940" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">vs. a 4 min 37 s cold start</text>
+</svg>

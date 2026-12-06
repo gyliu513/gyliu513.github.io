@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+<defs>
+<marker id="t11f-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t11f-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t11f-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t11f-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t11f-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t11f-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 6: Cold-start time bounds how aggressive autoscaling can be</text>
+<line x1="90" y1="460" x2="850" y2="460" stroke="#1b1f2a" stroke-width="1.5"/>
+<line x1="90" y1="460" x2="90" y2="130" stroke="#1b1f2a" stroke-width="1.5"/>
+<text x="850" y="488" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="end">time</text>
+<text x="80" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">capacity / demand</text>
+<polyline points="90,370 170,370 170,190 850,190" fill="none" stroke="#1b1f2a" stroke-width="3"/>
+<polygon points="170,190 590,190 590,370 170,370" fill="#fde8e6" opacity="0.8"/>
+<polygon points="170,190 220,190 220,370 170,370" fill="#e0f4f0"/>
+<polyline points="90,373 590,373 590,193 850,193" fill="none" stroke="#c2362f" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="90,376 220,376 220,196 850,196" fill="none" stroke="#0f8a77" stroke-width="3"/>
+<text x="170" y="484" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">demand rises</text>
+<line x1="170" y1="460" x2="170" y2="468" stroke="#1b1f2a"/>
+<line x1="170" y1="410" x2="590" y2="410" stroke="#c2362f" stroke-width="1.5"/>
+<text x="380.0" y="432" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" font-weight="normal" text-anchor="middle">Tw ≈ 4 min: Qwen3-8B TP1 cold start</text>
+<text x="420.0" y="285.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" font-weight="bold" text-anchor="middle">SLO violations the whole time</text>
+<text x="228" y="176" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="start">Tw cut to seconds</text>
+<line x1="880" y1="120" x2="920" y2="120" stroke="#1b1f2a" stroke-width="3"/>
+<text x="930" y="125" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Demand</text>
+<line x1="880" y1="150" x2="920" y2="150" stroke="#c2362f" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="930" y="155" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Ready capacity (slow start)</text>
+<line x1="880" y1="180" x2="920" y2="180" stroke="#0f8a77" stroke-width="3"/>
+<text x="930" y="185" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Ready capacity (fast start)</text>
+<text x="880" y="240" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">Effect on autoscaling</text>
+<text x="880" y="264" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Scale-up window ≈ cold-start time</text>
+<text x="880" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Slow starts need more warm replicas</text>
+<text x="880" y="312" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Fast starts allow scale to zero</text>
+<text x="36" y="530" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Illustration, not measured data. The 240 s cold start and 300 s window come from docs/architecture/autoscaling/keda-epp.md.</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="754" viewBox="0 0 1220 754">
+<defs>
+<marker id="m02c-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m02c-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m02c-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m02c-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m02c-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: The llm-d repository map (2026-11-21)</text>
+<text x="40" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Grouped by the COMPONENTS.md criteria; * = not in its roster, classified here by whether it is on the request path</text>
+<rect x="40" y="96" width="580" height="46" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="60" y="125" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">llm-d/llm-d: docs, guides, recipes, releases</text>
+<rect x="40" y="156" width="580" height="236" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2.5"/>
+<text x="60" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d org · core (on the request path)</text>
+<rect x="60" y="202" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="68" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-router</text>
+<rect x="336" y="202" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="344" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-inference-payload-processor *</text>
+<rect x="60" y="246" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="68" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-kv-cache</text>
+<rect x="336" y="246" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="344" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-latency-predictor</text>
+<rect x="60" y="290" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="68" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-async</text>
+<rect x="336" y="290" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="344" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-batch-gateway</text>
+<rect x="60" y="334" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="68" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-autoscaling</text>
+<rect x="336" y="334" width="268" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="344" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-api-extensions *</text>
+<rect x="40" y="436" width="580" height="150" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2.5"/>
+<text x="60" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">llm-d org · ecosystem (off the request path)</text>
+<rect x="60" y="482" width="268" height="34" rx="6" fill="#ffffff" stroke="#8fd0c4" stroke-width="1.2"/>
+<text x="68" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-benchmark</text>
+<rect x="336" y="482" width="268" height="34" rx="6" fill="#ffffff" stroke="#8fd0c4" stroke-width="1.2"/>
+<text x="344" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-inference-sim</text>
+<rect x="60" y="526" width="268" height="34" rx="6" fill="#ffffff" stroke="#8fd0c4" stroke-width="1.2"/>
+<text x="68" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-prism</text>
+<rect x="336" y="526" width="268" height="34" rx="6" fill="#ffffff" stroke="#8fd0c4" stroke-width="1.2"/>
+<text x="344" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-pd-utils *</text>
+<line x1="200" y1="432" x2="200" y2="396" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#m02c-teal)"/>
+<text x="212" y="420" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="start">ecosystem can be promoted once on the request path</text>
+<rect x="680" y="96" width="516" height="598" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="700" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">llm-d-incubation: incubating, no stability promise</text>
+<rect x="696" y="146" width="484" height="118" rx="8" fill="#ffffff" stroke="#e7c48f" stroke-width="1.2"/>
+<text x="710" y="168" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">Planning, simulation, cost</text>
+<text x="710" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-planner</text>
+<text x="946" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-inference-cost</text>
+<text x="710" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-scaling-manager</text>
+<text x="946" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-perf-simulator</text>
+<text x="710" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">ig-wva</text>
+<rect x="696" y="276" width="484" height="144" rx="8" fill="#ffffff" stroke="#e7c48f" stroke-width="1.2"/>
+<text x="710" y="298" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">Deploy, validate, tooling</text>
+<text x="710" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">hermes</text>
+<text x="946" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-validate</text>
+<text x="710" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-lens</text>
+<text x="946" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-modelservice</text>
+<text x="710" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-infra-providers</text>
+<text x="946" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-skills</text>
+<text x="710" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-demos</text>
+<rect x="696" y="432" width="484" height="118" rx="8" fill="#ffffff" stroke="#e7c48f" stroke-width="1.2"/>
+<text x="710" y="454" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">Runtime and resilience</text>
+<text x="710" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-fast-model-actuation</text>
+<text x="946" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-resiliency-operator</text>
+<text x="710" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">kv-cache-evictor</text>
+<text x="946" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">weight-propagation-interface</text>
+<text x="710" y="530" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">secure-inference</text>
+<rect x="696" y="562" width="484" height="118" rx="8" fill="#ffffff" stroke="#e7c48f" stroke-width="1.2"/>
+<text x="710" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">Routing and new directions</text>
+<text x="710" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-semantic-classifier</text>
+<text x="946" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">inference-payload-processor-rs</text>
+<text x="710" y="634" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-rl</text>
+<text x="946" y="634" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-rl-time-slicing</text>
+<text x="710" y="660" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">py-inference-scheduler</text>
+<line x1="676" y1="274" x2="624" y2="274" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02c-amber)"/>
+<line x1="676" y1="510" x2="624" y2="510" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02c-amber)"/>
+<text x="40" y="616" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" font-weight="bold" text-anchor="start">Orange arrows: graduation needs a PR naming the role and maintainer sign-off</text>
+<text x="40" y="730" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Not shown: archived repos (llm-d-routing-sidecar, llm-d-deployer, ...), coordinator (merged into llm-d-router), and CI / template / website repos</text>
+</svg>

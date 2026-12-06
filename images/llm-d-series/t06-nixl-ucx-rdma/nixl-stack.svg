@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 600" width="1160" height="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="f3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="f3-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="f3-ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="f3-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="f3-at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="f3-am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="44" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 3: The KV transfer stack, from inference engine to wire</text>
+<text x="997.0" y="84" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="bold">Where you configure it</text>
+<rect x="32" y="100" width="150" height="78" rx="8" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="107.0" y="145.0" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">Engine</text>
+<rect x="32" y="196" width="150" height="78" rx="8" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="107.0" y="241.0" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">Transfer library</text>
+<rect x="32" y="292" width="150" height="78" rx="8" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="107.0" y="337.0" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">NIXL backend</text>
+<rect x="32" y="388" width="150" height="78" rx="8" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="107.0" y="433.0" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">UCX transports</text>
+<rect x="32" y="484" width="150" height="78" rx="8" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="107.0" y="529.0" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">Fabric</text>
+<rect x="196.0" y="100" width="312.0" height="78" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="352.0" y="145.03500000000003" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">vLLM NixlConnector</text>
+<rect x="524.0" y="100" width="312.0" height="78" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="680.0" y="145.03500000000003" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">SGLang (nixl backend)</text>
+<rect x="196" y="196" width="640" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="516.0" y="226" font-size="15" fill="#1b1f2a" text-anchor="middle">NIXL agent: register memory, swap metadata, async READ / WRITE, notify</text>
+<rect x="322.0" y="238" width="120" height="26" rx="6" fill="#ffffff" stroke="#7a4cc2"/>
+<text x="382.0" y="256" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="bold">VRAM</text>
+<rect x="456.0" y="238" width="120" height="26" rx="6" fill="#ffffff" stroke="#7a4cc2"/>
+<text x="516.0" y="256" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="bold">DRAM</text>
+<rect x="590.0" y="238" width="120" height="26" rx="6" fill="#ffffff" stroke="#7a4cc2"/>
+<text x="650.0" y="256" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Storage</text>
+<rect x="196.0" y="292" width="202.66666666666666" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="297.3333333333333" y="337.03499999999997" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">UCX (default)</text>
+<rect x="414.66666666666663" y="292" width="202.66666666666666" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="516.0" y="337.03499999999997" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">UCCL</text>
+<rect x="633.3333333333333" y="292" width="202.66666666666666" height="78" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="734.6666666666666" y="337.03499999999997" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">libfabric</text>
+<rect x="196.0" y="388" width="120.0" height="78" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="256.0" y="432.325" font-size="15" fill="#1b1f2a" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">rc / rc_mlx5</text>
+<rect x="326.0" y="388" width="120.0" height="78" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="386.0" y="432.325" font-size="15" fill="#1b1f2a" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">tcp</text>
+<rect x="456.0" y="388" width="120.0" height="78" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="516.0" y="432.325" font-size="15" fill="#1b1f2a" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">cuda_copy</text>
+<rect x="586.0" y="388" width="120.0" height="78" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="646.0" y="432.325" font-size="15" fill="#1b1f2a" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">cuda_ipc</text>
+<rect x="716.0" y="388" width="120.0" height="78" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="776.0" y="432.325" font-size="15" fill="#1b1f2a" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sm</text>
+<line x1="297.3333333333333" y1="370" x2="297.3333333333333" y2="386" stroke="#5b6475" stroke-width="2" marker-end="url(#f3-am)"/>
+<rect x="196.0" y="484" width="151.0" height="78" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="271.5" y="528.6800000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">InfiniBand</text>
+<rect x="359.0" y="484" width="151.0" height="78" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="434.5" y="528.6800000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">RoCE v2</text>
+<rect x="522.0" y="484" width="151.0" height="78" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="597.5" y="528.6800000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">EFA</text>
+<rect x="685.0" y="484" width="151.0" height="78" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="760.5" y="528.6800000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">TCP/IP Ethernet</text>
+<rect x="862" y="114" width="270" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="997.0" y="144.0" font-size="14" fill="#b26a00" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--kv-transfer-config</text>
+<line x1="860" y1="139.0" x2="840" y2="139.0" stroke="#b26a00" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="862" y="306" width="270" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="997.0" y="336.0" font-size="14" fill="#b26a00" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">backends: ["UCX"]</text>
+<line x1="860" y1="331.0" x2="840" y2="331.0" stroke="#b26a00" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="862" y="402" width="270" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="997.0" y="432.0" font-size="14" fill="#b26a00" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">UCX_TLS / UCX_NET_DEVICES</text>
+<line x1="860" y1="427.0" x2="840" y2="427.0" stroke="#b26a00" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="862" y="498" width="270" height="50" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="997.0" y="528.0" font-size="14" fill="#b26a00" text-anchor="middle">rdma/* devices, NIC affinity</text>
+<line x1="860" y1="523.0" x2="840" y2="523.0" stroke="#b26a00" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="196" y="586" font-size="14" fill="#5b6475" text-anchor="start">Side channel: engines first swap NIXL metadata over TCP (default port 5600)</text>
+</svg>

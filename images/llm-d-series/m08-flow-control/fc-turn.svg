@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: turn-priority scoring: deeper sessions go first, waiting earns credit</text>
+<text x="40" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">score = turnNumber + turnPriorityTimeWeight × headWaitSeconds   (weight 0.05)</text>
+<text x="40" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Session A</text>
+<text x="40" y="164" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">turn 12, just arrived</text>
+<rect x="300" y="120" width="600" height="40" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="910.0" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">12</text>
+<text x="40" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Session B</text>
+<text x="40" y="244" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">turn 3, waited 40 s</text>
+<rect x="300" y="200" width="150" height="40" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<rect x="450" y="200" width="100.0" height="40" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="560.0" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">5</text>
+<text x="40" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Session C</text>
+<text x="40" y="324" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">turn 1, waited 100 s</text>
+<rect x="300" y="280" width="50" height="40" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<rect x="350" y="280" width="250.0" height="40" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="610.0" y="306" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">6</text>
+<text x="950" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="start" font-weight="bold">A dispatches first</text>
+<line x1="300" y1="360" x2="900" y2="360" stroke="#5b6475" stroke-width="1.5"/>
+<line x1="300" y1="360" x2="300" y2="366" stroke="#5b6475"/>
+<text x="300" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">0</text>
+<line x1="400" y1="360" x2="400" y2="366" stroke="#5b6475"/>
+<text x="400" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">2</text>
+<line x1="500" y1="360" x2="500" y2="366" stroke="#5b6475"/>
+<text x="500" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">4</text>
+<line x1="600" y1="360" x2="600" y2="366" stroke="#5b6475"/>
+<text x="600" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">6</text>
+<line x1="700" y1="360" x2="700" y2="366" stroke="#5b6475"/>
+<text x="700" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">8</text>
+<line x1="800" y1="360" x2="800" y2="366" stroke="#5b6475"/>
+<text x="800" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">10</text>
+<line x1="900" y1="360" x2="900" y2="366" stroke="#5b6475"/>
+<text x="900" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">12</text>
+<text x="600" y="404" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">score (in turns)</text>
+<rect x="40" y="356" width="22" height="16" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="70" y="370" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">turn depth</text>
+<rect x="40" y="384" width="22" height="16" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="70" y="398" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">wait credit</text>
+<rect x="40" y="420" width="1030" height="84" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="60" y="446" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" text-anchor="start" font-weight="bold">Deepest session a newcomer can catch = weight × TTL</text>
+<text x="60" y="472" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">0.05 × 60 s (global default) = 3 turns</text>
+<text x="60" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">0.05 × 9000 s (guide's band -1) = 450 turns</text>
+</svg>

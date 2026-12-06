@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" width="1200" height="830"><rect width="100%" height="100%" rx="16" fill="#ffffff"/><defs><marker id="pd-request-flow-arr-2f4fd8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f4fd8"/></marker><marker id="pd-request-flow-arr-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5b6475"/></marker><marker id="pd-request-flow-arr-7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7a4cc2"/></marker></defs>
+<text x="30" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: the full path of one P/D request (vLLM + NixlConnector)</text>
+<rect x="30" y="80" width="150" height="64" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="105" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Client</text>
+<rect x="240" y="80" width="220" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="350" y="118" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Gateway proxy (Envoy)</text>
+<rect x="560" y="66" width="610" height="92" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="865" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP · disagg-profile-handler</text>
+<text x="865" y="134" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">pick D (decode profile) → decider → pick P (prefill profile)</text>
+<text x="560" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Returns: target = D's address; header x-llm-d-prefiller-host-port = P's address</text>
+<rect x="30" y="250" width="720" height="300" rx="14" fill="#f7fcfb" stroke="#0f8a77" stroke-width="2"/>
+<text x="50" y="278" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">Decode Pod (llm-d.ai/role=decode)</text>
+<rect x="830" y="250" width="340" height="300" rx="14" fill="#f7fcfb" stroke="#0f8a77" stroke-width="2"/>
+<text x="850" y="278" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">Prefill Pod (llm-d.ai/role=prefill)</text>
+<rect x="690" y="518" width="44" height="22" rx="5" fill="#fdf0dc"/>
+<text x="712" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="1110" y="518" width="44" height="22" rx="5" fill="#fdf0dc"/>
+<text x="1132" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="60" y="300" width="270" height="110" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="195.0" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM decode</text>
+<text x="195.0" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">:8200 · kv_consumer</text>
+<text x="195.0" y="388" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">NixlConnector</text>
+<rect x="450" y="300" width="270" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="585.0" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">pd-sidecar</text>
+<text x="585.0" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">:8000 · --kv-connector=nixlv2</text>
+<text x="585.0" y="388" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">native sidecar container</text>
+<rect x="860" y="300" width="280" height="110" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1000.0" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM prefill</text>
+<text x="1000.0" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">:8000 · kv_producer</text>
+<text x="1000.0" y="388" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">NIXL side channel :5600</text>
+<rect x="60" y="440" width="270" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="195" y="481" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">KV cache (GPU memory)</text>
+<rect x="860" y="440" width="280" height="70" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1000" y="481" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">KV cache (GPU memory)</text>
+<path d="M 180 112 L 236 112" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#pd-request-flow-arr-2f4fd8)"/>
+<circle cx="208" cy="92" r="13" fill="#1b1f2a"/>
+<text x="208" y="97" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+<path d="M 460 100 L 556 100" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pd-request-flow-arr-5b6475)"/>
+<path d="M 560 128 L 464 128" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pd-request-flow-arr-5b6475)"/>
+<circle cx="510" cy="114" r="13" fill="#1b1f2a"/>
+<text x="510" y="119" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+<path d="M 350 144 L 350 215 L 585 215 L 585 296" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#pd-request-flow-arr-2f4fd8)"/>
+<circle cx="470" cy="215" r="13" fill="#1b1f2a"/>
+<text x="470" y="220" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text>
+<path d="M 720 325 L 856 325" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#pd-request-flow-arr-2f4fd8)"/>
+<circle cx="790" cy="325" r="13" fill="#1b1f2a"/>
+<text x="790" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text>
+<path d="M 860 385 L 724 385" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#pd-request-flow-arr-2f4fd8)"/>
+<circle cx="790" cy="385" r="13" fill="#1b1f2a"/>
+<text x="790" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text>
+<path d="M 450 330 L 334 330" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#pd-request-flow-arr-2f4fd8)"/>
+<circle cx="392" cy="330" r="13" fill="#1b1f2a"/>
+<text x="392" y="335" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">6</text>
+<path d="M 330 385 L 446 385" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#pd-request-flow-arr-2f4fd8)"/>
+<circle cx="392" cy="385" r="13" fill="#1b1f2a"/>
+<text x="392" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">8</text>
+<path d="M 1000 510 L 1000 585 L 195 585 L 195 514" fill="none" stroke="#7a4cc2" stroke-width="3" marker-end="url(#pd-request-flow-arr-7a4cc2)"/>
+<circle cx="600" cy="585" r="13" fill="#7a4cc2"/>
+<text x="600" y="590" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">7</text>
+<text x="620" y="610" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="start">NIXL · RDMA READ</text>
+<text x="40" y="650" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">① The client sends an OpenAI-style request to the gateway</text>
+<text x="40" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">② The gateway asks the EPP over ext_proc; the EPP picks D and P and writes P into x-llm-d-prefiller-host-port</text>
+<text x="40" y="694" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">③ The gateway forwards the request to port 8000 of D's Pod, where pd-sidecar receives it</text>
+<text x="40" y="716" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">④ The sidecar sends the same request to P with max_tokens=1 and kv_transfer_params.do_remote_decode=true</text>
+<text x="40" y="738" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">⑤ P runs prefill, keeps the KV in GPU memory, and returns kv_transfer_params (block ids, engine id, ...)</text>
+<text x="40" y="760" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">⑥ The sidecar puts those params into the original request (do_remote_prefill=true) and calls local vLLM decode</text>
+<text x="40" y="782" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">⑦ D's NixlConnector RDMA-reads the blocks from P's GPU memory, then notifies P to free them</text>
+<text x="40" y="804" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">⑧ D generates token by token and streams back through the sidecar and the gateway</text>
+</svg>

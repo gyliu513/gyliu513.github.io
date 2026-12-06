@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="600" viewBox="0 0 1160 600">
+<defs>
+<marker id="t10b-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t10b-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t10b-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t10b-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t10b-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t10b-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="28" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: KEDA components and who owns what</text>
+<text x="40" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="start">Objects you write</text>
+<rect x="40" y="104" width="290" height="96" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="185.0" y="140.29999999999998" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#b26a00" font-weight="bold" text-anchor="middle">ScaledObject</text>
+<text x="185.0" y="159.6" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">target, min/max, triggers</text>
+<text x="185.0" y="177.15" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">behavior, scalingModifiers</text>
+<rect x="284" y="93" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="305" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="40" y="252" width="290" height="76" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="185.0" y="286.425" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">TriggerAuthentication</text>
+<text x="185.0" y="305.02500000000003" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">Secrets, bearer token, TLS</text>
+<rect x="284" y="241" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="305" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<path d="M185,202 L185,248" fill="none" stroke="#5b6475" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-gray)"/>
+<text x="195" y="232" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">refers to</text>
+<rect x="400" y="76" width="420" height="300" rx="14" fill="#fffaf2" stroke="#b26a00" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="420" y="102" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">KEDA core components (plus admission webhooks)</text>
+<rect x="424" y="118" width="372" height="118" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="610.0" y="156.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="middle">keda-operator</text>
+<text x="610.0" y="175.14999999999998" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">controller: reconciles ScaledObjects</text>
+<text x="610.0" y="192.7" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">dozens of built-in scalers</text>
+<text x="610.0" y="210.25" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">handles 0 ↔ 1 itself</text>
+<rect x="424" y="262" width="372" height="94" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="610.0" y="296.325" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">keda-operator-metrics-apiserver</text>
+<text x="610.0" y="314.575" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">publishes scaler values on</text>
+<text x="610.0" y="332.125" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">the External Metrics API</text>
+<path d="M332,150 L420,150" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-amber)"/>
+<path d="M610,238 L610,258" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-amber)"/>
+<rect x="900" y="100" width="220" height="130" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="1010.0" y="143.875" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Event sources</text>
+<text x="1010.0" y="162.475" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">Prometheus</text>
+<text x="1010.0" y="180.025" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">Kafka / RabbitMQ</text>
+<text x="1010.0" y="197.57500000000002" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">cloud queues, databases …</text>
+<path d="M798,166 L896,166" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-amber)"/>
+<text x="1010" y="254" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">scalers query metrics</text>
+<rect x="424" y="440" width="372" height="100" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="610.0" y="477.65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">HPA keda-hpa-&lt;name&gt;</text>
+<text x="610.0" y="496.25" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">created, updated, deleted by KEDA</text>
+<text x="610.0" y="513.8000000000001" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" font-weight="normal" text-anchor="middle">never add a second HPA</text>
+<rect x="750" y="429" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="771" y="445" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<path d="M610,358 L610,436" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-amber)"/>
+<text x="620" y="402" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">HPA reads external metric every ~15 s</text>
+<path d="M424,196 L372,196 L372,490 L420,490" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-amber)"/>
+<text x="362" y="420" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="end">creates and owns</text>
+<rect x="890" y="440" width="240" height="100" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1010.0" y="487.425" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Target workload</text>
+<text x="1010.0" y="505.375" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">Deployment, StatefulSet, /scale CRD</text>
+<path d="M798,500 L886,500" fill="none" stroke="#0f8a77" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-teal)"/>
+<text x="842" y="492" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">1 ↔ N</text>
+<path d="M798,210 L850,210 L850,470 L886,470" fill="none" stroke="#0f8a77" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#t10b-teal)"/>
+<text x="860" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="start">0 ↔ 1</text>
+<text x="40" y="580" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Dashed: control signals and metrics</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t05loop-d-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="t05loop-s-1b1f2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker></defs>
+<text x="30.0" y="42.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: The SLO-aware autoscaling loop (llm-d slo-aware guide)</text>
+<rect x="40" y="90" width="300" height="104" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="190.0" y="127.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">EPP latency histograms</text>
+<text x="190.0" y="147.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">predicted first, actual as fallback</text>
+<text x="190.0" y="167.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">P90 TTFT, P90 TPOT</text>
+<rect x="400" y="90" width="300" height="104" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="550.0" y="127.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="middle" font-weight="bold">① Raw saturation</text>
+<text x="550.0" y="147.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">s_raw = max(TTFT/S_ttft,</text>
+<text x="550.0" y="167.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">TPOT/S_tpot), idle reads 0</text>
+<rect x="760" y="90" width="300" height="104" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="910.0" y="127.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="middle" font-weight="bold">① Clamp + smooth</text>
+<text x="910.0" y="147.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">min(s_raw, 2.0)</text>
+<text x="910.0" y="167.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">avg_over_time[45s]</text>
+<rect x="760" y="280" width="300" height="104" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="910.0" y="317.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="middle" font-weight="bold">② KEDA formula</text>
+<text x="910.0" y="337.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">s &gt; 0.55 up (credited)</text>
+<text x="910.0" y="357.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">s &lt; 0.40 down, else hold</text>
+<rect x="400" y="280" width="300" height="104" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="550.0" y="317.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="middle" font-weight="bold">③ HPA rate limits</text>
+<text x="550.0" y="337.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">up: max(100%, 4 pods)/60s, 30s window</text>
+<text x="550.0" y="357.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">down: 1 pod/120s, 180s window</text>
+<rect x="40" y="280" width="300" height="104" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="190.0" y="317.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">④ Pod warmup T_w</text>
+<text x="190.0" y="337.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">model load + torch.compile</text>
+<text x="190.0" y="357.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">ready only after T_w</text>
+<path d="M340.0,142.0 L400.0,142.0" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t05loop-d-5b6475)"/>
+<path d="M700.0,142.0 L760.0,142.0" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t05loop-d-5b6475)"/>
+<path d="M910.0,194.0 L910.0,280.0" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t05loop-d-5b6475)"/>
+<path d="M760.0,332.0 L700.0,332.0" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t05loop-d-5b6475)"/>
+<path d="M400.0,332.0 L340.0,332.0" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t05loop-d-5b6475)"/>
+<rect x="1006" y="270" width="40" height="20" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="1026.0" y="285.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b26a00" text-anchor="middle" font-weight="bold">K8s</text>
+<rect x="656" y="270" width="40" height="20" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="676.0" y="285.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b26a00" text-anchor="middle" font-weight="bold">K8s</text>
+<text x="896.0" y="242.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="end" font-weight="normal">r and n from kube-state-metrics</text>
+<text x="570.0" y="76.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="normal">evaluated every 15 s (recording rules)</text>
+<rect x="40" y="420" width="300" height="76" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="190.0" y="443.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">⑤ Load spreads out</text>
+<text x="190.0" y="463.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">less load per pod</text>
+<text x="190.0" y="483.1" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">P90 falls, s re-enters band</text>
+<path d="M190.0,384.0 L190.0,420.0" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t05loop-s-1b1f2a)"/>
+<path d="M40.0,458.0 L20.0,458.0 L20.0,142.0 L40.0,142.0" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t05loop-s-1b1f2a)"/>
+</svg>

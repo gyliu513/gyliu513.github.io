@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 650" width="1160" height="650">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t07l-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t07l-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: Life of a KV block: offload, cascade, eviction and reload</text>
+<rect x="40" y="120" width="280" height="110" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="180.0" y="157.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU HBM</text>
+<text x="180.0" y="180.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">prefix cache</text>
+<text x="180.0" y="203.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">hittable after the request ends</text>
+<rect x="440" y="120" width="280" height="110" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="580.0" y="157.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU primary tier</text>
+<text x="580.0" y="180.95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">eviction_policy: lru | arc</text>
+<text x="580.0" y="203.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">sized by cpu_bytes_to_use</text>
+<rect x="840" y="120" width="280" height="110" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="980.0" y="157.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Secondary tier (fs)</text>
+<text x="980.0" y="180.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">the connector never evicts</text>
+<text x="980.0" y="203.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">capacity set by the storage</text>
+<line x1="320" y1="160" x2="438" y2="160" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07l-a)"/>
+<text x="380" y="150" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="bold">① offload</text>
+<line x1="720" y1="160" x2="838" y2="160" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07l-a)"/>
+<text x="780" y="150" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="bold">② cascade</text>
+<line x1="838" y1="200" x2="722" y2="200" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07l-a)"/>
+<text x="780" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="bold">④ promote</text>
+<line x1="438" y1="200" x2="322" y2="200" stroke="#1b1f2a" stroke-width="2" marker-end="url(#t07l-a)"/>
+<text x="380" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="bold">⑤ reload</text>
+<rect x="40" y="300" width="280" height="96" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="180.0" y="330.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c2362f" text-anchor="middle" font-weight="bold">HBM eviction</text>
+<text x="180.0" y="353.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">reclaim least recently used free blocks</text>
+<text x="180.0" y="376.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">a request's tail blocks go first</text>
+<rect x="440" y="300" width="280" height="96" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="580.0" y="330.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c2362f" text-anchor="middle" font-weight="bold">CPU tier eviction</text>
+<text x="580.0" y="353.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">LRU: recency only</text>
+<text x="580.0" y="376.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">ARC: recency + frequency, adaptive</text>
+<rect x="840" y="300" width="280" height="96" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="980.0" y="330.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c2362f" text-anchor="middle" font-weight="bold">External evictor</text>
+<text x="980.0" y="353.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">delete at ≥85% usage, stop at 70%</text>
+<text x="980.0" y="376.95" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">files accessed in 60 min are kept</text>
+<line x1="180" y1="232" x2="180" y2="298" stroke="#c2362f" stroke-width="2" marker-end="url(#t07l-a)"/>
+<line x1="580" y1="232" x2="580" y2="298" stroke="#c2362f" stroke-width="2" marker-end="url(#t07l-a)"/>
+<line x1="980" y1="232" x2="980" y2="298" stroke="#c2362f" stroke-width="2" marker-end="url(#t07l-a)"/>
+<rect x="50" y="430" width="1060" height="100" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="80" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" text-anchor="start" font-weight="bold">③ A new request looks up its prefix:</text>
+<text x="80" y="492" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">HBM → CPU tier → secondary tiers in secondary_tiers order; different chunks may come from different tiers</text>
+<text x="80" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">A secondary hit is promoted to the CPU tier asynchronously; the scheduler gets RETRY and runs the request once it lands</text>
+<rect x="50" y="550" width="1060" height="70" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="80" y="580" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="normal">KV events: BlockStored / BlockRemoved carry a medium field (GPU, CPU, ...) per tier,</text>
+<text x="80" y="606" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="normal">so the llm-d Router knows which pod holds each block on which tier (see M10)</text>
+</svg>

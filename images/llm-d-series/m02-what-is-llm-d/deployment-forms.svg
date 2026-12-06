@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620">
+<defs>
+<marker id="m02d-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m02d-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m02d-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m02d-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m02d-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: Same logical components, two realizations</text>
+<text x="40" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">EPP plugin config, scoring, the ext_proc protocol and vLLM flags are identical; only discovery and process management change</text>
+<rect x="40" y="100" width="380" height="44" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="230.0" y="128" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#b26a00" font-weight="bold" text-anchor="middle">On Kubernetes</text>
+<rect x="366" y="112" width="34" height="20" rx="4" fill="#fdf0dc"/>
+<text x="383.16" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="450" y="100" width="260" height="44" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="128" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Logical component</text>
+<rect x="740" y="100" width="380" height="44" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="930.0" y="128" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5b6475" font-weight="bold" text-anchor="middle">Without Kubernetes</text>
+<rect x="40" y="164" width="380" height="58" rx="10" fill="#ffffff" stroke="#e7c48f" stroke-width="1.5"/>
+<text x="56" y="199" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Gateway + HTTPRoute, or standalone Envoy</text>
+<rect x="450" y="164" width="260" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="199" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Ingress proxy</text>
+<rect x="740" y="164" width="380" height="58" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="756" y="199" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Static envoy.yaml, listener on :8081</text>
+<line x1="446" y1="193" x2="424" y2="193" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02d-amber)"/>
+<line x1="714" y1="193" x2="736" y2="193" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m02d-gray)"/>
+<rect x="40" y="238" width="380" height="58" rx="10" fill="#ffffff" stroke="#e7c48f" stroke-width="1.5"/>
+<text x="56" y="273" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Deployment via Helm / kustomize</text>
+<rect x="450" y="238" width="260" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="273" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<rect x="740" y="238" width="380" height="58" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="756" y="273" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Container or binary, same --config-file</text>
+<line x1="446" y1="267" x2="424" y2="267" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02d-amber)"/>
+<line x1="714" y1="267" x2="736" y2="267" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m02d-gray)"/>
+<rect x="40" y="312" width="380" height="58" rx="10" fill="#ffffff" stroke="#e7c48f" stroke-width="1.5"/>
+<text x="56" y="347" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">InferencePool selector watches Pods</text>
+<rect x="450" y="312" width="260" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="347" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Endpoint discovery</text>
+<rect x="740" y="312" width="380" height="58" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="756" y="347" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">file-discovery plugin reads endpoints.yaml</text>
+<line x1="446" y1="341" x2="424" y2="341" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02d-amber)"/>
+<line x1="714" y1="341" x2="736" y2="341" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m02d-gray)"/>
+<rect x="40" y="386" width="380" height="58" rx="10" fill="#ffffff" stroke="#e7c48f" stroke-width="1.5"/>
+<text x="56" y="421" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Deployment, LWS, DisaggregatedSet</text>
+<rect x="450" y="386" width="260" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="421" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Model servers</text>
+<rect x="740" y="386" width="380" height="58" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="756" y="421" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">docker run vllm, systemd, Slurm, Ray</text>
+<line x1="446" y1="415" x2="424" y2="415" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02d-amber)"/>
+<line x1="714" y1="415" x2="736" y2="415" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m02d-gray)"/>
+<rect x="40" y="460" width="380" height="58" rx="10" fill="#ffffff" stroke="#e7c48f" stroke-width="1.5"/>
+<text x="56" y="495" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">PodMonitor scrape, KEDA drives HPA</text>
+<rect x="450" y="460" width="260" height="58" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="580.0" y="495" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Metrics and scaling</text>
+<rect x="740" y="460" width="380" height="58" rx="10" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="756" y="495" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Static Prometheus scrape; your scheduler scales</text>
+<line x1="446" y1="489" x2="424" y2="489" stroke="#b26a00" stroke-width="2.5" marker-end="url(#m02d-amber)"/>
+<line x1="714" y1="489" x2="736" y2="489" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m02d-gray)"/>
+<rect x="40" y="546" width="1080" height="50" rx="12" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="60" y="577" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="start">Not available without K8s: InferenceObjective-driven flow control, InferenceModelRewrite, PodMonitor discovery</text>
+</svg>

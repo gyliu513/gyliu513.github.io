@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="730" viewBox="0 0 1180 730"><defs><marker id="m14f3-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m14f3-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m14f3-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m14f3-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m14f3-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker></defs><rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="36" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: One set of logical components, three realizations</text>
+<text x="36" y="74" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">The request path is always client → Envoy :8081 → (ext_proc) EPP :9002 → model server :8000</text>
+<rect x="36" y="96" width="352" height="556" rx="14" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="212.0" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">K8s + GPUs (guide default)</text>
+<rect x="190.0" y="616" width="38" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="209.09" y="632" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="66" y="152" width="292" height="50" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="212.0" y="182.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Client / curl</text>
+<polyline points="212.0,202 212.0,222" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<rect x="66" y="224" width="292" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="212.0" y="249.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Envoy</text>
+<text x="212.0" y="274.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">sidecar in the EPP pod</text>
+<polyline points="172.0,288 172.0,316" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<text x="186.0" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">ext_proc</text>
+<rect x="66" y="318" width="292" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="212.0" y="343.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="212.0" y="368.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">deployed by helm chart</text>
+<rect x="66" y="404" width="292" height="60" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="212.0" y="427.9" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">InferencePool selector</text>
+<text x="212.0" y="450.9" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">llm-d.ai/guide label</text>
+<polyline points="282.0,382 282.0,402" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<polyline points="358,256 374,256 374,520 348,520" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<rect x="66" y="488" width="272" height="64" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="202.0" y="513.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM × 2</text>
+<text x="202.0" y="538.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">Qwen3-32B, TP=2</text>
+<text x="212.0" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Needs: 4 H100-class GPUs</text>
+<rect x="414" y="96" width="352" height="556" rx="14" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="590.0" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">kind + inference-sim (laptop)</text>
+<rect x="568.0" y="616" width="38" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="587.09" y="632" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="444" y="152" width="292" height="50" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="590.0" y="182.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Client / curl</text>
+<polyline points="590.0,202 590.0,222" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<rect x="444" y="224" width="292" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="590.0" y="249.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Envoy</text>
+<text x="590.0" y="274.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">sidecar in the EPP pod</text>
+<polyline points="550.0,288 550.0,316" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<text x="564.0" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">ext_proc</text>
+<rect x="444" y="318" width="292" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="590.0" y="343.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="590.0" y="368.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">same helm chart</text>
+<rect x="444" y="404" width="292" height="60" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="590.0" y="427.9" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">InferencePool selector</text>
+<text x="590.0" y="450.9" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">llm-d.ai/guide label</text>
+<polyline points="660.0,382 660.0,402" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<polyline points="736,256 752,256 752,520 726,520" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<rect x="444" y="488" width="272" height="64" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="580.0" y="513.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">inference-sim × 2</text>
+<text x="580.0" y="538.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">no GPU, simulated latency</text>
+<text x="590.0" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Needs: kind, kubectl, helm</text>
+<rect x="792" y="96" width="352" height="556" rx="14" fill="#ffffff" stroke="#d5dae3" stroke-width="2"/>
+<text x="968.0" y="130" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">No K8s: docker + file discovery</text>
+<rect x="822" y="152" width="292" height="50" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="968.0" y="182.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Client / curl</text>
+<polyline points="968.0,202 968.0,222" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<rect x="822" y="224" width="292" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="968.0" y="249.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Envoy</text>
+<text x="968.0" y="274.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">own container, host net</text>
+<polyline points="928.0,288 928.0,316" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<text x="942.0" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">ext_proc</text>
+<rect x="822" y="318" width="292" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="968.0" y="343.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="968.0" y="368.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">container or binary</text>
+<rect x="822" y="404" width="292" height="60" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="968.0" y="427.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">endpoints.yaml</text>
+<text x="968.0" y="450.9" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">file-discovery plugin</text>
+<polyline points="1038.0,382 1038.0,402" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<polyline points="1114,256 1130,256 1130,520 1104,520" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<rect x="822" y="488" width="272" height="64" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="958.0" y="513.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM or sim containers</text>
+<text x="958.0" y="538.62" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">one port per replica</text>
+<text x="968.0" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Needs: docker (or podman)</text>
+<text x="36" y="680" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">guides/optimized-baseline · guides/no-kubernetes-deployment · llm-d-inference-sim</text>
+<polyline points="36,708 80,708" fill="none" stroke="#2f4fd8" stroke-width="2.4" marker-end="url(#m14f3-blue)"/>
+<text x="90" y="713" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Request / data flow</text>
+<polyline points="275.24,708 319.24,708" fill="none" stroke="#5b6475" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#m14f3-gray)"/>
+<text x="329.24" y="713" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Control, metrics, config</text>
+</svg>

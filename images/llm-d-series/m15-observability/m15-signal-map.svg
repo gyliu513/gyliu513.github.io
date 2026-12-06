@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 580" width="1180" height="580" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m15f1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m15f1-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m15f1-gry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="30" y="44" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: Which stretch of a request each golden signal measures</text>
+<text x="40" y="100" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">EPP view (gateway side)</text>
+<rect x="40" y="256" width="150" height="44" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="115.0" y="284" font-size="14" fill="#2f4fd8" font-weight="normal" text-anchor="middle">EPP receives</text>
+<rect x="190" y="256" width="150" height="44" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="265.0" y="284" font-size="14" fill="#2f4fd8" font-weight="normal" text-anchor="middle">Flow control queue</text>
+<rect x="340" y="256" width="90" height="44" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="385.0" y="284" font-size="14" fill="#2f4fd8" font-weight="normal" text-anchor="middle">Schedule</text>
+<rect x="430" y="256" width="150" height="44" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="505.0" y="284" font-size="14" fill="#0f8a77" font-weight="normal" text-anchor="middle">vLLM waiting queue</text>
+<rect x="580" y="256" width="140" height="44" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="650.0" y="284" font-size="14" fill="#0f8a77" font-weight="normal" text-anchor="middle">prefill</text>
+<rect x="720" y="256" width="420" height="44" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="930.0" y="284" font-size="14" fill="#0f8a77" font-weight="normal" text-anchor="middle">decode: one token at a time</text>
+<line x1="860" y1="292" x2="860" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="894" y1="292" x2="894" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="928" y1="292" x2="928" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="962" y1="292" x2="962" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="996" y1="292" x2="996" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="1030" y1="292" x2="1030" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="1064" y1="292" x2="1064" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<line x1="1098" y1="292" x2="1098" y2="300" stroke="#0f8a77" stroke-width="2"/>
+<polygon points="720,252 714,242 726,242" fill="#c2362f"/>
+<text x="730" y="250" font-size="13" fill="#c2362f" font-weight="normal" text-anchor="start">first token</text>
+<line x1="40" y1="140" x2="1140" y2="140" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="40" y1="134" x2="40" y2="146" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="1140" y1="134" x2="1140" y2="146" stroke="#2f4fd8" stroke-width="2"/>
+<text x="44" y="132" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_duration_seconds</text>
+<line x1="40" y1="184" x2="720" y2="184" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="40" y1="178" x2="40" y2="190" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="720" y1="178" x2="720" y2="190" stroke="#2f4fd8" stroke-width="2"/>
+<text x="44" y="176" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_ttft_seconds</text>
+<line x1="760" y1="184" x2="1140" y2="184" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="760" y1="178" x2="760" y2="190" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="1140" y1="178" x2="1140" y2="190" stroke="#2f4fd8" stroke-width="2"/>
+<text x="764" y="176" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_streaming_tpot_seconds</text>
+<line x1="190" y1="228" x2="340" y2="228" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="190" y1="222" x2="190" y2="234" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="340" y1="222" x2="340" y2="234" stroke="#2f4fd8" stroke-width="2"/>
+<text x="194" y="220" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_flow_control_request_queue_duration_seconds</text>
+<text x="40" y="342" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">vLLM view (engine side)</text>
+<line x1="430" y1="322" x2="580" y2="322" stroke="#0f8a77" stroke-width="2"/>
+<line x1="430" y1="316" x2="430" y2="328" stroke="#0f8a77" stroke-width="2"/>
+<line x1="580" y1="316" x2="580" y2="328" stroke="#0f8a77" stroke-width="2"/>
+<text x="434" y="340" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:request_queue_time_seconds</text>
+<line x1="720" y1="322" x2="1140" y2="322" stroke="#0f8a77" stroke-width="2"/>
+<line x1="720" y1="316" x2="720" y2="328" stroke="#0f8a77" stroke-width="2"/>
+<line x1="1140" y1="316" x2="1140" y2="328" stroke="#0f8a77" stroke-width="2"/>
+<text x="724" y="340" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:inter_token_latency_seconds</text>
+<line x1="430" y1="366" x2="720" y2="366" stroke="#0f8a77" stroke-width="2"/>
+<line x1="430" y1="360" x2="430" y2="372" stroke="#0f8a77" stroke-width="2"/>
+<line x1="720" y1="360" x2="720" y2="372" stroke="#0f8a77" stroke-width="2"/>
+<text x="434" y="384" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:time_to_first_token_seconds</text>
+<line x1="430" y1="410" x2="1140" y2="410" stroke="#0f8a77" stroke-width="2"/>
+<line x1="430" y1="404" x2="430" y2="416" stroke="#0f8a77" stroke-width="2"/>
+<line x1="1140" y1="404" x2="1140" y2="416" stroke="#0f8a77" stroke-width="2"/>
+<text x="434" y="428" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:e2e_request_latency_seconds</text>
+<text x="40" y="460" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="start">EPP TTFT minus vLLM TTFT is roughly the time spent queuing, scheduling and forwarding at the gateway</text>
+<text x="40" y="496" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="start">State signals (gauges / ratios)</text>
+<rect x="40" y="508" width="300" height="50" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="52" y="530" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="start">KV utilization</text>
+<text x="52" y="549" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:kv_cache_usage_perc</text>
+<rect x="360" y="508" width="470" height="50" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="372" y="530" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="start">Prefix hit rate</text>
+<text x="372" y="549" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:prefix_cache_hits_total / …queries_total</text>
+<rect x="850" y="508" width="300" height="50" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="862" y="530" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="start">Queue length</text>
+<text x="862" y="549" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">vllm:num_requests_waiting</text>
+</svg>

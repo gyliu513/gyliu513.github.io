@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" width="1180" height="640">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t07h-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t07h-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 1: Where KV cache can live, from HBM to shared storage</text>
+<text x="32" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">Order-of-magnitude reference; units and sources are in the text. Real values depend on the hardware</text>
+<text x="200.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">Tier</text>
+<text x="425.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">Typical capacity</text>
+<text x="690.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">Bandwidth to the GPU</text>
+<text x="925.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">Latency</text>
+<text x="1085.0" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">Sharing scope</text>
+<rect x="90" y="144" width="1070" height="100" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="200.0" y="188.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU HBM</text>
+<text x="200.0" y="212.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">HBM3 / HBM3e</text>
+<text x="425.0" y="188.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">80 GB (H100)</text>
+<text x="425.0" y="212.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">141 GB (H200)</text>
+<line x1="310" y1="156" x2="310" y2="232" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="690.0" y="188.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">3.35 to 4.8 TB/s</text>
+<text x="690.0" y="212.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">(on the GPU)</text>
+<line x1="540" y1="156" x2="540" y2="232" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="925.0" y="200.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">nanoseconds</text>
+<line x1="840" y1="156" x2="840" y2="232" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1085.0" y="200.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">one instance</text>
+<line x1="1010" y1="156" x2="1010" y2="232" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="90" y="258" width="1070" height="100" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="200.0" y="302.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#7a4cc2" text-anchor="middle" font-weight="bold">CPU DRAM</text>
+<text x="200.0" y="326.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">pinned host memory</text>
+<text x="425.0" y="302.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">0.5 to 2 TB per node</text>
+<text x="425.0" y="326.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">3 to 10x HBM</text>
+<line x1="310" y1="270" x2="310" y2="346" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="690.0" y="302.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">PCIe 5.0 x16</text>
+<text x="690.0" y="326.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">~64 GB/s each way (~50 measured)</text>
+<line x1="540" y1="270" x2="540" y2="346" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="925.0" y="314.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">microseconds</text>
+<line x1="840" y1="270" x2="840" y2="346" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1085.0" y="314.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">one node</text>
+<line x1="1010" y1="270" x2="1010" y2="346" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="90" y="372" width="1070" height="100" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="200.0" y="416.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Local NVMe</text>
+<text x="200.0" y="440.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">SSD</text>
+<text x="425.0" y="416.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">several to tens of TB</text>
+<text x="425.0" y="440.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">per node</text>
+<line x1="310" y1="384" x2="310" y2="460" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="690.0" y="416.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">~7 to 14 GB/s per drive</text>
+<text x="690.0" y="440.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">staged through CPU memory</text>
+<line x1="540" y1="384" x2="540" y2="460" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="925.0" y="416.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tens to hundreds</text>
+<text x="925.0" y="440.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">of microseconds</text>
+<line x1="840" y1="384" x2="840" y2="460" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1085.0" y="428.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">one node</text>
+<line x1="1010" y1="384" x2="1010" y2="460" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="90" y="486" width="1070" height="100" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="200.0" y="530.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Shared storage</text>
+<text x="200.0" y="554.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="normal">CephFS / Lustre / EFS / S3</text>
+<text x="425.0" y="530.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">TB to PB</text>
+<text x="425.0" y="554.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">independent of fleet size</text>
+<line x1="310" y1="498" x2="310" y2="574" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="690.0" y="530.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">bound by network and storage</text>
+<text x="690.0" y="554.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">400 Gb/s NIC: at most ~50 GB/s</text>
+<line x1="540" y1="498" x2="540" y2="574" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="925.0" y="530.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">hundreds of µs</text>
+<text x="925.0" y="554.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">to milliseconds</text>
+<line x1="840" y1="498" x2="840" y2="574" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1085.0" y="530.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">across nodes</text>
+<text x="1085.0" y="554.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">and clusters</text>
+<line x1="1010" y1="498" x2="1010" y2="574" stroke="#d5dae3" stroke-width="1.5"/>
+<line x1="50" y1="150" x2="50" y2="580" stroke="#5b6475" stroke-width="2.5" marker-end="url(#t07h-a)"/>
+<text x="34" y="350.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" text-anchor="middle" transform="rotate(-90 34 350.0)">larger, cheaper, slower, more shared</text>
+<text x="90" y="610" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start" font-weight="normal">Qwen3-32B KV is ~256 KiB per token: an 8K-token prefix is ~2 GiB, ~40 ms to reload from CPU memory, ~2 s at 1 GB/s from remote</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" width="1160" height="520" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t12f3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t12f3-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t12f3-gry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="30" y="44" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: Recording rules refine raw histograms into an autoscaling signal</text>
+<text x="30" y="86" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">Raw EPP histograms</text>
+<rect x="30" y="100" width="400" height="44" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="128" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_predicted_ttft_seconds_bucket</text>
+<rect x="30" y="156" width="400" height="44" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="184" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_ttft_seconds_bucket</text>
+<rect x="30" y="212" width="400" height="44" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="240" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_predicted_tpot_seconds_bucket</text>
+<rect x="30" y="268" width="400" height="44" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="46" y="296" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm_d_epp_request_streaming_tpot_seconds_bucket</text>
+<rect x="500" y="112" width="300" height="72" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="516" y="140" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">epp:latency_ttft_p90:seconds</text>
+<text x="516" y="166" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">P90 every 15 seconds</text>
+<rect x="500" y="224" width="300" height="72" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="516" y="252" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">epp:latency_tpot_p90:seconds</text>
+<text x="516" y="278" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">P90 every 15 seconds</text>
+<path d="M430,122 L465,122 L465,148 L496,148" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M430,234 L465,234 L465,260 L496,260" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M430,178 L465,178 L465,148 L496,148" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M430,290 L465,290 L465,260 L496,260" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="465" y1="148" x2="496" y2="148" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<line x1="465" y1="260" x2="496" y2="260" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<rect x="850" y="90" width="280" height="92" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="866" y="118" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">epp:saturation:raw</text>
+<text x="866" y="144" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Larger of the two SLO ratios</text>
+<text x="866" y="168" font-size="13" fill="#b26a00" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">max(TTFT/3.0, TPOT/0.1)</text>
+<line x1="990" y1="182" x2="990" y2="198" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<rect x="850" y="202" width="280" height="92" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="866" y="230" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">epp:saturation:clamped</text>
+<text x="866" y="256" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Clamp first to tame spikes</text>
+<text x="866" y="280" font-size="13" fill="#b26a00" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">clamp_max(…, 2.0)</text>
+<line x1="990" y1="294" x2="990" y2="310" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<rect x="850" y="314" width="280" height="92" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="866" y="342" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">epp:saturation:smoothed</text>
+<text x="866" y="368" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">45 s moving average</text>
+<text x="866" y="392" font-size="13" fill="#b26a00" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">avg_over_time(…[45s])</text>
+<path d="M800,148 L825,148 L825,136 L846,136" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<path d="M800,260 L825,260 L825,136" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="850" y="420" width="280" height="72" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="866" y="448" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">KEDA ScaledObject</text>
+<text x="866" y="474" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">scalingModifiers formula</text>
+<line x1="990" y1="406" x2="990" y2="416" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<rect x="500" y="420" width="300" height="72" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="516" y="448" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">HPA sets decode replicas</text>
+<rect x="516" y="460" width="40" height="20" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="536" y="475" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<line x1="850" y1="456" x2="804" y2="456" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t12f3-ctl)"/>
+<text x="30" y="380" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">guides/workload-autoscaling/slo-aware/prometheus-rule.yaml</text>
+<line x1="30" y1="420" x2="70" y2="420" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="80" y="425" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Dashed: Prometheus query / control signal</text>
+</svg>

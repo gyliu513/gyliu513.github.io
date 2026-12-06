@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="660" viewBox="0 0 1180 660">
+<defs>
+<marker id="m11a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m11a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m11a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m11a-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m11a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: Shape of the default wide EP deployment (DeepSeek-R1-0528, 32 × H200)</text>
+<rect x="40" y="110" width="220" height="60" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="150" y="147" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Client</text>
+<polyline points="150,170 150,228" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11a-blue)"/>
+<rect x="40" y="230" width="220" height="150" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="150" y="266" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">llm-d Router</text>
+<text x="150" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Envoy + EPP</text>
+<text x="150" y="320" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">picks a DP rank</text>
+<text x="150" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">(podIP:port)</text>
+<rect x="300" y="80" width="840" height="520" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="320" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">DisaggregatedSet  wide-ep-nvidia-gpu-vllm</text>
+<rect x="1080" y="90" width="44" height="22" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/><text x="1102" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="320" y="130" width="800" height="190" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="340" y="160" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">prefill role: one LWS group (size=2) · DP16 / EP16 · TP=1</text>
+<rect x="340" y="180" width="320" height="120" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="500" y="212" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node 0 (leader)</text>
+<text x="500" y="240" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8 × H200 · DP ranks 0-7</text>
+<text x="500" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">vLLM API ports 8000-8007</text>
+<rect x="780" y="180" width="320" height="120" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="940" y="212" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node 1 (worker)</text>
+<text x="940" y="240" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8 × H200 · DP ranks 8-15</text>
+<text x="940" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">vLLM API ports 8000-8007</text>
+<polyline points="664,240 776,240" fill="none" stroke="#0f8a77" stroke-width="2.5" marker-start="url(#m11a-teal)" marker-end="url(#m11a-teal)"/>
+<text x="720" y="228" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="middle">DeepEP</text>
+<text x="720" y="266" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">all-to-all</text>
+<rect x="320" y="380" width="800" height="190" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="340" y="410" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">decode role: one LWS group (size=2) · DP16 / EP16 · TP=1</text>
+<rect x="340" y="430" width="320" height="120" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="500" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node 0 (leader)</text>
+<text x="500" y="490" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8 × H200 · DP ranks 0-7</text>
+<text x="500" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">pd-sidecar 8000-8007 → vLLM 8200-8207</text>
+<rect x="780" y="430" width="320" height="120" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="940" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node 1 (worker)</text>
+<text x="940" y="490" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8 × H200 · DP ranks 8-15</text>
+<text x="940" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">pd-sidecar 8000-8007 → vLLM 8200-8207</text>
+<polyline points="664,490 776,490" fill="none" stroke="#0f8a77" stroke-width="2.5" marker-start="url(#m11a-teal)" marker-end="url(#m11a-teal)"/>
+<text x="720" y="478" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="middle">DeepEP</text>
+<text x="720" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">all-to-all</text>
+<polyline points="940,320 940,378" fill="none" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#m11a-purple)"/>
+<text x="952" y="355" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="start">NIXL pulls KV (RDMA)</text>
+<polyline points="260,340 280,340 280,500 318,500" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11a-blue)"/>
+<text x="40" y="410" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">① request goes to decode</text>
+<polyline points="500,378 500,322" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11a-blue)"/>
+<text x="512" y="355" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">② sidecar calls a prefill rank first</text>
+<polyline points="40,630 90,630" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11a-blue)"/>
+<text x="100" y="635" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Request path</text>
+<polyline points="300,630 350,630" fill="none" stroke="#0f8a77" stroke-width="2.5" marker-start="url(#m11a-teal)" marker-end="url(#m11a-teal)"/>
+<text x="360" y="635" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Expert dispatch / combine (cross-node RDMA)</text>
+<polyline points="800,630 850,630" fill="none" stroke="#7a4cc2" stroke-width="2.5" marker-end="url(#m11a-purple)"/>
+<text x="860" y="635" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">KV cache transfer</text>
+</svg>

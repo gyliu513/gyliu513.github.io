@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610">
+<defs>
+<marker id="m11d-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m11d-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m11d-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m11d-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m11d-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: Network requirement: every NIC must reach every NIC</text>
+<rect x="30" y="70" width="545" height="440" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="302" y="100" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">Works: full-mesh RDMA fabric</text>
+<rect x="60" y="120" width="220" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="170" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node A</text>
+<rect x="72" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="94" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC0</text>
+<rect x="124" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="146" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC1</text>
+<rect x="176" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="198" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC2</text>
+<rect x="228" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="250" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC3</text>
+<rect x="320" y="120" width="220" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="430" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node B</text>
+<rect x="332" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="354" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC0</text>
+<rect x="384" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="406" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC1</text>
+<rect x="436" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="458" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC2</text>
+<rect x="488" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="510" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC3</text>
+<rect x="60" y="380" width="480" height="50" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="300" y="411" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Switched fabric (InfiniBand / RoCE)</text>
+<line x1="94" y1="196" x2="94" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="146" y1="196" x2="146" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="198" y1="196" x2="198" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="250" y1="196" x2="250" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="354" y1="196" x2="354" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="406" y1="196" x2="406" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="458" y1="196" x2="458" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<line x1="510" y1="196" x2="510" y2="380" stroke="#0f8a77" stroke-width="2"/>
+<text x="300" y="470" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#0f8a77" font-weight="bold" text-anchor="middle">✓</text>
+<rect x="605" y="70" width="545" height="440" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="877" y="100" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c2362f" font-weight="bold" text-anchor="middle">Fails: rail-only (only same-index NICs talk)</text>
+<rect x="635" y="120" width="220" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="745" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node A</text>
+<rect x="647" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="669" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC0</text>
+<rect x="699" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="721" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC1</text>
+<rect x="751" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="773" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC2</text>
+<rect x="803" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="825" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC3</text>
+<rect x="895" y="120" width="220" height="90" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1005" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Node B</text>
+<rect x="907" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="929" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC0</text>
+<rect x="959" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="981" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC1</text>
+<rect x="1011" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1033" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC2</text>
+<rect x="1063" y="160" width="44" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1085" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">NIC3</text>
+<line x1="669" y1="196" x2="669" y2="250" stroke="#0f8a77" stroke-width="2"/>
+<line x1="929" y1="196" x2="929" y2="250" stroke="#0f8a77" stroke-width="2"/>
+<line x1="669" y1="250" x2="929" y2="250" stroke="#0f8a77" stroke-width="3"/>
+<circle cx="669" cy="250" r="4" fill="#0f8a77"/><circle cx="929" cy="250" r="4" fill="#0f8a77"/>
+<text x="614" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" font-weight="bold" text-anchor="start">rail0</text>
+<line x1="721" y1="196" x2="721" y2="284" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="981" y1="196" x2="981" y2="284" stroke="#2f4fd8" stroke-width="2"/>
+<line x1="721" y1="284" x2="981" y2="284" stroke="#2f4fd8" stroke-width="3"/>
+<circle cx="721" cy="284" r="4" fill="#2f4fd8"/><circle cx="981" cy="284" r="4" fill="#2f4fd8"/>
+<text x="614" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="start">rail1</text>
+<line x1="773" y1="196" x2="773" y2="318" stroke="#7a4cc2" stroke-width="2"/>
+<line x1="1033" y1="196" x2="1033" y2="318" stroke="#7a4cc2" stroke-width="2"/>
+<line x1="773" y1="318" x2="1033" y2="318" stroke="#7a4cc2" stroke-width="3"/>
+<circle cx="773" cy="318" r="4" fill="#7a4cc2"/><circle cx="1033" cy="318" r="4" fill="#7a4cc2"/>
+<text x="614" y="323" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="start">rail2</text>
+<line x1="825" y1="196" x2="825" y2="352" stroke="#b26a00" stroke-width="2"/>
+<line x1="1085" y1="196" x2="1085" y2="352" stroke="#b26a00" stroke-width="2"/>
+<line x1="825" y1="352" x2="1085" y2="352" stroke="#b26a00" stroke-width="3"/>
+<circle cx="825" cy="352" r="4" fill="#b26a00"/><circle cx="1085" cy="352" r="4" fill="#b26a00"/>
+<text x="614" y="357" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="start">rail3</text>
+<line x1="669" y1="410" x2="1085" y2="410" stroke="#c2362f" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="877" y="438" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="normal" text-anchor="middle">tokens from GPU0 to remote GPU3 have no path</text>
+<text x="877" y="470" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#c2362f" font-weight="bold" text-anchor="middle">✗</text>
+<text x="30" y="548" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">Inside a node: nvidia-smi topo -m should show NV#/PIX, not SYS/PHB</text>
+<text x="30" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="start">GPU-to-NIC pairing: DEEP_EP_DEVICE_TO_HCA_MAPPING; skip management NICs: NCCL_EXCLUDE_IB_HCA</text>
+</svg>

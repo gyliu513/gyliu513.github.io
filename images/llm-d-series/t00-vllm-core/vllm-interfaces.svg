@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t00if-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t00if-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t00if-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t00if-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="t00if-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t00if-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 6: What vLLM exposes to upper layers, and who uses it in llm-d</text>
+<rect x="30" y="66" width="460" height="526" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="52" y="98" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#0f8a77" text-anchor="start" font-weight="bold">vLLM instance</text>
+<rect x="50" y="116" width="420" height="76" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="66" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">GET /metrics</text>
+<text x="66" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">Prometheus: queue, KV usage, hit rate</text>
+<rect x="590" y="116" width="480" height="76" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="606" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="start" font-weight="bold">EPP data layer: metrics extractor</text>
+<text x="606" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">Queue and KV usage → scoring, flow control, scaling</text>
+<line x1="470" y1="154" x2="588" y2="154" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t00if-arr-amber)"/>
+<rect x="50" y="210" width="420" height="76" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="66" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">--kv-events-config (ZMQ)</text>
+<text x="66" y="266" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">BlockStored / BlockRemoved / AllBlocksCleared</text>
+<rect x="590" y="210" width="480" height="76" rx="8" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="606" y="240" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7a4cc2" text-anchor="start" font-weight="bold">KV indexer inside the EPP</text>
+<text x="606" y="266" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">Fleet-wide prefix view → precise routing (M06)</text>
+<line x1="470" y1="248" x2="588" y2="248" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t00if-arr-purple)"/>
+<rect x="50" y="304" width="420" height="76" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="66" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">/v1/chat/completions/render</text>
+<text x="66" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">Template + tokenize only; vllm launch render</text>
+<rect x="590" y="304" width="480" height="76" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="606" y="334" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="start" font-weight="bold">token-producer plugin</text>
+<text x="606" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">Exact token IDs to compute block keys (M06)</text>
+<line x1="470" y1="342" x2="588" y2="342" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t00if-arr-blue)"/>
+<rect x="50" y="398" width="420" height="76" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="66" y="428" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">--kv-transfer-config</text>
+<text x="66" y="454" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">NixlConnector, OffloadingConnector, LMCache...</text>
+<rect x="590" y="398" width="480" height="76" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="606" y="428" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" text-anchor="start" font-weight="bold">P/D disaggregation, tiered KV</text>
+<text x="606" y="454" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">NIXL moves KV P to D; offload to CPU/storage (M09 M10)</text>
+<line x1="470" y1="436" x2="588" y2="436" stroke="#0f8a77" stroke-width="2" marker-end="url(#t00if-arr-teal)"/>
+<rect x="50" y="492" width="420" height="76" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="66" y="522" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">VLLM_PLUGINS (endpoint plugins)</text>
+<text x="66" y="548" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">/plugins/llm-d-server-introspection/*</text>
+<rect x="590" y="492" width="480" height="76" rx="8" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="606" y="522" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="start" font-weight="bold">llm-d-api-extensions</text>
+<text x="606" y="548" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">Launch config, devices, KV capacity (not yet used)</text>
+<line x1="470" y1="530" x2="588" y2="530" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t00if-arr-amber)"/>
+<line x1="30" y1="610" x2="70" y2="610" stroke="#5b6475" stroke-width="2"/>
+<text x="78" y="615" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">request / KV data</text>
+<line x1="300" y1="610" x2="340" y2="610" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="348" y="615" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">metrics, events, metadata</text>
+<text x="1070" y="615" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end">Right: consumers in llm-d</text>
+</svg>

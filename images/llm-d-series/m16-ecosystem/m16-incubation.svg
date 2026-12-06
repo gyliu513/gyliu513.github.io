@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<defs>
+<marker id="m16-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m16-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m16-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m16-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: incubation, from llm-d-incubation to llm-d</text>
+<rect x="40" y="90" width="250" height="110" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="165.0" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">1 Create</text>
+<text x="165.0" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Repo in llm-d-incubation</text>
+<text x="165.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Clear goals, maintainers</text>
+<line x1="292" y1="145" x2="318" y2="145" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m16-ctl)"/>
+<rect x="320" y="90" width="250" height="110" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="445.0" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">2 Timebox</text>
+<text x="445.0" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Agree on a time window</text>
+<text x="445.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">README states purpose</text>
+<line x1="572" y1="145" x2="598" y2="145" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m16-ctl)"/>
+<rect x="600" y="90" width="250" height="110" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="725.0" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">3 Iterate</text>
+<text x="725.0" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Test with early users</text>
+<text x="725.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Off by default, best effort</text>
+<line x1="852" y1="145" x2="878" y2="145" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m16-ctl)"/>
+<rect x="880" y="90" width="250" height="110" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1005.0" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">4 Propose</text>
+<text x="1005.0" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Define graduation criteria</text>
+<text x="1005.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Well-lit path: integration</text>
+<path d="M1005.0,202 L1005.0,250 L770,250 L770,266" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m16-data)"/>
+<path d="M1005.0,250 L1085,250 L1085,266" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m16-ctl)"/>
+<rect x="560" y="270" width="420" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="770" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">5a Graduate</text>
+<text x="770" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Move to llm-d, follow core process</text>
+<rect x="1000" y="270" width="170" height="80" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1085" y="300" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" font-weight="bold" text-anchor="middle">5b Do not graduate</text>
+<text x="1085" y="322" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Archive 3+ months</text>
+<text x="1085" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">then remove</text>
+<text x="40" y="400" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="normal" text-anchor="start">Already graduated this way: llm-d-async, llm-d-batch-gateway (see their proposals)</text>
+<text x="40" y="428" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="start">Incubating now: planner, perf-simulator (BLIS), hermes, validate, resiliency-operator, FMA ...</text>
+<rect x="40" y="456" width="540" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="486" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="start">Core components</text>
+<text x="60" y="512" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Strong lifecycle controls</text>
+<text x="60" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Forward compatible, no breaking GA changes</text>
+<rect x="620" y="456" width="540" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="640" y="486" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">Incubating components</text>
+<text x="640" y="512" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Fast iteration, no stability promise</text>
+<text x="640" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Not meant for production yet</text>
+<text x="40" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Source: llm-d/CONTRIBUTING.md, "Incubating Components Process"</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 584" width="1100" height="584">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="fcautoscale-d-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 5: The queue is the scale-up signal and the waiting room for scale-from-zero</text>
+<text x="40" y="78" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="bold">Top: scaling 1 to N (the queue signal of keda-epp)</text>
+<rect x="40" y="96" width="140" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="110.0" y="141.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="bold">EPP queue</text>
+<text x="110.0" y="159.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">requests wait here</text>
+<rect x="200" y="96" width="200" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="300.0" y="132.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="bold">EPP /metrics</text>
+<text x="300.0" y="150.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">queue_size</text>
+<text x="300.0" y="168.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">request_running</text>
+<rect x="420" y="96" width="130" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="485.0" y="141.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="bold">Prometheus</text>
+<text x="485.0" y="159.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">summed per poll</text>
+<rect x="570" y="96" width="180" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="660.0" y="132.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="bold">KEDA ScaledObject</text>
+<text x="660.0" y="150.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">queue: 1 per replica</text>
+<text x="660.0" y="168.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">running: 16 per replica</text>
+<rect x="770" y="96" width="140" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="840.0" y="132.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="bold">HPA</text>
+<text x="840.0" y="150.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">larger of the two</text>
+<text x="840.0" y="168.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">300 s windows</text>
+<rect x="930" y="96" width="150" height="100" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1005.0" y="141.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Model servers</text>
+<text x="1005.0" y="159.8" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">replicas +1, +2, ...</text>
+<path d="M180,146 L200,146" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcautoscale-d-5b6475)"/>
+<path d="M400,146 L420,146" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcautoscale-d-5b6475)"/>
+<path d="M550,146 L570,146" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcautoscale-d-5b6475)"/>
+<path d="M750,146 L770,146" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcautoscale-d-5b6475)"/>
+<path d="M910,146 L930,146" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcautoscale-d-5b6475)"/>
+<rect x="706" y="84" width="40" height="20" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="726" y="99" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b26a00" text-anchor="middle" font-weight="bold">K8s</text>
+<rect x="866" y="84" width="40" height="20" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="886" y="99" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#b26a00" text-anchor="middle" font-weight="bold">K8s</text>
+<path d="M1005,196 L1005,230 L110,230 L110,196" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fcautoscale-d-5b6475)"/>
+<text x="40" y="290" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="bold">Bottom: waking from zero</text>
+<line x1="60" y1="330" x2="1040" y2="330" stroke="#1b1f2a" stroke-width="2"/>
+<circle cx="60" cy="330" r="7" fill="#2f4fd8"/>
+<text x="60" y="316" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" text-anchor="middle" font-weight="bold">t0</text>
+<line x1="60" y1="338" x2="60" y2="348" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="60" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">request arrives, pool has 0 endpoints</text>
+<circle cx="300" cy="330" r="7" fill="#2f4fd8"/>
+<line x1="300" y1="338" x2="300" y2="392" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="300" y="408" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">queued, timed by noEndpointRequestTTL</text>
+<circle cx="540" cy="330" r="7" fill="#2f4fd8"/>
+<line x1="540" y1="338" x2="540" y2="348" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="540" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">queue_size &gt; 0, KEDA activates 0 → 1</text>
+<circle cx="780" cy="330" r="7" fill="#2f4fd8"/>
+<line x1="780" y1="338" x2="780" y2="392" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="780" y="408" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">pod pulls image, loads weights (minutes)</text>
+<circle cx="1020" cy="330" r="7" fill="#0f8a77"/>
+<text x="1020" y="316" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="bold">t1</text>
+<line x1="1020" y1="338" x2="1020" y2="348" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1020" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">pod Ready, dispatch, defaultRequestTTL applies</text>
+<rect x="40" y="450" width="1030" height="46" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="60" y="479" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start" font-weight="normal">TTL runs out first: 503 rejected-no-endpoints; EPP restarts: queue is lost</text>
+<rect x="40" y="512" width="1030" height="46" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="60" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">Without K8s: any external scaler reading EPP metrics + rewrite endpoints.yaml (file-discovery hot-reloads it)</text>
+</svg>

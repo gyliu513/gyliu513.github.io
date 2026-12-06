@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660" width="1160" height="660">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t07k-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t07k-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 3: Reload or recompute: time vs prefix length</text>
+<text x="32" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">Measured points from the llm-d P2P guide (gpt-oss-120b, H200, pulled from a peer's CPU tier over TCP); points joined by straight lines</text>
+<line x1="120" y1="560.0" x2="760" y2="560.0" stroke="#d5dae3" stroke-width="1"/>
+<text x="110" y="565.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">0</text>
+<line x1="120" y1="452.5" x2="760" y2="452.5" stroke="#d5dae3" stroke-width="1"/>
+<text x="110" y="457.5" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">300</text>
+<line x1="120" y1="345.0" x2="760" y2="345.0" stroke="#d5dae3" stroke-width="1"/>
+<text x="110" y="350.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">600</text>
+<line x1="120" y1="237.5" x2="760" y2="237.5" stroke="#d5dae3" stroke-width="1"/>
+<text x="110" y="242.5" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">900</text>
+<line x1="120" y1="130.0" x2="760" y2="130.0" stroke="#d5dae3" stroke-width="1"/>
+<text x="110" y="135.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">1200</text>
+<line x1="120.0" y1="560" x2="120.0" y2="566" stroke="#5b6475" stroke-width="1.5"/>
+<text x="120.0" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">0</text>
+<line x1="274.2023529411765" y1="560" x2="274.2023529411765" y2="566" stroke="#5b6475" stroke-width="1.5"/>
+<text x="274.2023529411765" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">8K</text>
+<line x1="428.40470588235297" y1="560" x2="428.40470588235297" y2="566" stroke="#5b6475" stroke-width="1.5"/>
+<text x="428.40470588235297" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">16K</text>
+<line x1="582.6070588235294" y1="560" x2="582.6070588235294" y2="566" stroke="#5b6475" stroke-width="1.5"/>
+<text x="582.6070588235294" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">24K</text>
+<line x1="736.8094117647059" y1="560" x2="736.8094117647059" y2="566" stroke="#5b6475" stroke-width="1.5"/>
+<text x="736.8094117647059" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">32K</text>
+<line x1="120" y1="560" x2="760" y2="560" stroke="#1b1f2a" stroke-width="2"/>
+<line x1="120" y1="560" x2="120" y2="130.0" stroke="#1b1f2a" stroke-width="2"/>
+<text x="440.0" y="616" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="normal">Prefix length (tokens)</text>
+<text x="54" y="345.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" transform="rotate(-90 54 345.0)">Time (ms)</text>
+<path d="M120.0,560.0 L158.55058823529413,529.5416666666666 L736.8094117647059,165.11666666666667" stroke="#c2362f" stroke-width="3" fill="none"/>
+<path d="M120.0,552.8333333333334 L736.8094117647059,369.0083333333333" stroke="#0f8a77" stroke-width="3" fill="none"/>
+<circle cx="158.55058823529413" cy="529.5416666666666" r="6" fill="#c2362f"/>
+<circle cx="736.8094117647059" cy="165.11666666666667" r="6" fill="#c2362f"/>
+<circle cx="158.55058823529413" cy="541.3666666666667" r="6" fill="#0f8a77"/>
+<circle cx="736.8094117647059" cy="369.0083333333333" r="6" fill="#0f8a77"/>
+<text x="724.8094117647059" y="151.11666666666667" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="end" font-weight="bold">1102 ms</text>
+<text x="724.8094117647059" y="397.0083333333333" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="end" font-weight="bold">533 ms</text>
+<line x1="158.55058823529413" y1="521.5416666666666" x2="188.55058823529413" y2="452.5" stroke="#5b6475" stroke-width="1.5"/>
+<text x="192.55058823529413" y="430.5" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">At 2K tokens:</text>
+<text x="192.55058823529413" y="452.5" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start" font-weight="bold">recompute 85 ms</text>
+<text x="192.55058823529413" y="474.5" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="start" font-weight="bold">pull 52 ms</text>
+<rect x="800" y="110" width="330" height="200" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<line x1="820" y1="146" x2="860" y2="146" stroke="#c2362f" stroke-width="3"/>
+<text x="872" y="151" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">Recompute prefill</text>
+<text x="820" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">T ≈ N · t_tok(N)</text>
+<text x="820" y="202" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="start" font-weight="normal">(attention makes t_tok grow with N)</text>
+<line x1="820" y1="236" x2="860" y2="236" stroke="#0f8a77" stroke-width="3"/>
+<text x="872" y="241" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">Reload / pull</text>
+<text x="820" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">T ≈ t0 + N · b / BW</text>
+<text x="820" y="292" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="start" font-weight="normal">(b: KV bytes per token)</text>
+<rect x="800" y="330" width="330" height="226" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="820" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="start" font-weight="bold">Reload wins when:</text>
+<text x="820" y="398" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">b / BW + t0 / N &lt; t_tok</text>
+<text x="820" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Short prefix: fixed cost t0 dominates</text>
+<text x="820" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Slow storage: small BW, steeper line</text>
+<text x="820" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">MoE / small model: small t_tok</text>
+<text x="820" y="526" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">MLA, FP8 KV: small b, easier win</text>
+</svg>

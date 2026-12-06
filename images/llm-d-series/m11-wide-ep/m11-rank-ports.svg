@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="550" viewBox="0 0 1180 550">
+<defs>
+<marker id="m11c-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m11c-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m11c-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m11c-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m11c-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: Rank-aware routing: ports, ranks and LWS variables</text>
+<rect x="40" y="90" width="200" height="400" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="140" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">InferencePool targetPorts</text>
+<rect x="270" y="90" width="520" height="400" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="530" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">decode Pod (LWS worker, LWS_WORKER_INDEX=1)</text>
+<text x="380" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">pd-sidecar listens</text>
+<text x="560" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">vLLM, one API server per rank</text>
+<text x="728" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">global DP rank</text>
+<rect x="90" y="170" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="140" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8000</text>
+<rect x="330" y="170" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="380" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8000</text>
+<rect x="510" y="170" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="560" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8200</text>
+<text x="728" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">8</text>
+<polyline points="190,188 328,188" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<polyline points="430,188 508,188" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<rect x="90" y="226" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="140" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8001</text>
+<rect x="330" y="226" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="380" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8001</text>
+<rect x="510" y="226" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="560" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8201</text>
+<text x="728" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">9</text>
+<polyline points="190,244 328,244" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<polyline points="430,244 508,244" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<rect x="90" y="282" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="140" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8002</text>
+<rect x="330" y="282" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="380" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8002</text>
+<rect x="510" y="282" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="560" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8202</text>
+<text x="728" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">10</text>
+<polyline points="190,300 328,300" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<polyline points="430,300 508,300" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<text x="140" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#5b6475" font-weight="normal" text-anchor="middle">⋮</text>
+<text x="380" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#5b6475" font-weight="normal" text-anchor="middle">⋮</text>
+<text x="560" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#5b6475" font-weight="normal" text-anchor="middle">⋮</text>
+<rect x="90" y="382" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="140" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8007</text>
+<rect x="330" y="382" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="380" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8007</text>
+<rect x="510" y="382" width="100" height="36" rx="6" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="560" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8207</text>
+<text x="728" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">15</text>
+<polyline points="190,400 328,400" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<polyline points="430,400 508,400" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m11c-blue)"/>
+<rect x="290" y="430" width="480" height="44" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="530" y="458" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">DP supervisor :8208, target of all probes (/health, /readyz)</text>
+<rect x="820" y="90" width="320" height="400" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="980" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Arithmetic in the start script</text>
+<text x="840" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">DP_SIZE_LOCAL=8 (8 GPUs per node)</text>
+<text x="840" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">--data-parallel-size</text>
+<text x="864" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">= LWS_GROUP_SIZE × 8 = 16</text>
+<text x="840" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">START_RANK</text>
+<text x="864" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">= LWS_WORKER_INDEX × 8 = 8</text>
+<text x="840" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">--data-parallel-address</text>
+<text x="864" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">= LWS_LEADER_ADDRESS</text>
+<text x="40" y="525" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">The EPP scores every podIP:port as its own endpoint</text>
+</svg>

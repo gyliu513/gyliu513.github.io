@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="710" viewBox="0 0 1180 710">
+<defs>
+<marker id="t09b-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t09b-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t09b-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t09b-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t09b-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="32" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: An LWS is two tiers of StatefulSets</text>
+<rect x="330" y="70" width="520" height="70" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="590" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">LeaderWorkerSet  my-lws</text>
+<text x="590" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">replicas: 2 · leaderWorkerTemplate.size: 3</text>
+<rect x="860" y="94" width="44" height="22" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/><text x="882" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<polyline points="590,140 590,178" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t09b-gray)"/>
+<rect x="40" y="180" width="1100" height="330" rx="12" fill="#ffffff" stroke="#5b6475" stroke-width="2"/>
+<text x="60" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">leader StatefulSet  my-lws (2 pods)</text>
+<rect x="60" y="225" width="510" height="270" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<rect x="80" y="240" width="150" height="60" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="155" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">my-lws-0</text>
+<text x="155" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">leader · idx 0</text>
+<polyline points="155,300 155,338" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t09b-gray)"/>
+<rect x="80" y="340" width="470" height="140" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="100" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="start">worker StatefulSet  my-lws-0</text>
+<rect x="100" y="385" width="200" height="75" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="200" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">my-lws-0-1</text>
+<text x="200" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">worker · idx 1</text>
+<rect x="325" y="385" width="200" height="75" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="425" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">my-lws-0-2</text>
+<text x="425" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">worker · idx 2</text>
+<rect x="610" y="225" width="510" height="270" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<rect x="630" y="240" width="150" height="60" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="705" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">my-lws-1</text>
+<text x="705" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">leader · idx 0</text>
+<polyline points="705,300 705,338" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t09b-gray)"/>
+<rect x="630" y="340" width="470" height="140" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="650" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="start">worker StatefulSet  my-lws-1</text>
+<rect x="650" y="385" width="200" height="75" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="750" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">my-lws-1-1</text>
+<text x="750" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">worker · idx 1</text>
+<rect x="875" y="385" width="200" height="75" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="975" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">my-lws-1-2</text>
+<text x="975" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">worker · idx 2</text>
+<rect x="40" y="530" width="380" height="90" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="230" y="560" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">headless Service  my-lws</text>
+<text x="230" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">DNS names:</text>
+<text x="230" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">&lt;pod&gt;.my-lws.&lt;namespace&gt;</text>
+<rect x="450" y="530" width="690" height="160" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="470" y="558" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="start">Identity injected into my-lws-1-2</text>
+<text x="470" y="586" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">LWS_LEADER_ADDRESS=my-lws-1.my-lws.default</text>
+<text x="470" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">LWS_GROUP_SIZE=3</text>
+<text x="470" y="630" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">LWS_WORKER_INDEX=2</text>
+<text x="470" y="652" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">label .../group-index: "1"</text>
+<text x="470" y="674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">label .../worker-index: "2"</text>
+</svg>

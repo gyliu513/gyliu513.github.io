@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 664" width="1100" height="664">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="fctiers-d-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="fctiers-s-1b1f2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker><marker id="fctiers-s-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 2: Three-tier dispatch: pick a band, then a flow, then a request</text>
+<rect x="40" y="104" width="660" height="120" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="134" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" text-anchor="start" font-weight="bold">Band 100</text>
+<text x="60" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" text-anchor="start" font-weight="normal">premium-traffic</text>
+<text x="300" y="184.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">tenant-a</text>
+<rect x="312" y="165.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="344" y="165.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="376" y="165.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="408" y="165.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="440" y="165.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<path d="M476,178.0 L602,164.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#fctiers-s-5b6475)"/>
+<circle cx="640" cy="164.0" r="36" fill="#ffffff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="640" y="169.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" text-anchor="middle" font-weight="bold">fairness</text>
+<rect x="40" y="244" width="660" height="190" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="60" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="start" font-weight="bold">Band 0</text>
+<text x="60" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" text-anchor="start" font-weight="normal">standard-traffic</text>
+<text x="300" y="297.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">tenant-a</text>
+<rect x="312" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="344" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="376" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="408" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="440" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="472" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="504" y="278.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<path d="M540,291.0 L602,339.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#fctiers-s-5b6475)"/>
+<text x="300" y="345.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">tenant-b</text>
+<rect x="312" y="326.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="344" y="326.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<path d="M380,339.0 L602,339.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#fctiers-s-5b6475)"/>
+<text x="300" y="393.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">tenant-c</text>
+<rect x="312" y="374.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="344" y="374.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="376" y="374.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="408" y="374.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<path d="M444,387.0 L602,339.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#fctiers-s-5b6475)"/>
+<circle cx="640" cy="339.0" r="36" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="640" y="344.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" text-anchor="middle" font-weight="bold">fairness</text>
+<rect x="40" y="454" width="660" height="120" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="60" y="484" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c2362f" text-anchor="start" font-weight="bold">Band -10</text>
+<text x="60" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" text-anchor="start" font-weight="normal">best-effort-traffic</text>
+<text x="300" y="534.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="end" font-weight="normal">batch-x</text>
+<rect x="312" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="344" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="376" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="408" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="440" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="472" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="504" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="536" y="515.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<path d="M572,528.0 L602,514.0" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#fctiers-s-5b6475)"/>
+<circle cx="640" cy="514.0" r="36" fill="#ffffff" stroke="#c2362f" stroke-width="2"/>
+<text x="640" y="519.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" text-anchor="middle" font-weight="bold">fairness</text>
+<text x="312" y="74" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">Tier 3: ordering policy (which request in a flow)</text>
+<text x="700" y="96" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="end" font-weight="normal">Tier 2: fairness policy (which flow in a band)</text>
+<text x="60" y="608" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="start" font-weight="normal">per-band maxRequests / maxBytes, overflow gets 429</text>
+<rect x="780" y="204" width="290" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="925.0" y="239.44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Tier 1: priority</text>
+<text x="925.0" y="259.44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">strict, highest band first</text>
+<text x="925.0" y="279.44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">(not pluggable)</text>
+<rect x="780" y="364" width="290" height="86" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="925.0" y="402.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" text-anchor="middle" font-weight="bold">Gate: saturation detector</text>
+<text x="925.0" y="422.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">release only if saturation &lt; ceiling</text>
+<rect x="780" y="510" width="290" height="86" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="925.0" y="548.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">Scheduler</text>
+<text x="925.0" y="568.12" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">picks the pod only now (late binding)</text>
+<path d="M676,164.0 L740,164.0 L740,224 L780,224" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#fctiers-s-1b1f2a)"/>
+<path d="M676,339.0 L740,339.0 L740,254 L780,254" fill="none" stroke="#5b6475" stroke-width="2" marker-end="url(#fctiers-s-5b6475)"/>
+<path d="M676,514.0 L740,514.0 L740,284 L780,284" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#fctiers-d-5b6475)"/>
+<path d="M925,304 L925,364" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#fctiers-s-1b1f2a)"/>
+<path d="M925,450 L925,510" fill="none" stroke="#1b1f2a" stroke-width="2" marker-end="url(#fctiers-s-1b1f2a)"/>
+</svg>

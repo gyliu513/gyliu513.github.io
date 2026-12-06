@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650">
+<defs>
+<marker id="m12c-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m12c-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m12c-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m12c-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m12c-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="m12c-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="28" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: Where along the request path each signal is measured</text>
+<rect x="60" y="80" width="330" height="70" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="225.0" y="111.75" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP Flow Control</text>
+<text x="225.0" y="130.7" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">waiting to be dispatched</text>
+<rect x="430" y="80" width="330" height="70" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="595.0" y="111.75" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP dispatch</text>
+<text x="595.0" y="130.7" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">sent to an endpoint, not done</text>
+<rect x="800" y="80" width="330" height="70" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="965.0" y="111.75" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Model servers</text>
+<text x="965.0" y="130.7" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">prefill and decode</text>
+<path d="M20,115 L56,115" fill="none" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m12c-blue)"/>
+<path d="M392,115 L426,115" fill="none" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m12c-blue)"/>
+<path d="M762,115 L796,115" fill="none" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m12c-blue)"/>
+<rect x="60" y="172" width="330" height="90" rx="10" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="74" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Queue depth</text>
+<text x="74" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">needs Flow Control</text>
+<text x="74" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_flow_control_queue_size</text>
+<rect x="60" y="274" width="330" height="90" rx="10" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="74" y="300" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Pool saturation</text>
+<text x="74" y="320" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">needs Flow Control, experimental</text>
+<text x="74" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_flow_control_pool_saturation</text>
+<rect x="430" y="172" width="330" height="110" rx="10" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="444" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">In-flight load (default)</text>
+<text x="444" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">no Flow Control needed</text>
+<text x="444" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_inflight_requests</text>
+<text x="444" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_request_running</text>
+<rect x="430" y="294" width="330" height="90" rx="10" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="444" y="320" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Token backlog (prefill)</text>
+<text x="444" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">÷ peakPrefillThroughput = seconds</text>
+<text x="444" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_inflight_tokens</text>
+<rect x="800" y="172" width="330" height="90" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="814" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="start">KV occupancy (decode)</text>
+<text x="814" y="218" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">other half of the token-aware path</text>
+<text x="814" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="start">vllm:kv_cache_usage_perc</text>
+<line x1="225" y1="152" x2="225" y2="170" stroke="#5b6475" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="595" y1="152" x2="595" y2="170" stroke="#5b6475" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="965" y1="152" x2="965" y2="170" stroke="#5b6475" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="60" y="420" width="1070" height="150" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="80" y="450" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">Estimated latency vs SLO</text>
+<text x="80" y="472" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">predicted first, measured as fallback</text>
+<text x="80" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_request_predicted_ttft_seconds</text>
+<text x="600" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_request_predicted_tpot_seconds</text>
+<text x="80" y="530" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_request_ttft_seconds</text>
+<text x="600" y="530" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm_d_epp_request_streaming_tpot_seconds</text>
+<text x="60" y="604" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">When they move: queue depth leaves zero only once a replica saturates; pool saturation rises before requests queue;</text>
+<text x="60" y="626" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">in-flight requests and token backlog rise with concurrency at once; estimated latency is measured against the SLO itself.</text>
+</svg>

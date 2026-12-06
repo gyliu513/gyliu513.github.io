@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="f2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="f2-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="f2-ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="f2-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="f2-at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="f2-am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="32" y="44" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 2: Data path of TCP versus GPUDirect RDMA</text>
+<rect x="24" y="64" width="470" height="450" rx="12" fill="none" stroke="#d5dae3" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="666" y="64" width="470" height="450" rx="12" fill="none" stroke="#d5dae3" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="40" y="88" font-size="15" fill="#5b6475" text-anchor="start" font-weight="bold">Node A (prefill)</text>
+<text x="1120" y="88" font-size="15" fill="#5b6475" text-anchor="end" font-weight="bold">Node B (decode)</text>
+<text x="40" y="124" font-size="17" fill="#c2362f" text-anchor="start" font-weight="bold">TCP (through host memory and the kernel stack)</text>
+<rect x="40" y="142" width="132" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="106.0" y="182.67999999999998" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU memory</text>
+<rect x="196" y="142" width="178" height="70" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="285.0" y="173.905" font-size="16" fill="#c2362f" text-anchor="middle" font-weight="bold">Host memory</text>
+<text x="285.0" y="192.41500000000002" font-size="13" fill="#1b1f2a" text-anchor="middle">CPU copy + kernel TCP</text>
+<rect x="398" y="142" width="82" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="439.0" y="182.67999999999998" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">NIC</text>
+<rect x="988" y="142" width="132" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1054.0" y="182.67999999999998" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU memory</text>
+<rect x="786" y="142" width="178" height="70" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="875.0" y="173.905" font-size="16" fill="#c2362f" text-anchor="middle" font-weight="bold">Host memory</text>
+<text x="875.0" y="192.41500000000002" font-size="13" fill="#1b1f2a" text-anchor="middle">CPU copy + kernel TCP</text>
+<rect x="680" y="142" width="82" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="721.0" y="182.67999999999998" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">NIC</text>
+<line x1="174" y1="177.0" x2="192" y2="177.0" stroke="#c2362f" stroke-width="3" marker-end="url(#f2-ar)"/>
+<line x1="376" y1="177.0" x2="394" y2="177.0" stroke="#c2362f" stroke-width="3" marker-end="url(#f2-ar)"/>
+<line x1="482" y1="177.0" x2="676" y2="177.0" stroke="#c2362f" stroke-width="3" marker-end="url(#f2-ar)"/>
+<line x1="764" y1="177.0" x2="782" y2="177.0" stroke="#c2362f" stroke-width="3" marker-end="url(#f2-ar)"/>
+<line x1="966" y1="177.0" x2="984" y2="177.0" stroke="#c2362f" stroke-width="3" marker-end="url(#f2-ar)"/>
+<text x="580" y="167.0" font-size="14" fill="#5b6475" text-anchor="middle">Ethernet</text>
+<text x="40" y="242" font-size="14" fill="#5b6475" text-anchor="start">Every byte takes an extra PCIe hop and memory copy on each side; the CPU touches every packet</text>
+<text x="40" y="318" font-size="17" fill="#0f8a77" text-anchor="start" font-weight="bold">GPUDirect RDMA (the NIC reads and writes GPU memory)</text>
+<rect x="40" y="336" width="132" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="106.0" y="376.68" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU memory</text>
+<rect x="398" y="336" width="82" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="439.0" y="376.68" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">NIC</text>
+<rect x="988" y="336" width="132" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1054.0" y="376.68" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="bold">GPU memory</text>
+<rect x="680" y="336" width="82" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="721.0" y="376.68" font-size="16" fill="#5b6475" text-anchor="middle" font-weight="bold">NIC</text>
+<line x1="174" y1="371.0" x2="394" y2="371.0" stroke="#0f8a77" stroke-width="3" marker-end="url(#f2-at)"/>
+<line x1="482" y1="371.0" x2="676" y2="371.0" stroke="#0f8a77" stroke-width="3" marker-end="url(#f2-at)"/>
+<line x1="764" y1="371.0" x2="984" y2="371.0" stroke="#0f8a77" stroke-width="3" marker-end="url(#f2-at)"/>
+<text x="580" y="361.0" font-size="14" fill="#5b6475" text-anchor="middle">IB / RoCE</text>
+<rect x="168" y="422" width="260" height="50" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="298.0" y="442.84" font-size="13" fill="#1b1f2a" text-anchor="middle">CPU only sets up and posts work</text>
+<text x="298.0" y="460.39" font-size="13" fill="#1b1f2a" text-anchor="middle">data never touches host memory</text>
+<rect x="732" y="422" width="260" height="50" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="862.0" y="442.84" font-size="13" fill="#1b1f2a" text-anchor="middle">CPU only sets up and posts work</text>
+<text x="862.0" y="460.39" font-size="13" fill="#1b1f2a" text-anchor="middle">data never touches host memory</text>
+<text x="40" y="502" font-size="14" fill="#5b6475" text-anchor="start">The NIC DMAs GPU memory over PCIe peer-to-peer; the remote CPU is not involved (one-sided READ / WRITE)</text>
+</svg>

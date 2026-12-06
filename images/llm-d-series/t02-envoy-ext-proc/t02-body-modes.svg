@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="1100" height="470" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t02f3-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t02f3-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t02f3-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t02f3-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t02f3-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t02f3-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t02f3-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 3: ext_proc body send modes</text>
+<rect x="28" y="66" width="250" height="44" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="153.0" y="92.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Mode</text>
+<rect x="284" y="66" width="290" height="44" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="429.0" y="92.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">How the server gets the body</text>
+<rect x="580" y="66" width="250" height="44" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="705.0" y="92.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Does the proxy buffer it all?</text>
+<rect x="836" y="66" width="230" height="44" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="951.0" y="92.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Good for</text>
+<rect x="28" y="116" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="153.0" y="153.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">NONE</text>
+<rect x="284" y="116" width="290" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="429.0" y="153.15800000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Body is not sent (default)</text>
+<rect x="580" y="116" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="705.0" y="153.15800000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">No</text>
+<rect x="836" y="116" width="230" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="951.0" y="153.15800000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Header-only logic</text>
+<rect x="28" y="188" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="153.0" y="225.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">STREAMED</text>
+<rect x="284" y="188" width="290" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="429.0" y="215.708" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Sent in chunks</text>
+<text x="429.0" y="234.608" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">server answers each chunk</text>
+<rect x="580" y="188" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="705.0" y="225.15800000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">No</text>
+<rect x="836" y="188" width="230" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="951.0" y="225.15800000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Per-chunk inspection</text>
+<rect x="28" y="260" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="153.0" y="297.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">BUFFERED</text>
+<rect x="284" y="260" width="290" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="429.0" y="297.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Sent once, fully buffered</text>
+<rect x="580" y="260" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="705.0" y="297.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Yes, error over the limit</text>
+<rect x="836" y="260" width="230" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="951.0" y="297.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Rewriting small bodies</text>
+<rect x="28" y="332" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="153.0" y="369.455" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">BUFFERED_PARTIAL</text>
+<rect x="284" y="332" width="290" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="429.0" y="369.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Sent once, up to the limit</text>
+<rect x="580" y="332" width="250" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="705.0" y="369.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Yes, truncated at the limit</text>
+<rect x="836" y="332" width="230" height="66" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="951.0" y="369.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Checks on the first bytes</text>
+<rect x="28" y="404" width="250" height="66" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="153.0" y="441.455" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">FULL_DUPLEX_STREAMED</text>
+<rect x="284" y="404" width="290" height="66" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="429.0" y="431.708" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Chunks sent as they arrive</text>
+<text x="429.0" y="450.608" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">server may buffer, then reply</text>
+<rect x="580" y="404" width="250" height="66" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="705.0" y="441.158" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">No, the server buffers</text>
+<rect x="836" y="404" width="230" height="66" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="951.0" y="431.708" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">The only mode supported</text>
+<text x="951.0" y="450.608" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">by the llm-d EPP and IPP</text>
+</svg>
