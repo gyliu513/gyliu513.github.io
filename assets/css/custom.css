@@ -36,7 +36,14 @@
 }
 
 .docs-main img { max-width: 100%; height: auto; }
-.docs-main pre, .docs-main table { display: block; overflow-x: auto; }
+.docs-main pre { overflow-x: auto; }
+/* Tables: as wide as their content, scroll sideways when wider than the column. */
+.docs-main table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
 
 .docs-sidebar,
 .docs-toc {

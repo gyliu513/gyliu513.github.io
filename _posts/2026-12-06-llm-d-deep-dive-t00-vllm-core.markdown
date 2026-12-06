@@ -12,7 +12,6 @@ permalink: /llm-d-series/t00-vllm-core/
 series: llm-d Deep Dive
 series_id: T00
 series_part: Part 1 Background
-zh_url: https://llm-d-series.vercel.app/01-background/T00-vllm-core/
 description: Prefill and decode, the KV cache, PagedAttention, prefix caching and continuous batching, plus the signals vLLM hands to upper-layer schedulers; every routing and KV optimization later in the series builds on these.
 ---
 
@@ -51,7 +50,7 @@ A generation request runs in two stages inside the model server (Figure 1).
 
 Arithmetic intensity (FLOPs per byte read from HBM) makes this concrete. An H100 SXM delivers roughly 989 dense BF16 TFLOPS and 3.35 TB/s of HBM bandwidth. Their ratio, about 295, is the ridge point: below it you are bandwidth-bound, above it compute-bound. Decode at batch size 1 performs about 2 FLOPs for every 2 bytes of weights it reads, an intensity of roughly 1, two orders of magnitude below the ridge. A 2000-token prefill reuses each weight 2000 times and lands in the thousands.
 
-Two consequences follow. First, decode needs large batches to amortize the cost of reading weights, so a model server tries to keep many requests in decode at once, and the number it can hold is capped by how much KV cache fits. Second, prefill and decode on the same GPU interfere: a long prefill stretches the step for every decode request in the same batch. Chunked prefill (section 2.5) and P/D disaggregation ([M09](https://llm-d-series.vercel.app/en/03-components/M09-pd-disaggregation/)) exist to deal with this.
+Two consequences follow. First, decode needs large batches to amortize the cost of reading weights, so a model server tries to keep many requests in decode at once, and the number it can hold is capped by how much KV cache fits. Second, prefill and decode on the same GPU interfere: a long prefill stretches the step for every decode request in the same batch. Chunked prefill (section 2.5) and P/D disaggregation (M09) exist to deal with this.
 
 ### 2.2 How big the KV cache is
 
@@ -157,14 +156,6 @@ Metrics tell the EPP how much KV an instance uses, not which prefixes it holds. 
 
 The [KV indexer](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/kv-management/kv-indexer.md) inside the EPP subscribes to these events and keeps a fleet-wide "block → pods" view. Events can be delivered two ways: centralized (every instance connects to one address the EPP binds) or pod discovery (each instance binds its own port and the EPP finds and subscribes to each one through Kubernetes label selectors). Pod discovery is Kubernetes-only; outside Kubernetes, use the centralized mode. SGLang publishes the same three event types when started with `--enable-kv-cache-events` and `--kv-events-config`.
 
-### 4.3 Render endpoints
-
-To compute block hashes for a request you need exactly the token IDs the model server will see, which means applying the chat template and tokenizing. vLLM provides `/v1/completions/render` and `/v1/chat/completions/render`, which render and tokenize without running inference, and `vllm launch render <model>` starts a GPU-less render server. The EPP's `token-producer` plugin calls them for token IDs and hands them to `precise-prefix-cache-producer`, which queries the KV index. [T03](https://llm-d-series.vercel.app/en/03-components/T03-prefix-hash-and-kv-events/) and [M06](https://llm-d-series.vercel.app/en/03-components/M06-kv-aware-routing/) go into the details.
-
-### 4.4 KV transfer connectors
-
-`--kv-transfer-config` is vLLM's extension point for letting outside systems read and write KV blocks. llm-d uses `NixlConnector` (in P/D disaggregation the decode instance pulls KV blocks straight out of the prefill instance's GPU memory over RDMA), the native `OffloadingConnector` (evicted blocks go to CPU memory or a shared filesystem), `LMCacheConnector` and `MooncakeConnector`. The `kv_transfer_params` field in the request body (for example `do_remote_prefill`) tells a decode instance whether its KV comes from a remote prefill; without it a vLLM decode instance prefills locally, so the EPP can skip disaggregation for short or already-cached prompts. See [M09](https://llm-d-series.vercel.app/en/03-components/M09-pd-disaggregation/) and [M10](https://llm-d-series.vercel.app/en/03-components/M10-tiered-kv-cache/).
-
 ### 4.5 Endpoint plugins: llm-d-api-extensions
 
 Everything above is built into vLLM. llm-d also wants information vLLM core does not expose: how the server was launched, what hardware it runs on, how large the KV cache turned out after profiling. [llm-d-api-extensions](https://github.com/llm-d/llm-d-api-extensions/blob/ef39afc0b28024347a420c513427ea1d706076b2/README.md) adds this without patching vLLM by using vLLM's [endpoint plugin framework](https://docs.vllm.ai/en/latest/design/endpoint_plugins/): a Python package registers plugin classes under the `vllm.endpoint_plugins` entry point and vLLM mounts their routes at startup. Plugins are off by default; only those named in the `VLLM_PLUGINS` environment variable load.
@@ -258,7 +249,7 @@ Each observation matches a property from section 2.4. The second request hit 912
 - Continuous batching keeps the GPU full every step; chunked prefill uses a token budget so long prefills do not stall decode.
 - vLLM hands its internal state to upper layers through metrics, KV events, render endpoints, KV connectors and endpoint plugins, and llm-d's routing, P/D disaggregation, tiered KV and autoscaling are built on those interfaces.
 
-Main-line articles that depend on this one: [M01 Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/), [M04 The Router and EPP](https://llm-d-series.vercel.app/en/03-components/M04-router-epp/), [M06 KV-cache-aware routing](https://llm-d-series.vercel.app/en/03-components/M06-kv-aware-routing/), [M09 Splitting prefill and decode](https://llm-d-series.vercel.app/en/03-components/M09-pd-disaggregation/), [M10 When the KV cache does not fit](https://llm-d-series.vercel.app/en/03-components/M10-tiered-kv-cache/).
+Main-line articles that depend on this one: [M01 Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/).
 
 ## 7. Further reading
 

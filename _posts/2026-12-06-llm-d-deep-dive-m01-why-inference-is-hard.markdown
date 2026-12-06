@@ -12,7 +12,6 @@ permalink: /llm-d-series/m01-why-inference-is-hard/
 series: llm-d Deep Dive
 series_id: M01
 series_part: Part 1 Background
-zh_url: https://llm-d-series.vercel.app/01-background/M01-why-inference-is-hard/
 description: Why round-robin and ordinary HTTP load balancing waste GPUs, what single-instance and cluster-level optimization each solve, and the questions the rest of this series answers.
 ---
 
@@ -137,15 +136,13 @@ schedulingProfiles:
 - [`prefix-cache-affinity-filter`](https://github.com/llm-d/llm-d-router/tree/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/filter/prefixcacheaffinity) narrows candidates to "sticky" instances with high prefix reuse, addressing sections 3.1 and 3.2. When those instances run hot, a saturation-aware override spreads load; its threshold, `peakPrefillThroughput`, depends on model and hardware and is measured with a calibration recipe.
 - [`token-load-scorer`](https://github.com/llm-d/llm-d-router/tree/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/scorer/tokenload) scores instances by the prefill tokens they are handling, addressing section 3.3.
 
-For more precision, switch to [precise prefix-cache routing](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/precise-prefix-cache-routing/README.md): the model servers publish KV events and the EPP maintains a fleet-wide KV index from real tokens and the event stream. [M06](https://llm-d-series.vercel.app/en/03-components/M06-kv-aware-routing/) covers it.
+For more precision, switch to [precise prefix-cache routing](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/precise-prefix-cache-routing/README.md): the model servers publish KV events and the EPP maintains a fleet-wide KV index from real tokens and the event stream. M06 covers it.
 
 Keep the logical components separate from how they are deployed. The EPP, the scheduling plugins and metrics scraping have nothing to do with Kubernetes. On Kubernetes, the set of instances is defined by an InferencePool resource through label selectors and the gateway is configured with the Gateway API; those two are Kubernetes-specific. Without Kubernetes, the [no-kubernetes-deployment guide](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/no-kubernetes-deployment/README.md) uses a standalone Envoy plus the EPP's file-discovery plugin: the instance list lives in an `endpoints.yaml` that the EPP watches and hot-reloads.
 
 ## 5. Limitations and what comes next
 
-Prefix affinity and load balancing pull against each other. Sending every request with a given prefix to one instance can make that instance a hotspot; if one popular app's traffic all lands on a single GPU, a high hit rate does not save you. That is why the optimized-baseline filter has a saturation override and why precise routing also pairs an affinity filter with a load scorer. How to set the threshold and when to trade hit rate for balance are discussed in [M04](https://llm-d-series.vercel.app/en/03-components/M04-router-epp/) and [M07](https://llm-d-series.vercel.app/en/03-components/M07-predicted-latency-routing/).
-
-Approximate prefix routing only remembers what it sent where; it does not know what an instance actually evicted, and under memory pressure its view drifts from reality. Precise routing fixes that at the cost of a render service and a ZMQ event stream. [T03](https://llm-d-series.vercel.app/en/03-components/T03-prefix-hash-and-kv-events/) and M06 go through the trade-off.
+Approximate prefix routing only remembers what it sent where; it does not know what an instance actually evicted, and under memory pressure its view drifts from reality. Precise routing fixes that at the cost of a render service and a ZMQ event stream. T03 and M06 go through the trade-off.
 
 The experiment in this article runs on a simulator, so its numbers show the trend only. On real GPUs, saved prefill compute turns into capacity for more requests; throughput and tail-latency gains have to be measured for a specific model and hardware with tools such as [llm-d-benchmark](https://github.com/llm-d/llm-d-benchmark/tree/8390501eca29829fc3da4927b14e1624b3df86cb).
 
@@ -220,8 +217,6 @@ rr: hit rate 37.7%, mean TTFT 160 ms, p90 251 ms
 affinity: hit rate 89.6%, mean TTFT 34 ms, p90 249 ms
 ```
 
-Change a few parameters to see the pattern. Raise `--kv-cache-size` to 4096 so one instance can hold all 16 apps, and round-robin climbs to 62.2% in the author's run while affinity stays at 89.6%; the remaining gap is round-robin cold-starting every app on each of the four instances. Raise `apps` to 64 so the working set exceeds all four instances combined, and round-robin falls to 4.4% while affinity manages only 33.4%; at that point it is time to think about KV tiering ([M10](https://llm-d-series.vercel.app/en/03-components/M10-tiered-kv-cache/)) or more capacity. To see the EPP actually make this decision, point the no-kubernetes-deployment guide's `endpoints.yaml` at these four simulated instances; that step is left for [M04](https://llm-d-series.vercel.app/en/03-components/M04-router-epp/).
-
 ## 7. Summary
 
 - LLM requests differ from web requests in three fundamental ways: they are stateful (the KV cache lives on one GPU), their cost varies enormously, and they stream for a long time. The premises behind round-robin and least-connections no longer hold.
@@ -229,28 +224,6 @@ Change a few parameters to see the pattern. Raise `--kv-cache-size` to 4096 so o
 - Equal request counts are not equal load; scheduling has to look at queues, KV usage and token load.
 - vLLM keeps each GPU busy; llm-d makes decisions across instances: routing, flow control, phase splitting, KV tiering and autoscaling.
 - llm-d's default setup counters both kinds of waste with a prefix-affinity filter plus a token-load scorer, and none of the logical components depend on Kubernetes.
-
-## 8. The questions this series answers
-
-| Question | Article |
-|---|---|
-| What is llm-d made of, and how does it relate to vLLM and Kubernetes? | [M02 What llm-d is](https://llm-d-series.vercel.app/en/01-background/M02-what-is-llm-d/) |
-| How does a gateway hand a request to an external scheduler? | [T01 Gateway API and the Inference Extension](https://llm-d-series.vercel.app/en/02-architecture/T01-gateway-api-inference-extension/), [T02 Envoy ext_proc](https://llm-d-series.vercel.app/en/02-architecture/T02-envoy-ext-proc/) |
-| Which components does one request pass through? | [M03 The journey of one request](https://llm-d-series.vercel.app/en/02-architecture/M03-request-journey/) |
-| Which pod gets a request, and how is it scored? | [M04 Which pod gets the request: the Router and EPP](https://llm-d-series.vercel.app/en/03-components/M04-router-epp/) |
-| How does one endpoint serve many models? | [M05 One endpoint, many models: the IPP](https://llm-d-series.vercel.app/en/03-components/M05-payload-processor/) |
-| How do we know which pod caches which prefix? | [T03 Tokenizers, prefix hashing and ZMQ event streams](https://llm-d-series.vercel.app/en/03-components/T03-prefix-hash-and-kv-events/), [M06 KV-cache-aware routing](https://llm-d-series.vercel.app/en/03-components/M06-kv-aware-routing/) |
-| Can we predict latency first and route on the prediction? | [T04 Online latency prediction with gradient-boosted trees](https://llm-d-series.vercel.app/en/03-components/T04-gbdt-latency-prediction/), [M07 Predicted-latency routing](https://llm-d-series.vercel.app/en/03-components/M07-predicted-latency-routing/) |
-| Who gets served under overload? | [T05 Queueing theory and feedback control](https://llm-d-series.vercel.app/en/03-components/T05-queueing-and-feedback-control/), [M08 Who gets served under overload: flow control](https://llm-d-series.vercel.app/en/03-components/M08-flow-control/) |
-| Prefill and decode compete; can we split them? | [T06 NIXL, UCX and RDMA](https://llm-d-series.vercel.app/en/03-components/T06-nixl-ucx-rdma/), [M09 Splitting prefill and decode](https://llm-d-series.vercel.app/en/03-components/M09-pd-disaggregation/) |
-| What if the KV cache does not fit on one GPU? | [T07 LMCache and KV offloading](https://llm-d-series.vercel.app/en/03-components/T07-lmcache-kv-offloading/), [M10 When the KV cache does not fit](https://llm-d-series.vercel.app/en/03-components/M10-tiered-kv-cache/) |
-| How do we serve MoE models with hundreds of billions of parameters? | [T08 MoE, expert parallelism and DeepEP](https://llm-d-series.vercel.app/en/03-components/T08-moe-expert-parallelism/), [T09 LeaderWorkerSet](https://llm-d-series.vercel.app/en/03-components/T09-leaderworkerset/), [M11 Wide EP](https://llm-d-series.vercel.app/en/03-components/M11-wide-ep/) |
-| How does the replica count follow traffic? | [T10 KEDA](https://llm-d-series.vercel.app/en/03-components/T10-keda/), [M12 Autoscaling on EPP signals with KEDA](https://llm-d-series.vercel.app/en/03-components/M12-autoscaling/) |
-| Can requests that are not urgent be shifted to quieter times? | [M13 Requests that can wait: async and batch](https://llm-d-series.vercel.app/en/03-components/M13-async-and-batch/) |
-| Why do new replicas start slowly, and how can that be sped up? | [T11 Faster model loading and cold starts](https://llm-d-series.vercel.app/en/04-practice/T11-model-loading/) |
-| How do these pieces combine into deployable setups? | [M14 Well-lit paths in practice](https://llm-d-series.vercel.app/en/04-practice/M14-well-lit-paths/) |
-| How do we know the system is healthy? | [T12 Prometheus and OpenTelemetry](https://llm-d-series.vercel.app/en/05-operations/T12-prometheus-opentelemetry/), [M15 Observability](https://llm-d-series.vercel.app/en/05-operations/M15-observability/) |
-| What other tools exist, and how do I get involved? | [M16 Ecosystem tools and community](https://llm-d-series.vercel.app/en/05-operations/M16-ecosystem/) |
 
 ## 9. Further reading
 

@@ -13,10 +13,10 @@ they are ready.
 ## Articles
 
 <ul class="post-list llm-d-series-list">
-{%- for a in site.data.llm_d_series.articles -%}{%- if a.published %}
+{%- for a in site.data.llm_d_series.articles %}
   <li>
     <span class="post-meta">{{ a.published_at | date: "%b %-d, %Y" }}</span>
     <h3><a class="post-link" href="{{ a.url | relative_url }}">{% if a.id != "intro" %}{{ a.id }} {% endif %}{{ a.title }}</a></h3>
   </li>
-{%- endif -%}{%- endfor %}
+{%- endfor %}
 </ul>
