@@ -8,8 +8,7 @@ permalink: /llm-d-series/
 A series on [llm-d](https://github.com/llm-d) that follows one question: **what happens to an inference
 request after it enters llm-d?** Main-line articles (M01 to M16) start from a concrete problem and introduce the
 component that solves it. Topic deep dives (T00 to T12) explain the underlying technologies on their own.
-New articles are added as they are ready. The whole series, in English and Chinese, is also on
-[llm-d-series.vercel.app](https://llm-d-series.vercel.app/en/).
+New articles are added as they are ready.
 
 ![llm-d at a glance: the journey of one request](/images/llm-d-series/common/llm-d-overview.svg)
 
@@ -25,7 +24,7 @@ New articles are added as they are ready. The whole series, in English and Chine
 {% for a in items %}{% if a.part == part %}
   <li><strong>{{ a.id }}</strong>
   {% if a.published %}<a href="{{ a.url | relative_url }}">{{ a.title }}</a>
-  {% else %}{{ a.title }} <em>(coming soon; <a href="{{ a.site_url }}">read it now</a>)</em>{% endif %}
+  {% else %}{{ a.title }} <em>(coming soon)</em>{% endif %}
   · {{ a.type }}</li>
 {% endif %}{% endfor %}
 </ul>

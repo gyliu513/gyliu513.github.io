@@ -13,7 +13,7 @@
   {%- if n.published -%}
   <p>Next: <a href="{{ n.url | relative_url }}">{{ n.id }} {{ n.title }}</a> →</p>
   {%- else -%}
-  <p>Next: {{ n.id }} {{ n.title }}, coming soon. Can't wait? <a href="{{ n.site_url }}">Read it on the series site</a>.</p>
+  <p>Next: {{ n.id }} {{ n.title }}, coming soon.</p>
   {%- endif -%}
   {%- endif -%}
   <p><a href="{{ site.data.llm_d_series.home | relative_url }}">All articles in {{ site.data.llm_d_series.series }}</a></p>
