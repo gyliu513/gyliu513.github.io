@@ -1,0 +1,8 @@
+{%- comment -%}
+  GoatCounter page-view counting (https://gyliu513.goatcounter.com, dashboard is private).
+  Only on the published site, not for `jekyll serve`. No cookies, so no consent banner is needed.
+  To stop counting your own visits, open https://gyliu513.github.io/#toggle-goatcounter once per browser.
+{%- endcomment -%}
+{%- if jekyll.environment == 'production' and site.goatcounter -%}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif -%}
