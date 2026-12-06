@@ -32,15 +32,6 @@ Every main-line article comes back to this diagram and says which part of it it 
 
 ![llm-d at a glance: the journey of one request](/images/llm-d-series/common/llm-d-overview.svg)
 
-## Contents (in recommended reading order)
-
-### Part 1 Background
-
-| Code | Title | Type |
-|---|---|---|
-| T00 | [vLLM internals you need](/llm-d-series/t00-vllm-core/) | Must-read topic |
-| M01 | [Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/) | Main line |
-
 ## Baseline and deployment model
 
 - The series is written against the main branch of each llm-d repository as of 2026-11-21. All code links are pinned to specific commits. llm-d moves fast, so component boundaries and configuration may have changed by the time you read this. The upstream repositories are the source of truth.
