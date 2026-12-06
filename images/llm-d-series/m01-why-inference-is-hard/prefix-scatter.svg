@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="m01sc-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m01sc-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m01sc-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m01sc-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m01sc-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="m01sc-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 2: Requests sharing one system prompt, scattered by round-robin</text>
+<rect x="30" y="62" width="505" height="520" rx="12" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="50" y="94" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" text-anchor="start" font-weight="bold">(a) Round-robin</text>
+<rect x="162" y="112" width="240" height="52" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="282" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="bold">Plain L4/L7 balancer</text>
+<text x="282" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">4 requests from app A (4,000-token system prompt + 200)</text>
+<rect x="46" y="268" width="110" height="196" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="101" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Pod 1</text>
+<line x1="282" y1="196" x2="101" y2="266" stroke="#2f4fd8" stroke-width="1.5" marker-end="url(#m01sc-arr-blue)"/>
+<text x="101" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="middle">A1</text>
+<rect x="54" y="308" width="94" height="50" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="101" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">A's system</text>
+<text x="101" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">a KV copy</text>
+<text x="101" y="384" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="middle" font-weight="bold">miss</text>
+<text x="101" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle">4,200</text>
+<text x="101" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">tokens to prefill</text>
+<rect x="168" y="268" width="110" height="196" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="223" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Pod 2</text>
+<line x1="282" y1="196" x2="223" y2="266" stroke="#2f4fd8" stroke-width="1.5" marker-end="url(#m01sc-arr-blue)"/>
+<text x="223" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="middle">A2</text>
+<rect x="176" y="308" width="94" height="50" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="223" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">A's system</text>
+<text x="223" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">a KV copy</text>
+<text x="223" y="384" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="middle" font-weight="bold">miss</text>
+<text x="223" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle">4,200</text>
+<text x="223" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">tokens to prefill</text>
+<rect x="290" y="268" width="110" height="196" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="345" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Pod 3</text>
+<line x1="282" y1="196" x2="345" y2="266" stroke="#2f4fd8" stroke-width="1.5" marker-end="url(#m01sc-arr-blue)"/>
+<text x="345" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="middle">A3</text>
+<rect x="298" y="308" width="94" height="50" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="345" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">A's system</text>
+<text x="345" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">a KV copy</text>
+<text x="345" y="384" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="middle" font-weight="bold">miss</text>
+<text x="345" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle">4,200</text>
+<text x="345" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">tokens to prefill</text>
+<rect x="412" y="268" width="110" height="196" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="467" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Pod 4</text>
+<line x1="282" y1="196" x2="467" y2="266" stroke="#2f4fd8" stroke-width="1.5" marker-end="url(#m01sc-arr-blue)"/>
+<text x="467" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="middle">A4</text>
+<rect x="420" y="308" width="94" height="50" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="467" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">A's system</text>
+<text x="467" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">a KV copy</text>
+<text x="467" y="384" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="middle" font-weight="bold">miss</text>
+<text x="467" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle">4,200</text>
+<text x="467" y="430" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">tokens to prefill</text>
+<rect x="46" y="486" width="474" height="80" rx="8" fill="#ffffff" stroke="#c2362f" stroke-width="1.5"/>
+<text x="64" y="518" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start" font-weight="bold">16,800 tokens prefilled in total</text>
+<text x="64" y="546" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">The same system-prompt KV is stored on 4 GPUs</text>
+<rect x="565" y="62" width="505" height="520" rx="12" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="585" y="94" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" text-anchor="start" font-weight="bold">(b) Prefix-aware routing (EPP)</text>
+<rect x="697" y="112" width="240" height="52" rx="8" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="817" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="bold">EPP: prefix + load</text>
+<text x="817" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">4 requests from app A (4,000-token system prompt + 200)</text>
+<rect x="581" y="268" width="110" height="196" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="636" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Pod 1</text>
+<line x1="817" y1="196" x2="636" y2="266" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m01sc-arr-blue)"/>
+<text x="661" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="start">A1–A4</text>
+<rect x="589" y="308" width="94" height="50" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="636" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">A's system</text>
+<text x="636" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">stored once</text>
+<text x="636" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" text-anchor="middle">A1 miss</text>
+<text x="636" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" text-anchor="middle">4,200</text>
+<text x="636" y="428" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" text-anchor="middle">A2–A4 hit</text>
+<text x="636" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0f8a77" text-anchor="middle">200 each</text>
+<rect x="703" y="268" width="110" height="196" rx="8" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="758" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="middle" font-weight="bold">Pod 2</text>
+<text x="758" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">cache left</text>
+<text x="758" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">for others</text>
+<rect x="825" y="268" width="110" height="196" rx="8" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="880" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="middle" font-weight="bold">Pod 3</text>
+<text x="880" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">cache left</text>
+<text x="880" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">for others</text>
+<rect x="947" y="268" width="110" height="196" rx="8" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1002" y="294" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="middle" font-weight="bold">Pod 4</text>
+<text x="1002" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">cache left</text>
+<text x="1002" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">for others</text>
+<rect x="581" y="486" width="474" height="80" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="599" y="518" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="start" font-weight="bold">4,800 tokens prefilled, 71% less</text>
+<text x="599" y="546" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">One KV copy; the other 3 pods cache other prefixes</text>
+</svg>

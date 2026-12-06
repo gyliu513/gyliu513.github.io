@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t00bt-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t00bt-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t00bt-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t00bt-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="t00bt-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t00bt-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 5: Continuous batching and chunked prefill</text>
+<text x="30" y="84" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">(a) Static vs continuous batching (each cell is one forward pass)</text>
+<text x="100" y="116" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Static batching</text>
+<text x="88" y="151" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="end">slot 1</text>
+<rect x="100" y="130" width="176" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="188.0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" text-anchor="middle">R1</text>
+<rect x="280" y="130" width="212" height="30" rx="4" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="386.0" y="150" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" text-anchor="middle">idle</text>
+<rect x="496" y="130" width="32" height="30" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="512.0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" text-anchor="middle">R4</text>
+<text x="88" y="189" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="end">slot 2</text>
+<rect x="100" y="168" width="392" height="30" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="296.0" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" text-anchor="middle">R2</text>
+<rect x="496" y="168" width="32" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="512.0" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" text-anchor="middle">R5</text>
+<text x="88" y="227" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="end">slot 3</text>
+<rect x="100" y="206" width="104" height="30" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="152.0" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">R3</text>
+<rect x="208" y="206" width="284" height="30" rx="4" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350.0" y="226" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" text-anchor="middle">idle</text>
+<rect x="496" y="206" width="32" height="30" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="512.0" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" text-anchor="middle">R6</text>
+<line x1="100" y1="252" x2="532" y2="252" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00bt-arr-gray)"/>
+<text x="532" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="end">time (steps)</text>
+<text x="630" y="116" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Continuous (iteration-level) batching</text>
+<rect x="630" y="130" width="176" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="718.0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" text-anchor="middle">R1</text>
+<rect x="810" y="130" width="248" height="30" rx="4" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="934.0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" text-anchor="middle">R4</text>
+<rect x="630" y="168" width="392" height="30" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="826.0" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" text-anchor="middle">R2</text>
+<rect x="1026" y="168" width="32" height="30" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="1042.0" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">R7</text>
+<rect x="630" y="206" width="104" height="30" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="682.0" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">R3</text>
+<rect x="738" y="206" width="212" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="844.0" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" text-anchor="middle">R5</text>
+<rect x="954" y="206" width="104" height="30" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="1006.0" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" text-anchor="middle">R6</text>
+<line x1="630" y1="252" x2="1062" y2="252" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00bt-arr-gray)"/>
+<text x="1062" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="end">time (steps)</text>
+<text x="100" y="304" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start">The batch waits for R2; R4 cannot join until then</text>
+<text x="630" y="304" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="start">Finished requests leave; new ones join next step</text>
+<line x1="30" y1="326" x2="1070" y2="326" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="30" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">(b) Each step has a token budget (max-num-batched-tokens); long prompts are chunked</text>
+<text x="90" y="392" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">No chunking</text>
+<rect x="90" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="118" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 1</text>
+<rect x="170" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="170" y="433.3" width="56" height="210.0" rx="2" fill="#ffffff" stroke="#c2362f" stroke-width="2.5"/>
+<text x="198" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 2</text>
+<rect x="250" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="278" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 3</text>
+<text x="240" y="457.28" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="start">A 2000-token prefill in one step</text>
+<text x="240" y="479.28" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="start">stalls every decode in the batch</text>
+<text x="620" y="392" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">Chunked (budget 512 tokens)</text>
+<rect x="620" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="620" y="596.2" width="56" height="47.0" rx="2" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="648" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 1</text>
+<rect x="700" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="700" y="596.2" width="56" height="47.0" rx="2" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="728" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 2</text>
+<rect x="780" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="780" y="596.2" width="56" height="47.0" rx="2" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="808" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 3</text>
+<rect x="860" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="860" y="596.2" width="56" height="47.0" rx="2" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="888" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 4</text>
+<rect x="940" y="643.3" width="56" height="6.7" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="940" y="621.4" width="56" height="21.8" rx="2" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="968" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">step 5</text>
+<line x1="70" y1="596.24" x2="330" y2="596.24" stroke="#b26a00" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="600" y1="596.24" x2="1020" y2="596.24" stroke="#b26a00" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1024" y="590.24" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" text-anchor="end">budget 512</text>
+<rect x="620" y="430" width="22" height="16" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="650" y="444" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">decode tokens</text>
+<rect x="820" y="430" width="22" height="16" rx="2" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="850" y="444" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start">prefill chunk</text>
+</svg>

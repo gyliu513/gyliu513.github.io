@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="m01ld-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m01ld-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m01ld-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m01ld-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m01ld-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="m01ld-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 4: Equal request counts are not equal load</text>
+<rect x="120" y="432.8" width="80" height="7.2" rx="2" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="120" y="422.0" width="80" height="10.8" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="120" y="416.6" width="80" height="5.4" rx="2" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="160" y="406.6467065868263" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">2,600</text>
+<text x="160" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">Pod 1</text>
+<rect x="270" y="152.6" width="80" height="287.4" rx="2" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="270" y="148.1" width="80" height="4.5" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="270" y="140.0" width="80" height="8.1" rx="2" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="310" y="130.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">33,400</text>
+<text x="310" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">Pod 2</text>
+<rect x="420" y="426.5" width="80" height="13.5" rx="2" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="420" y="420.2" width="80" height="6.3" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="420" y="402.3" width="80" height="18.0" rx="2" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="460" y="392.2754491017964" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">4,200</text>
+<text x="460" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">Pod 3</text>
+<rect x="570" y="436" width="80" height="4" rx="2" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="570" y="409.1" width="80" height="26.9" rx="2" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="570" y="399.2" width="80" height="9.9" rx="2" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="610" y="389.1736526946108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle">4,500</text>
+<text x="610" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">Pod 4</text>
+<line x1="100" y1="440" x2="690" y2="440" stroke="#5b6475" stroke-width="1.5"/>
+<text x="100" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start">Prompt tokens per pod (round-robin, 3 requests each)</text>
+<text x="362" y="200" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="start">One 32k-token document</text>
+<text x="362" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="start">short requests queue behind it</text>
+<rect x="720" y="80" width="350" height="360" rx="10" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="738" y="116" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Round-robin counts requests:</text>
+<text x="738" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">each pod gets 3, which looks fair.</text>
+<text x="738" y="176" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start"></text>
+<text x="738" y="206" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Counted in tokens, Pod 2 carries</text>
+<text x="738" y="236" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">more than 12x the load of Pod 1.</text>
+<text x="738" y="266" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start"></text>
+<text x="738" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Decode then runs for tens of seconds,</text>
+<text x="738" y="326" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">and least-connections only sees</text>
+<text x="738" y="356" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">how many, not how heavy.</text>
+<text x="738" y="386" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start"></text>
+<text x="738" y="416" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="start">→ Look at queues, KV usage, token load</text>
+</svg>
