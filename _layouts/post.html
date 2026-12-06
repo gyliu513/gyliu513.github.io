@@ -1,6 +1,9 @@
 ---
 layout: default
 ---
+<div class="docs-layout">
+{%- include post-sidebar.html -%}
+<div class="docs-main">
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
   <header class="post-header">
@@ -34,5 +37,8 @@ layout: default
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
+</div>
+{%- include post-toc.html -%}
+</div>
 
 <!-- Made with Bob -->
