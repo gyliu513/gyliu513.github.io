@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" width="1100" height="660">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="m01ly-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m01ly-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m01ly-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m01ly-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m01ly-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="m01ly-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 5: What vLLM (one instance) and llm-d (the cluster) each optimize</text>
+<rect x="30" y="66" width="1040" height="220" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="52" y="100" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#2f4fd8" text-anchor="start" font-weight="bold">Cluster level: llm-d</text>
+<text x="52" y="126" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Solves: which replica, when, whether to split the two phases, how capacity follows traffic</text>
+<rect x="52" y="146" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="66" y="177" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Prefix/load routing</text>
+<text x="274" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M04</text>
+<rect x="304" y="146" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="318" y="177" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">KV-aware routing</text>
+<text x="526" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M06</text>
+<rect x="556" y="146" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="570" y="177" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Latency-predicted</text>
+<text x="778" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M07</text>
+<rect x="808" y="146" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="822" y="177" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Flow control</text>
+<text x="1030" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M08</text>
+<rect x="52" y="210" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="66" y="241" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">P/D disaggregation</text>
+<text x="274" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M09</text>
+<rect x="304" y="210" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="318" y="241" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Tiered KV cache</text>
+<text x="526" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M10</text>
+<rect x="556" y="210" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="570" y="241" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Wide EP (large MoE)</text>
+<text x="778" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M11</text>
+<rect x="808" y="210" width="236" height="50" rx="8" fill="#ffffff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="822" y="241" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Autoscaling</text>
+<text x="1030" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" text-anchor="end" font-weight="bold">M12</text>
+<line x1="400" y1="290" x2="400" y2="352" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m01ly-arr-blue)"/>
+<text x="412" y="326" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" text-anchor="start">requests + routing decision</text>
+<line x1="700" y1="352" x2="700" y2="290" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m01ly-arr-amber)"/>
+<text x="712" y="326" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#b26a00" text-anchor="start">metrics, KV events</text>
+<rect x="30" y="356" width="1040" height="282" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="52" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#0f8a77" text-anchor="start" font-weight="bold">Single instance: vLLM / SGLang / TensorRT-LLM</text>
+<text x="52" y="416" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Solves: keeping HBM and compute busy inside one GPU (or one TP group)</text>
+<rect x="52" y="432" width="320" height="186" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="212" y="458" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Model server 1</text>
+<rect x="64" y="472" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="136" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">PagedAttention</text>
+<rect x="216" y="472" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="288" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Prefix caching</text>
+<rect x="64" y="514" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="136" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Continuous batching</text>
+<rect x="216" y="514" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="288" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Chunked prefill</text>
+<rect x="64" y="556" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="136" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Quantization</text>
+<rect x="216" y="556" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="288" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Preemption</text>
+<rect x="390" y="432" width="320" height="186" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="550" y="458" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Model server 2</text>
+<rect x="402" y="472" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="474" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">PagedAttention</text>
+<rect x="554" y="472" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="626" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Prefix caching</text>
+<rect x="402" y="514" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="474" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Continuous batching</text>
+<rect x="554" y="514" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="626" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Chunked prefill</text>
+<rect x="402" y="556" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="474" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Quantization</text>
+<rect x="554" y="556" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="626" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Preemption</text>
+<rect x="728" y="432" width="320" height="186" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="888" y="458" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">Model server 3</text>
+<rect x="740" y="472" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="812" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">PagedAttention</text>
+<rect x="892" y="472" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="964" y="494" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Prefix caching</text>
+<rect x="740" y="514" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="812" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Continuous batching</text>
+<rect x="892" y="514" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="964" y="536" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Chunked prefill</text>
+<rect x="740" y="556" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="812" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Quantization</text>
+<rect x="892" y="556" width="144" height="34" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1"/>
+<text x="964" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle">Preemption</text>
+</svg>

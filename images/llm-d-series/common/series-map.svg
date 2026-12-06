@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="30" y="52" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="bold" fill="#1b1f2a">llm-d Deep Dive: series map</text>
+<text x="30" y="84" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475">In recommended reading order. Blue is the main line (M), green are topic deep dives (T), solid green are must-read topics.</text>
+<rect x="30" y="108" width="1220" height="88" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="50" y="148" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475">Part 1</text>
+<text x="50" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1b1f2a">Background</text>
+<rect x="250" y="120" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T00</text>
+<text x="262" y="169" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">vLLM internals</text>
+<rect x="416" y="120" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="428" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M01</text>
+<text x="428" y="169" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Why serving is hard</text>
+<rect x="582" y="120" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="594" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M02</text>
+<text x="594" y="169" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">What llm-d is</text>
+<rect x="30" y="214" width="1220" height="88" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="50" y="254" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475">Part 2</text>
+<text x="50" y="278" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1b1f2a">Architecture</text>
+<rect x="250" y="226" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T01</text>
+<text x="262" y="275" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">Gateway API + GAIE</text>
+<rect x="416" y="226" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="428" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T02</text>
+<text x="428" y="275" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">Envoy ext_proc</text>
+<rect x="582" y="226" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="594" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M03</text>
+<text x="594" y="275" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Request journey</text>
+<rect x="30" y="320" width="1220" height="248" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="50" y="440" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475">Part 3</text>
+<text x="50" y="464" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1b1f2a">Core Components</text>
+<rect x="250" y="332" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="262" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M04</text>
+<text x="262" y="381" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Router and EPP</text>
+<rect x="416" y="332" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="428" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M05</text>
+<text x="428" y="381" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Payload processor</text>
+<rect x="582" y="332" width="154" height="64" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="594" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#0f8a77">T03</text>
+<text x="594" y="381" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Prefix hashing</text>
+<rect x="748" y="332" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="760" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M06</text>
+<text x="760" y="381" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">KV-aware routing</text>
+<rect x="914" y="332" width="154" height="64" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="926" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#0f8a77">T04</text>
+<text x="926" y="381" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">GBDT prediction</text>
+<rect x="1080" y="332" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1092" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M07</text>
+<text x="1092" y="381" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Latency routing</text>
+<rect x="250" y="412" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T05</text>
+<text x="262" y="461" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">Queueing, control</text>
+<rect x="416" y="412" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="428" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M08</text>
+<text x="428" y="461" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Flow control</text>
+<rect x="582" y="412" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="594" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T06</text>
+<text x="594" y="461" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">NIXL, UCX, RDMA</text>
+<rect x="748" y="412" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="760" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M09</text>
+<text x="760" y="461" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">P/D disaggregation</text>
+<rect x="914" y="412" width="154" height="64" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="926" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#0f8a77">T07</text>
+<text x="926" y="461" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">KV offloading</text>
+<rect x="1080" y="412" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1092" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M10</text>
+<text x="1092" y="461" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Tiered KV cache</text>
+<rect x="250" y="492" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T08</text>
+<text x="262" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">MoE, expert parallel</text>
+<rect x="416" y="492" width="154" height="64" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="428" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#0f8a77">T09</text>
+<text x="428" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">LeaderWorkerSet</text>
+<rect x="582" y="492" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="594" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M11</text>
+<text x="594" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Wide EP</text>
+<rect x="748" y="492" width="154" height="64" rx="10" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="760" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffffff">T10</text>
+<text x="760" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#ffffff">KEDA</text>
+<rect x="914" y="492" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="926" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M12</text>
+<text x="926" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Autoscaling</text>
+<rect x="1080" y="492" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1092" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M13</text>
+<text x="1092" y="541" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Async and batch</text>
+<rect x="30" y="586" width="1220" height="88" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="50" y="626" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475">Part 4</text>
+<text x="50" y="650" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1b1f2a">In Practice</text>
+<rect x="250" y="598" width="154" height="64" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="624" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#0f8a77">T11</text>
+<text x="262" y="647" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Model loading</text>
+<rect x="416" y="598" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="428" y="624" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M14</text>
+<text x="428" y="647" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Well-lit paths</text>
+<rect x="30" y="692" width="1220" height="88" rx="12" fill="#f5f7fa" stroke="#d5dae3"/>
+<text x="50" y="732" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475">Part 5</text>
+<text x="50" y="756" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1b1f2a">Operations</text>
+<rect x="250" y="704" width="154" height="64" rx="10" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="730" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#0f8a77">T12</text>
+<text x="262" y="753" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Prometheus, OTel</text>
+<rect x="416" y="704" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="428" y="730" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M15</text>
+<text x="428" y="753" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Observability</text>
+<rect x="582" y="704" width="154" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="594" y="730" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2f4fd8">M16</text>
+<text x="594" y="753" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a">Ecosystem</text>
+<rect x="30" y="816" width="22" height="18" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="830" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475">Main line</text>
+<rect x="170" y="816" width="22" height="18" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="2"/>
+<text x="200" y="830" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475">Topic</text>
+<rect x="300" y="816" width="22" height="18" rx="4" fill="#0f8a77" stroke="#0f8a77" stroke-width="2"/>
+<text x="330" y="830" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475">Must-read topic</text>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="t00pg-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="t00pg-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="t00pg-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="t00pg-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="t00pg-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker><marker id="t00pg-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 3: PagedAttention pages the KV cache like an OS</text>
+<text x="40" y="86" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Logical blocks (16 tokens)</text>
+<text x="470" y="86" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Block table</text>
+<text x="720" y="86" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="start" font-weight="bold">Physical blocks (GPU HBM)</text>
+<rect x="720" y="104" width="84" height="54" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="762.0" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">#0</text>
+<text x="762.0" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">ref=2</text>
+<rect x="812" y="104" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="854.0" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#1</text>
+<rect x="904" y="104" width="84" height="54" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="946.0" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5b6475" text-anchor="middle">#2</text>
+<text x="946.0" y="148" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">other req</text>
+<rect x="996" y="104" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1038.0" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#3</text>
+<rect x="720" y="168" width="84" height="54" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="762.0" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="bold">#4</text>
+<text x="762.0" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" text-anchor="middle">B</text>
+<rect x="812" y="168" width="84" height="54" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="854.0" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5b6475" text-anchor="middle">#5</text>
+<text x="854.0" y="212" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">other req</text>
+<rect x="904" y="168" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="946.0" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#6</text>
+<rect x="996" y="168" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1038.0" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#7</text>
+<rect x="720" y="232" width="84" height="54" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="762.0" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">#8</text>
+<text x="762.0" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" text-anchor="middle">ref=2</text>
+<rect x="812" y="232" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="854.0" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#9</text>
+<rect x="904" y="232" width="84" height="54" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="946.0" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5b6475" text-anchor="middle">#10</text>
+<text x="946.0" y="276" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">other req</text>
+<rect x="996" y="232" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="1038.0" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#11</text>
+<rect x="720" y="296" width="84" height="54" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="762.0" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">#12</text>
+<text x="762.0" y="340" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#0f8a77" text-anchor="middle">A</text>
+<rect x="812" y="296" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="854.0" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#13</text>
+<rect x="904" y="296" width="84" height="54" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="946.0" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#9aa2b1" text-anchor="middle">#14</text>
+<rect x="996" y="296" width="84" height="54" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1038.0" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5b6475" text-anchor="middle">#15</text>
+<text x="1038.0" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" text-anchor="middle">other req</text>
+<text x="40" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Req A</text>
+<rect x="130" y="112" width="88" height="48" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="174" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">A0</text>
+<text x="174" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">system</text>
+<rect x="230" y="112" width="88" height="48" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="274" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">A1</text>
+<text x="274" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">system</text>
+<rect x="330" y="112" width="88" height="48" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="374" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="bold">A2</text>
+<text x="374" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" text-anchor="middle">question</text>
+<rect x="470" y="106" width="180" height="120" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="560" y="128" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">logical → physical</text>
+<text x="520" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">0</text>
+<text x="560" y="152" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle">→</text>
+<text x="600" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">#8</text>
+<line x1="650" y1="147" x2="720" y2="259.0" stroke="#7a4cc2" stroke-width="1.5" marker-end="url(#t00pg-arr-purple)"/>
+<text x="520" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">1</text>
+<text x="560" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle">→</text>
+<text x="600" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">#0</text>
+<line x1="650" y1="173" x2="720" y2="131.0" stroke="#7a4cc2" stroke-width="1.5" marker-end="url(#t00pg-arr-purple)"/>
+<text x="520" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">2</text>
+<text x="560" y="204" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle">→</text>
+<text x="600" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">#12</text>
+<line x1="650" y1="199" x2="720" y2="323.0" stroke="#0f8a77" stroke-width="1.5" marker-end="url(#t00pg-arr-teal)"/>
+<line x1="420" y1="136" x2="468" y2="136" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00pg-arr-gray)"/>
+<text x="40" y="292" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Req B</text>
+<rect x="130" y="262" width="88" height="48" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="174" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">B0</text>
+<text x="174" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">system</text>
+<rect x="230" y="262" width="88" height="48" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="274" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="bold">B1</text>
+<text x="274" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" text-anchor="middle">system</text>
+<rect x="330" y="262" width="88" height="48" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="374" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="bold">B2</text>
+<text x="374" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" text-anchor="middle">question</text>
+<rect x="470" y="256" width="180" height="120" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="560" y="278" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle">logical → physical</text>
+<text x="520" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">0</text>
+<text x="560" y="302" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle">→</text>
+<text x="600" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">#8</text>
+<line x1="650" y1="297" x2="720" y2="259.0" stroke="#7a4cc2" stroke-width="1.5" marker-end="url(#t00pg-arr-purple)"/>
+<text x="520" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">1</text>
+<text x="560" y="328" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle">→</text>
+<text x="600" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">#0</text>
+<line x1="650" y1="323" x2="720" y2="131.0" stroke="#7a4cc2" stroke-width="1.5" marker-end="url(#t00pg-arr-purple)"/>
+<text x="520" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">2</text>
+<text x="560" y="354" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="middle">→</text>
+<text x="600" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="middle">#4</text>
+<line x1="650" y1="349" x2="720" y2="195.0" stroke="#2f4fd8" stroke-width="1.5" marker-end="url(#t00pg-arr-blue)"/>
+<line x1="420" y1="286" x2="468" y2="286" stroke="#5b6475" stroke-width="1.5" marker-end="url(#t00pg-arr-gray)"/>
+<rect x="30" y="432" width="1040" height="146" rx="10" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Compared with</text>
+<rect x="52" y="478" width="520" height="30" rx="4" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<rect x="52" y="478" width="60" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="82" y="498" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" text-anchor="middle">used</text>
+<text x="342.0" y="498" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="middle">reserved for max length, mostly empty</text>
+<text x="600" y="498" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Before: one contiguous region per request</text>
+<rect x="52" y="524" width="56" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="114" y="524" width="56" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="176" y="524" width="56" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<rect x="238" y="524" width="56" height="30" rx="4" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="238" y="524" width="22" height="30" rx="4" fill="#e0f4f0" stroke="#0f8a77" stroke-width="0"/>
+<text x="600" y="544" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start">Paging: allocate on demand; waste is the tail of the last block</text>
+</svg>
