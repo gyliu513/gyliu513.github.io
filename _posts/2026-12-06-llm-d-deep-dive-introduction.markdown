@@ -24,6 +24,8 @@ The series has two tracks:
 - **Main line (M01 to M16)**: each article starts from a concrete problem and introduces the component that solves it.
 - **Topic deep dives (T00 to T12)**: the underlying technologies llm-d builds on, each explained on its own and then tied back to how llm-d uses it. Main-line articles only touch on these briefly and link here for the details.
 
+![Series map](/images/llm-d-series/common/series-map.svg)
+
 ## The big picture
 
 Every main-line article comes back to this diagram and says which part of it it covers. Circled labels are main-line article numbers.
