@@ -12,3 +12,110 @@
 }
 
 /* Made with Bob */
+
+/* ------------------------------------------------------------------
+   Three-column layout: all posts | content | on this page
+   (_includes/post-sidebar.html, _includes/post-toc.html)
+   ------------------------------------------------------------------ */
+.wrapper.wrapper-wide,
+.site-header .wrapper,
+.site-footer .wrapper {
+  max-width: 1440px;
+}
+
+.docs-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) 220px;
+  gap: 40px;
+  align-items: start;
+}
+
+.docs-main {
+  min-width: 0;
+  max-width: 820px;
+}
+
+.docs-main img { max-width: 100%; height: auto; }
+.docs-main pre, .docs-main table { display: block; overflow-x: auto; }
+
+.docs-sidebar,
+.docs-toc {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.docs-sidebar ul,
+.docs-toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.docs-sidebar summary { cursor: pointer; }
+
+.docs-sidebar-title,
+.docs-toc-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #111;
+}
+
+.docs-sidebar-toggle > summary { list-style: none; }
+.docs-sidebar-toggle > summary::-webkit-details-marker { display: none; }
+
+.docs-year { margin-bottom: 10px; }
+.docs-year > summary {
+  font-weight: 600;
+  font-size: 15px;
+  padding: 4px 0;
+  color: #222;
+}
+.docs-count { color: #999; font-weight: 400; font-size: 12px; }
+
+.docs-sidebar li a,
+.docs-toc li a {
+  display: block;
+  padding: 5px 10px;
+  border-left: 2px solid transparent;
+  color: #444;
+  text-decoration: none;
+}
+.docs-sidebar li a:hover,
+.docs-toc li a:hover { color: #2a7ae2; background: #f5f7fa; }
+.docs-sidebar li a.active,
+.docs-toc li a.active {
+  color: #2a7ae2;
+  border-left-color: #2a7ae2;
+  font-weight: 600;
+  background: #f0f5fd;
+}
+
+.docs-toc li.docs-toc-h3 a { padding-left: 22px; font-size: 13px; }
+
+.docs-permalink { margin-top: 24px; font-size: 15px; }
+
+/* Laptop: drop the outline column */
+@media screen and (max-width: 1200px) {
+  .docs-layout { grid-template-columns: 240px minmax(0, 1fr); }
+  .docs-toc { display: none; }
+}
+
+/* Phone and small tablet: one column, post list collapsed above the content */
+@media screen and (max-width: 900px) {
+  .docs-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .docs-sidebar {
+    position: static;
+    max-height: none;
+    border: 1px solid #e8e8e8;
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  .docs-sidebar-title { margin: 0; }
+  .docs-sidebar-toggle > summary::after { content: " ▾"; color: #999; }
+  .docs-sidebar-toggle[open] > summary { margin-bottom: 12px; }
+}

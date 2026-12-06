@@ -1,0 +1,43 @@
+{%- comment -%}
+  Left column: every post, grouped by year, newest first. The year of the post being read
+  (or of the newest post, on the home page) starts open, and that post is highlighted.
+{%- endcomment -%}
+{%- if page.layout == "home" -%}
+  {%- assign active_url = site.posts.first.url -%}
+  {%- assign active_year = site.posts.first.date | date: "%Y" -%}
+{%- elsif page.layout == "post" -%}
+  {%- assign active_url = page.url -%}
+  {%- assign active_year = page.date | date: "%Y" -%}
+{%- else -%}
+  {%- assign active_url = "" -%}
+  {%- assign active_year = site.posts.first.date | date: "%Y" -%}
+{%- endif -%}
+{%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+<aside class="docs-sidebar" aria-label="All posts">
+  <details class="docs-sidebar-toggle" open>
+    <summary class="docs-sidebar-title">All posts</summary>
+    {%- for y in years %}
+    <details class="docs-year"{% if y.name == active_year %} open{% endif %}>
+      <summary>{{ y.name }} <span class="docs-count">{{ y.size }}</span></summary>
+      <ul>
+        {%- for p in y.items %}
+        <li><a href="{{ p.url | relative_url }}"{% if p.url == active_url %} class="active" aria-current="page"{% endif %}>{{ p.title | escape }}</a></li>
+        {%- endfor %}
+      </ul>
+    </details>
+    {%- endfor %}
+  </details>
+</aside>
+<script>
+  (function () {
+    var toggle = document.querySelector('.docs-sidebar-toggle');
+    if (toggle && window.matchMedia('(max-width: 900px)').matches) toggle.removeAttribute('open');
+    // Scroll the post list (not the page) so the current post is visible, only if it is not already.
+    var side = document.querySelector('.docs-sidebar');
+    var active = side && side.querySelector('a.active');
+    if (active && side.scrollHeight > side.clientHeight) {
+      var top = active.getBoundingClientRect().top - side.getBoundingClientRect().top;
+      if (top > side.clientHeight - 60) side.scrollTop = top - side.clientHeight / 3;
+    }
+  })();
+</script>
