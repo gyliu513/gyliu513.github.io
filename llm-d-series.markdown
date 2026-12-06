@@ -6,26 +6,17 @@ permalink: /llm-d-series/
 ---
 
 A series on [llm-d](https://github.com/llm-d) that follows one question: **what happens to an inference
-request after it enters llm-d?** Main-line articles (M01 to M16) start from a concrete problem and introduce the
-component that solves it. Topic deep dives (T00 to T12) explain the underlying technologies on their own.
-New articles are added as they are ready.
+request after it enters llm-d?** Main-line articles start from a concrete problem and introduce the component
+that solves it. Topic deep dives explain the underlying technologies on their own. New articles are added as
+they are ready.
 
-![llm-d at a glance: the journey of one request](/images/llm-d-series/common/llm-d-overview.svg)
+## Articles
 
-{% assign items = site.data.llm_d_series.articles %}
-{% assign intro = items | where: "id", "intro" | first %}
-{% if intro.published %}Start with the [series introduction]({{ intro.url | relative_url }}).{% endif %}
-
-{% assign parts = items | map: "part" | uniq %}
-{% for part in parts %}{% if part != "" %}
-### {{ part }}
-
-<ul>
-{% for a in items %}{% if a.part == part %}
-  <li><strong>{{ a.id }}</strong>
-  {% if a.published %}<a href="{{ a.url | relative_url }}">{{ a.title }}</a>
-  {% else %}{{ a.title }} <em>(coming soon)</em>{% endif %}
-  · {{ a.type }}</li>
-{% endif %}{% endfor %}
+<ul class="post-list llm-d-series-list">
+{%- for a in site.data.llm_d_series.articles -%}{%- if a.published %}
+  <li>
+    <span class="post-meta">{{ a.published_at | date: "%b %-d, %Y" }}</span>
+    <h3><a class="post-link" href="{{ a.url | relative_url }}">{% if a.id != "intro" %}{{ a.id }} {% endif %}{{ a.title }}</a></h3>
+  </li>
+{%- endif -%}{%- endfor %}
 </ul>
-{% endif %}{% endfor %}
