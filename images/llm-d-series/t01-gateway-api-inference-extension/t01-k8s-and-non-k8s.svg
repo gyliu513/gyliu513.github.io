@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t01f4-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t01f4-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t01f4-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t01f4-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t01f4-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t01f4-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t01f4-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 4: One EPP, three ways to deploy it</text>
+<rect x="216" y="70" width="312" height="50" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="372.0" y="100.049" font-size="17" fill="#b26a00" text-anchor="middle" font-weight="700">K8s: Gateway mode</text>
+<rect x="536" y="70" width="312" height="50" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="692.0" y="100.049" font-size="17" fill="#b26a00" text-anchor="middle" font-weight="700">K8s: Standalone mode</text>
+<rect x="856" y="70" width="312" height="50" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1012.0" y="100.049" font-size="17" fill="#0f8a77" text-anchor="middle" font-weight="700">No Kubernetes</text>
+<rect x="28" y="128" width="180" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="118.0" y="182.75199999999998" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="700">Entry proxy</text>
+<rect x="216" y="128" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="372.0" y="173.00500000000002" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Proxy managed by a Gateway</text>
+<text x="372.0" y="192.28300000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Istio / agentgateway / GKE…</text>
+<rect x="536" y="128" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="692.0" y="173.00500000000002" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Envoy sidecar in the EPP pod</text>
+<text x="692.0" y="192.28300000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">(or a separate Envoy Deployment)</text>
+<rect x="856" y="128" width="312" height="100" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1012.0" y="173.00500000000002" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Envoy you run yourself</text>
+<text x="1012.0" y="192.28300000000002" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">docker / systemd</text>
+<rect x="28" y="236" width="180" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="118.0" y="290.752" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="700">Routing config</text>
+<rect x="216" y="236" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="372.0" y="281.005" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Gateway + HTTPRoute</text>
+<text x="372.0" y="300.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">backendRef → InferencePool</text>
+<rect x="536" y="236" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="692.0" y="281.005" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Static Envoy config from Helm</text>
+<text x="692.0" y="300.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">no Gateway / HTTPRoute</text>
+<rect x="856" y="236" width="312" height="100" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1012.0" y="281.68" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">envoy.yaml: ORIGINAL_DST</text>
+<text x="1012.0" y="299.98600000000005" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reads x-gateway-destination-endpoint</text>
+<rect x="28" y="344" width="180" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="118.0" y="398.752" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="700">Endpoint discovery</text>
+<rect x="216" y="344" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="372.0" y="389.005" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">Watch InferencePool</text>
+<text x="372.0" y="408.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">pods matched by selector</text>
+<rect x="536" y="344" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="692.0" y="389.68" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">InferencePool, or</text>
+<text x="692.0" y="407.98600000000005" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">--endpoint-selector on pods</text>
+<rect x="856" y="344" width="312" height="100" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1012.0" y="389.68" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">file-discovery plugin</text>
+<text x="1012.0" y="407.98600000000005" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">reads endpoints.yaml, hot reload</text>
+<rect x="28" y="452" width="180" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="118.0" y="506.75199999999995" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="700">If the EPP is down</text>
+<rect x="216" y="452" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="372.0" y="497.005" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">InferencePool</text>
+<text x="372.0" y="516.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">endpointPickerRef.failureMode</text>
+<rect x="536" y="452" width="312" height="100" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="692.0" y="497.005" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">router.proxy.failOpen</text>
+<text x="692.0" y="516.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">→ failure_mode_allow</text>
+<rect x="856" y="452" width="312" height="100" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1012.0" y="497.005" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">failure_mode_allow in</text>
+<text x="1012.0" y="516.283" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">envoy.yaml (default false)</text>
+</svg>

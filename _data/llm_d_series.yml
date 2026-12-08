@@ -20,3 +20,15 @@ articles:
   part: Part 1 Background
   url: /llm-d-series/m01-why-inference-is-hard/
   published_at: 2026-12-06 11:08:00 -0500
+- id: M02
+  title: What llm-d is
+  type: Main line
+  part: Part 1 Background
+  url: /llm-d-series/m02-what-is-llm-d/
+  published_at: 2026-12-08 18:15:00 -0500
+- id: T01
+  title: Gateway API and the Inference Extension
+  type: Must-read topic, Kubernetes only
+  part: Part 2 Architecture
+  url: /llm-d-series/t01-gateway-api-inference-extension/
+  published_at: 2026-12-08 18:14:00 -0500
