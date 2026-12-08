@@ -12,7 +12,7 @@ permalink: /llm-d-series/m02-what-is-llm-d/
 series: llm-d Deep Dive
 series_id: M02
 series_part: Part 1 Background
-description: Llm-d is a distributed inference orchestration layer that sits between the model servers and the gateway; this article pins down where it sits in the stack, how it divides work with vLLM, the Gateway API Inference Extension, Dynamo and AIBrix, and how its repositories are organized.
+description: llm-d is a distributed inference orchestration layer that sits between the model servers and the gateway; this article pins down where it sits in the stack, how it divides work with vLLM, the Gateway API Inference Extension, Dynamo and AIBrix, and how its repositories are organized.
 ---
 
 {% include llm-d-series-header.html %}
