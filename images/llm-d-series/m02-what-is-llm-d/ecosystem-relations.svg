@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="720" viewBox="0 0 1160 720">
+<defs>
+<marker id="m02b-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m02b-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m02b-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m02b-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m02b-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: How llm-d relates to neighboring projects</text>
+<text x="40" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">Solid: code or API dependency and flow. Dashed: projects with overlapping scope</text>
+<rect x="40" y="110" width="400" height="196" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="start">Gateway API Inference Extension</text>
+<rect x="60" y="154" width="34" height="20" rx="4" fill="#fdf0dc"/>
+<text x="77.16" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<text x="102.32" y="169" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">kubernetes-sigs, K8s upstream</text>
+<rect x="60" y="186" width="360" height="30" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="74" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">InferencePool API</text>
+<rect x="60" y="224" width="360" height="30" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="74" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Endpoint Picker Protocol</text>
+<rect x="60" y="262" width="360" height="30" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="74" y="282" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Lightweight EPP, conformance</text>
+<rect x="740" y="110" width="380" height="120" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="760" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="start">Gateway implementations</text>
+<text x="760" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Envoy Gateway, Istio, kgateway,</text>
+<text x="760" y="196" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">agentgateway, GKE Gateway, ...</text>
+<line x1="736" y1="160" x2="444" y2="160" stroke="#5b6475" stroke-width="2.5" marker-end="url(#m02b-gray)"/>
+<text x="590" y="150" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">implement InferencePool</text>
+<rect x="440" y="340" width="340" height="230" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="3"/>
+<text x="460" y="374" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d</text>
+<text x="530" y="374" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">CNCF Sandbox</text>
+<rect x="460" y="392" width="300" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="474" y="414" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-router: EPP and plugins</text>
+<rect x="460" y="434" width="300" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="474" y="456" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">IPP: body-aware ext_proc</text>
+<rect x="460" y="476" width="300" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="474" y="498" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">KV, prediction, scaling, batch</text>
+<rect x="460" y="518" width="300" height="34" rx="6" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.2"/>
+<text x="474" y="540" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Well-lit path recipes, benchmarks</text>
+<path d="M240,310 L240,420 L436,420" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m02b-blue)"/>
+<text x="252" y="344" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">EPP code and</text>
+<text x="252" y="362" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">Objective APIs moved in</text>
+<path d="M860,234 L860,300 L640,300 L640,336" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m02b-gray)"/>
+<text x="872" y="278" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">ext_proc to EPP</text>
+<rect x="40" y="470" width="300" height="220" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="60" y="502" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#0f8a77" font-weight="bold" text-anchor="start">vLLM</text>
+<text x="60" y="526" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">PyTorch Foundation project</text>
+<text x="60" y="558" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">· Model server: runs the forward pass</text>
+<text x="60" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">· llm-d changes go upstream first</text>
+<text x="60" y="610" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">· api-extensions as endpoint plugin</text>
+<text x="60" y="668" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">SGLang and TensorRT-LLM also work</text>
+<line x1="436" y1="540" x2="344" y2="540" stroke="#0f8a77" stroke-width="2.5" marker-end="url(#m02b-teal)"/>
+<text x="390" y="566" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">routes to</text>
+<text x="390" y="584" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">extends</text>
+<rect x="820" y="330" width="300" height="360" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="840" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="bold" text-anchor="start">Alternatives with overlapping scope</text>
+<rect x="840" y="376" width="260" height="140" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="856" y="408" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">NVIDIA Dynamo</text>
+<text x="856" y="438" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Written in Rust + Python</text>
+<text x="856" y="462" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Own Frontend and Router</text>
+<text x="856" y="486" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Also ships a GAIE EPP plugin</text>
+<rect x="840" y="530" width="260" height="140" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="856" y="562" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">AIBrix</text>
+<text x="856" y="592" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Lives in vllm-project</text>
+<text x="856" y="616" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Kubernetes control plane</text>
+<text x="856" y="640" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Gateway plugins, LoRA, scaling</text>
+<line x1="784" y1="470" x2="816" y2="470" stroke="#5b6475" stroke-width="2" stroke-dasharray="5 5"/>
+</svg>

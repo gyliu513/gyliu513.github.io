@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t01f2-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t01f2-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t01f2-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t01f2-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t01f2-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t01f2-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t01f2-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 2: Inference Extension resources at the pinned versions</text>
+<rect x="28" y="66" width="300" height="340" rx="14" fill="#ffffff" stroke="#5b6475" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="44" y="90" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">gateway.networking.k8s.io/v1</text>
+<rect x="350" y="66" width="400" height="340" rx="14" fill="#ffffff" stroke="#5b6475" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="366" y="90" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">inference.networking.k8s.io/v1</text>
+<rect x="772" y="66" width="300" height="340" rx="14" fill="#ffffff" stroke="#5b6475" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="788" y="90" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">llm-d.ai (CRDs shipped by llm-d-router)</text>
+<rect x="58" y="110" width="240" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="178.0" y="145.599" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Gateway</text>
+<text x="178.0" y="165.63299999999998" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">gatewayClassName: istio</text>
+<rect x="58" y="280" width="240" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="178.0" y="315.599" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">HTTPRoute</text>
+<text x="178.0" y="335.633" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">parentRefs → Gateway</text>
+<line x1="178" y1="278" x2="178" y2="192" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f2-arr-blue)"/>
+<text x="188" y="240" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">parentRefs</text>
+<rect x="380" y="110" width="340" height="190" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="400" y="172.54600000000002" font-size="18" fill="#2f4fd8" text-anchor="start" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">InferencePool</text>
+<text x="400" y="192.95800000000003" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="400">selector: which pods</text>
+<text x="400" y="211.85800000000003" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="400">targetPorts: which port</text>
+<text x="400" y="230.75800000000004" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="400">endpointPickerRef: which EPP</text>
+<text x="400" y="249.65800000000004" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="400">failureMode: if the EPP dies</text>
+<path d="M 298 320 L 340 320 L 340 205 L 378 205" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f2-arr-blue)"/>
+<text x="306" y="312" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">backendRef</text>
+<rect x="430" y="330" width="240" height="60" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="550.0" y="355.97700000000003" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">EPP Service</text>
+<text x="550.0" y="374.66100000000006" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ext_proc gRPC :9002</text>
+<line x1="550" y1="300" x2="550" y2="328" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f2-arr-blue)"/>
+<text x="560" y="320" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">endpointPickerRef</text>
+<rect x="802" y="110" width="240" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="922.0" y="146.527" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">InferenceObjective</text>
+<text x="922.0" y="165.211" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm-d.ai/v1</text>
+<text x="922.0" y="183.733" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">priority + poolRefs</text>
+<rect x="802" y="260" width="240" height="100" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="922.0" y="296.52700000000004" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">InferenceModelRewrite</text>
+<text x="922.0" y="315.21100000000007" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm-d.ai/v1alpha2</text>
+<text x="922.0" y="333.73300000000006" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">rewrite / split by model</text>
+<line x1="800" y1="160" x2="722" y2="160" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f2-arr-blue)"/>
+<line x1="800" y1="300" x2="722" y2="260" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f2-arr-blue)"/>
+<text x="802" y="240" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">poolRefs / poolRef</text>
+<rect x="350" y="450" width="400" height="150" rx="14" fill="#ffffff" stroke="#0f8a77" stroke-width="1"/>
+<text x="366" y="474" font-size="14" fill="#0f8a77" text-anchor="start" font-weight="700">Model server pods (same namespace)</text>
+<rect x="372" y="494" width="108" height="84" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="426.0" y="531.977" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM</text>
+<text x="426.0" y="550.661" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">app=vllm</text>
+<rect x="496" y="494" width="108" height="84" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="550.0" y="531.977" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM</text>
+<text x="550.0" y="550.661" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">app=vllm</text>
+<rect x="620" y="494" width="108" height="84" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="674.0" y="531.977" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM</text>
+<text x="674.0" y="550.661" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">app=vllm</text>
+<path d="M 400 300 L 400 448" fill="none" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f2-arr-blue)"/>
+<text x="410" y="430" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">selector match</text>
+<rect x="1010" y="30" width="37" height="20" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="1028.57" y="45" font-size="13" fill="#b26a00" text-anchor="middle" font-weight="700">K8s</text>
+<line x1="800" y1="470" x2="844" y2="470" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f2-arr-blue)"/>
+<text x="854" y="475" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">Read by the gateway controller</text>
+<line x1="800" y1="494" x2="844" y2="494" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f2-arr-blue)"/>
+<text x="854" y="499" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">Read by the EPP</text>
+</svg>

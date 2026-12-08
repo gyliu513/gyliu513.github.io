@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 580" width="1100" height="580" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t01f3-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t01f3-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t01f3-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t01f3-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t01f3-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t01f3-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t01f3-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 3: How the control plane wires it, how a request flows</text>
+<rect x="460" y="70" width="380" height="80" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="650.0" y="106.274" font-size="17" fill="#b26a00" text-anchor="middle" font-weight="700">Kubernetes API server</text>
+<text x="650.0" y="125.336" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">Gateway / HTTPRoute / InferencePool / Pod</text>
+<rect x="160" y="70" width="230" height="80" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="275.0" y="106.274" font-size="17" fill="#b26a00" text-anchor="middle" font-weight="700">Gateway controller</text>
+<text x="275.0" y="125.336" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">Istio, agentgateway, GKE…</text>
+<line x1="458" y1="110" x2="392" y2="110" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f3-arr-amber)"/>
+<rect x="40" y="300" width="140" height="80" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="110.0" y="336.274" font-size="17" fill="#1b1f2a" text-anchor="middle" font-weight="700">Client</text>
+<text x="110.0" y="355.336" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">OpenAI API</text>
+<rect x="270" y="280" width="230" height="120" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="385.0" y="326.149" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700">Proxy (Envoy etc.)</text>
+<text x="385.0" y="346.183" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ext_proc filter</text>
+<text x="385.0" y="365.08299999999997" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">→ EPP</text>
+<line x1="300" y1="152" x2="300" y2="278" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f3-arr-amber)"/>
+<text x="290" y="180" font-size="13" fill="#5b6475" text-anchor="end" font-weight="400">① read HTTPRoute, InferencePool</text>
+<text x="290" y="215" font-size="13" fill="#5b6475" text-anchor="end" font-weight="400">② push proxy config</text>
+<text x="290" y="235" font-size="13" fill="#5b6475" text-anchor="end" font-weight="400">(ext_proc to EPP, failureMode)</text>
+<rect x="640" y="280" width="260" height="120" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="770.0" y="326.446" font-size="18" fill="#2f4fd8" text-anchor="middle" font-weight="700">EPP</text>
+<text x="770.0" y="346.858" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">watches InferencePool + pods</text>
+<text x="770.0" y="365.758" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">scrapes pod metrics</text>
+<line x1="770" y1="152" x2="770" y2="278" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f3-arr-amber)"/>
+<text x="780" y="230" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">③ watch</text>
+<line x1="180" y1="340" x2="268" y2="340" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f3-arr-blue)"/>
+<text x="186" y="330" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">1 request</text>
+<line x1="500" y1="320" x2="638" y2="320" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f3-arr-blue)"/>
+<text x="512" y="310" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">2 ext_proc</text>
+<line x1="638" y1="365" x2="502" y2="365" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f3-arr-blue)"/>
+<text x="512" y="388" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">3 reply ip:port</text>
+<rect x="560" y="450" width="480" height="100" rx="14" fill="#ffffff" stroke="#0f8a77" stroke-width="1"/>
+<text x="576" y="472" font-size="14" fill="#0f8a77" text-anchor="start" font-weight="700">Pods in the InferencePool</text>
+<rect x="580" y="482" width="130" height="54" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="645.0" y="513.752" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM</text>
+<rect x="730" y="482" width="130" height="54" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="795.0" y="513.752" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM</text>
+<rect x="880" y="482" width="130" height="54" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="945.0" y="513.752" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM</text>
+<path d="M 385 400 L 385 509 L 578 509" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f3-arr-blue)"/>
+<text x="395" y="440" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">4 forward to the picked pod</text>
+<path d="M 900 340 L 960 340 L 960 480" fill="none" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f3-arr-amber)"/>
+<rect x="1000" y="30" width="37" height="20" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="1018.57" y="45" font-size="13" fill="#b26a00" text-anchor="middle" font-weight="700">K8s</text>
+<line x1="40" y1="470" x2="84" y2="470" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f3-arr-blue)"/>
+<text x="94" y="475" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">Request data path</text>
+<line x1="40" y1="494" x2="84" y2="494" stroke="#b26a00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#t01f3-arr-amber)"/>
+<text x="94" y="499" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">Control plane: config, watch, metrics</text>
+</svg>

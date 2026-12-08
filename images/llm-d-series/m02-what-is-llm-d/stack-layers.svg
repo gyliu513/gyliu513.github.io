@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="720" viewBox="0 0 1130 720">
+<defs>
+<marker id="m02a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m02a-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m02a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m02a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m02a-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: Where llm-d sits in the inference stack</text>
+<text x="40" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">llm-d sits above the model servers and below the gateway, turning many vLLM / SGLang instances into one service</text>
+<rect x="40" y="100" width="820" height="76" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="60" y="132" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#5b6475" font-weight="bold" text-anchor="start">Applications and clients</text>
+<text x="60" y="158" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">OpenAI-compatible API, agents, offline batch jobs</text>
+<rect x="40" y="196" width="820" height="76" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="60" y="228" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="start">Gateway / L7 proxy</text>
+<text x="60" y="254" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Envoy, Istio, agentgateway, cloud load balancers</text>
+<rect x="570" y="210" width="34" height="20" rx="4" fill="#fdf0dc"/>
+<text x="587.16" y="225" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<text x="612.32" y="225" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Gateway API + InferencePool</text>
+<rect x="40" y="292" width="820" height="196" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="3"/>
+<text x="60" y="324" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d: the distributed inference orchestration layer</text>
+<rect x="60" y="340" width="249" height="64" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="74" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d Router</text>
+<text x="74" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">EPP, flow control, P/D</text>
+<rect x="326" y="340" width="249" height="64" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="340" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">IPP</text>
+<text x="340" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Reads body, picks model</text>
+<rect x="592" y="340" width="249" height="64" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="606" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">KV cache mgmt</text>
+<text x="606" y="390" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Prefix index, offload</text>
+<rect x="60" y="416" width="249" height="64" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="74" y="442" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">Latency predictor</text>
+<text x="74" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">Predicts TTFT / TPOT</text>
+<rect x="326" y="416" width="249" height="64" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="340" y="442" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">Scaling signals</text>
+<text x="340" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">KEDA reads EPP</text>
+<rect x="592" y="416" width="249" height="64" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="606" y="442" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="start">Async and batch</text>
+<text x="606" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="start">async, batch-gateway</text>
+<rect x="40" y="508" width="820" height="66" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="60" y="540" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" font-weight="bold" text-anchor="start">Model servers</text>
+<text x="60" y="566" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">vLLM (default), SGLang, TensorRT-LLM: batching, PagedAttention, parallelism inside one instance</text>
+<rect x="40" y="584" width="820" height="56" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="60" y="606" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="start">Orchestration and runtime</text>
+<text x="60" y="628" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Kubernetes (Deployment, LWS) or Docker / systemd, Slurm, Ray</text>
+<rect x="40" y="650" width="820" height="56" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="60" y="672" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="start">Accelerators and network</text>
+<text x="60" y="694" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">NVIDIA, AMD, Intel GPUs, Google TPU; NVLink, RDMA</text>
+<path d="M884,292 L896,292 L896,488 L884,488" fill="none" stroke="#2f4fd8" stroke-width="2.5"/>
+<text x="906" y="380.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="start">llm-d's</text>
+<text x="906" y="400.0" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="start">own code</text>
+<path d="M988,196 L1000,196 L1000,640 L988,640" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="1008" y="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="start">Covered by</text>
+<text x="1008" y="580" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="start">well-lit path</text>
+<text x="1008" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="start">recipes</text>
+</svg>

@@ -225,6 +225,13 @@ affinity: hit rate 89.6%, mean TTFT 34 ms, p90 249 ms
 - vLLM keeps each GPU busy; llm-d makes decisions across instances: routing, flow control, phase splitting, KV tiering and autoscaling.
 - llm-d's default setup counters both kinds of waste with a prefix-affinity filter plus a token-load scorer, and none of the logical components depend on Kubernetes.
 
+## 8. The questions this series answers
+
+| Question | Article |
+|---|---|
+| What is llm-d made of, and how does it relate to vLLM and Kubernetes? | [M02 What llm-d is](/llm-d-series/m02-what-is-llm-d/) |
+| How does a gateway hand a request to an external scheduler? | [T01 Gateway API and the Inference Extension](/llm-d-series/t01-gateway-api-inference-extension/), T02 Envoy ext_proc |
+
 ## 9. Further reading
 
 - [llm-d Architecture](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/README.md)

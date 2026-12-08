@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t01f1-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t01f1-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t01f1-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t01f1-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t01f1-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t01f1-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t01f1-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 1: From Ingress to Gateway API, split by role</text>
+<rect x="28" y="66" width="360" height="466" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="1"/>
+<text x="48" y="98" font-size="18" fill="#1b1f2a" text-anchor="start" font-weight="700">Ingress: one object does it all</text>
+<rect x="58" y="120" width="300" height="220" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="208.0" y="194.846" font-size="18" fill="#2f4fd8" text-anchor="middle" font-weight="700">Ingress</text>
+<text x="208.0" y="216.23000000000002" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="400">host / path rules</text>
+<text x="208.0" y="236.48000000000002" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="400">TLS certificate</text>
+<text x="208.0" y="256.72999999999996" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="400">backend must be a Service</text>
+<text x="208.0" y="276.97999999999996" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="400">everything else: vendor annotations</text>
+<rect x="58" y="372" width="300" height="110" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="208.0" y="421.33" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="400">Annotations differ per vendor</text>
+<text x="208.0" y="441.58" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="400">Devs and ops edit the same object</text>
+<line x1="208" y1="340" x2="208" y2="370" stroke="#c2362f" stroke-width="2" marker-end="url(#t01f1-arr-red)"/>
+<rect x="410" y="66" width="662" height="466" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="1"/>
+<text x="430" y="98" font-size="18" fill="#1b1f2a" text-anchor="start" font-weight="700">Gateway API: one resource and one role per layer</text>
+<rect x="430" y="118" width="150" height="70" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="505.0" y="157.455" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="700">Infra provider</text>
+<rect x="600" y="118" width="450" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="825.0" y="148.599" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">GatewayClass</text>
+<text x="825.0" y="168.63299999999998" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Which implementation: istio, agentgateway, gke-l7-…</text>
+<line x1="580" y1="153" x2="598" y2="153" stroke="#5b6475" stroke-width="2" marker-end="url(#t01f1-arr-ink)"/>
+<rect x="430" y="214" width="150" height="70" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="505.0" y="253.455" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="700">Cluster operator</text>
+<rect x="600" y="214" width="450" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="825.0" y="244.599" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Gateway</text>
+<text x="825.0" y="264.633" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Listeners, protocol, TLS, which routes may attach</text>
+<line x1="580" y1="249" x2="598" y2="249" stroke="#5b6475" stroke-width="2" marker-end="url(#t01f1-arr-ink)"/>
+<rect x="430" y="310" width="150" height="70" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="505.0" y="349.455" font-size="15" fill="#b26a00" text-anchor="middle" font-weight="700">App developer</text>
+<rect x="600" y="310" width="450" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="825.0" y="340.599" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">HTTPRoute</text>
+<text x="825.0" y="360.633" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">Match on path / header, split across backendRefs</text>
+<line x1="580" y1="345" x2="598" y2="345" stroke="#5b6475" stroke-width="2" marker-end="url(#t01f1-arr-ink)"/>
+<line x1="825" y1="212" x2="825" y2="190" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f1-arr-blue)"/>
+<line x1="825" y1="308" x2="825" y2="286" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f1-arr-blue)"/>
+<text x="835" y="205" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">refers to</text>
+<text x="835" y="301" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400">refers to</text>
+<text x="825" y="524" font-size="15" fill="#1b1f2a" text-anchor="middle" font-weight="700">backendRef is the extension point</text>
+<rect x="600" y="424" width="200" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="700.0" y="459.302" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Service</text>
+<text x="700.0" y="478.958" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">core resource</text>
+<rect x="830" y="424" width="220" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="940.0" y="459.302" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">InferencePool</text>
+<text x="940.0" y="478.958" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">GAIE extension</text>
+<path d="M 760 380 L 700 422" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f1-arr-blue)"/>
+<path d="M 890 380 L 940 422" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t01f1-arr-blue)"/>
+<rect x="1000" y="76" width="37" height="20" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1"/>
+<text x="1018.57" y="91" font-size="13" fill="#b26a00" text-anchor="middle" font-weight="700">K8s</text>
+</svg>
