@@ -88,7 +88,7 @@ GAIE's answer is to make endpoint picking an **external service** and to define 
 - With no usable endpoint the EPP returns 503. When it decides to drop a request, for example a low-priority request under overload, it returns 429.
 - On the response path, the proxy tells the EPP which endpoint actually served the request through `x-gateway-destination-endpoint-served`.
 
-In llm-d-router these keys are defined in [`pkg/epp/metadata/consts.go`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/metadata/consts.go#L25-L40). The ext_proc details are the subject of the next article, T02. For now, remember the division of labor: **the gateway handles connections, TLS, route matching and forwarding; the EPP answers one question, which `ip:port` should get this request.**
+In llm-d-router these keys are defined in [`pkg/epp/metadata/consts.go`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/metadata/consts.go#L25-L40). The ext_proc details are the subject of the next article, [T02](/llm-d-series/t02-envoy-ext-proc/). For now, remember the division of labor: **the gateway handles connections, TLS, route matching and forwarding; the EPP answers one question, which `ip:port` should get this request.**
 
 ![Control plane and data path](/images/llm-d-series/t01-gateway-api-inference-extension/t01-control-and-data-path.svg)
 
@@ -104,7 +104,7 @@ Figure 3 separates the control plane from the data path. On the control plane, t
 | Write your own inference proxy | Yes | Yes | You maintain TLS, pooling, retries, observability and every other L7 feature |
 | Gateway API + InferencePool + EPP | Yes | Yes, the EPP reads live metrics and prefix cache state | Standard API, several gateway implementations |
 
-The trade-off in the last row: reuse a mature L7 proxy, and put the inference-specific intelligence in an external process that can evolve on its own. The cost is one extra inter-process call per request and one more stateful service to run. T02 covers that overhead and the failure handling.
+The trade-off in the last row: reuse a mature L7 proxy, and put the inference-specific intelligence in an external process that can evolve on its own. The cost is one extra inter-process call per request and one more stateful service to run. [T02](/llm-d-series/t02-envoy-ext-proc/) covers that overhead and the failure handling.
 
 ## 4. How llm-d uses it
 
@@ -133,7 +133,7 @@ Gateway API, InferencePool and InferenceObjective are all Kubernetes CRDs. Outsi
 
 ## 5. Try it
 
-This experiment needs only a Kubernetes cluster that can install CRDs (kind is fine). No GPU and no gateway implementation. The goal is to see the shape of these resources yourself and confirm that the YAML in this article passes API server validation. Running the full request path needs a gateway implementation and an EPP; follow the [optimized-baseline guide](https://github.com/llm-d/llm-d/tree/234d1c785fef0af582a1e0412ada6c8154b15899/guides/optimized-baseline), or jump to the no-Kubernetes experiment in T02.
+This experiment needs only a Kubernetes cluster that can install CRDs (kind is fine). No GPU and no gateway implementation. The goal is to see the shape of these resources yourself and confirm that the YAML in this article passes API server validation. Running the full request path needs a gateway implementation and an EPP; follow the [optimized-baseline guide](https://github.com/llm-d/llm-d/tree/234d1c785fef0af582a1e0412ada6c8154b15899/guides/optimized-baseline), or jump to the [no-Kubernetes experiment in T02](/llm-d-series/t02-envoy-ext-proc/#5-try-it).
 
 Step one: install CRDs that match llm-d's pinned versions. That means Gateway API (llm-d-router depends on v1.6.3), the GAIE v1.6.2 InferencePool, and the `llm-d.ai` CRDs that ship with llm-d-router.
 
@@ -228,6 +228,8 @@ Clean up with `kind delete cluster --name gaie-demo`.
 - Pod selection lives in the external EPP. Proxy and EPP talk ext_proc, and the answer comes back in the `x-gateway-destination-endpoint` header and `envoy.lb` metadata.
 - `InferenceObjective` and `InferenceModelRewrite` now live in llm-d-router under the `llm-d.ai` API group.
 - All of this is Kubernetes. Without Kubernetes, a static Envoy config plus the EPP's `file-discovery` plugin gives the same logical structure.
+
+This article is background for the "gateway" and "InferencePool" parts of [M03 The journey of one request](/llm-d-series/m03-request-journey/).  goes inside the EPP, explains how the IPP picks a pool before the InferencePool is reached.
 
 ## 7. Further reading
 

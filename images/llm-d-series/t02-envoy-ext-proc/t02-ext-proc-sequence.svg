@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 930" width="1100" height="930" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t02f2-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t02f2-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t02f2-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t02f2-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t02f2-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t02f2-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t02f2-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 2: One request on the ext_proc stream (FULL_DUPLEX_STREAMED)</text>
+<rect x="30" y="64" width="160" height="46" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="110.0" y="91.75200000000001" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="700">Client</text>
+<line x1="110" y1="110" x2="110" y2="740" stroke="#d5dae3" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="310" y="64" width="160" height="46" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="390.0" y="91.75200000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">Envoy</text>
+<line x1="390" y1="110" x2="390" y2="740" stroke="#d5dae3" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="620" y="64" width="160" height="46" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="700.0" y="91.75200000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">EPP</text>
+<line x1="700" y1="110" x2="700" y2="740" stroke="#d5dae3" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="900" y="64" width="160" height="46" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="980.0" y="91.75200000000001" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM pod</text>
+<line x1="980" y1="110" x2="980" y2="740" stroke="#d5dae3" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="114" y1="150" x2="386" y2="150" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="250.0" y="142" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">1 POST /v1/chat/completions</text>
+<line x1="394" y1="190" x2="696" y2="190" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="182" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2 request_headers</text>
+<line x1="394" y1="230" x2="696" y2="230" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="222" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3 request_body × n</text>
+<line x1="696" y1="340" x2="394" y2="340" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="332" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">5 HeadersResponse</text>
+<line x1="696" y1="380" x2="394" y2="380" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="372" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">6 StreamedBodyResponse</text>
+<line x1="394" y1="420" x2="976" y2="420" stroke="#0f8a77" stroke-width="2" marker-end="url(#t02f2-arr-teal)"/>
+<text x="545.0" y="412" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">7 forward to the picked ip:port</text>
+<line x1="976" y1="460" x2="394" y2="460" stroke="#0f8a77" stroke-width="2" marker-end="url(#t02f2-arr-teal)"/>
+<text x="685.0" y="452" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">8 response headers</text>
+<line x1="394" y1="500" x2="696" y2="500" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="492" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">9 response_headers</text>
+<line x1="696" y1="540" x2="394" y2="540" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="532" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">10 HeadersResponse</text>
+<line x1="976" y1="580" x2="394" y2="580" stroke="#0f8a77" stroke-width="2" marker-end="url(#t02f2-arr-teal)"/>
+<text x="685.0" y="572" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">11 SSE token stream</text>
+<line x1="394" y1="620" x2="696" y2="620" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="612" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">12 response_body × n</text>
+<line x1="696" y1="660" x2="394" y2="660" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="545.0" y="652" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">13 StreamedBodyResponse × n</text>
+<line x1="386" y1="700" x2="114" y2="700" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f2-arr-blue)"/>
+<text x="250.0" y="692" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400">14 tokens back to the client</text>
+<rect x="580" y="252" width="240" height="54" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="700.0" y="283.455" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700">4 parse → queue → schedule</text>
+<rect x="28" y="760" width="1044" height="150" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="1"/>
+<text x="44" y="790" font-size="13" fill="#1b1f2a" text-anchor="start" font-weight="400">2, 3: Envoy does not wait for the EPP; it pushes body chunks as they arrive. The EPP buffers headers and body.</text>
+<text x="44" y="816" font-size="13" fill="#1b1f2a" text-anchor="start" font-weight="400">5: only after the full body is in and scheduling is done does the EPP answer the headers: it sets the</text>
+<text x="44" y="842" font-size="13" fill="#1b1f2a" text-anchor="start" font-weight="400">    x-gateway-destination-endpoint header, clear_route_cache=true, and the same ip:port under envoy.lb in dynamic_metadata.</text>
+<text x="44" y="868" font-size="13" fill="#1b1f2a" text-anchor="start" font-weight="400">7: the ORIGINAL_DST cluster reads that header and connects to the pod. 9: metadata_context carries x-gateway-destination-endpoint-served.</text>
+<text x="44" y="894" font-size="13" fill="#1b1f2a" text-anchor="start" font-weight="400">12, 13: the EPP streams the response body back chunk by chunk, parsing usage and recording TTFT and other metrics.</text>
+</svg>

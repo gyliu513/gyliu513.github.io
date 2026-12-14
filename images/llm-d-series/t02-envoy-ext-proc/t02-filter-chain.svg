@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t02f1-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t02f1-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t02f1-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t02f1-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t02f1-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t02f1-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t02f1-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 1: Envoy's filter chain, with ext_proc before the router</text>
+<rect x="28" y="200" width="110" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="83.0" y="240.04900000000004" font-size="17" fill="#1b1f2a" text-anchor="middle" font-weight="700">Client</text>
+<rect x="160" y="70" width="912" height="290" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="1"/>
+<text x="178" y="96" font-size="18" fill="#1b1f2a" text-anchor="start" font-weight="700">Envoy</text>
+<rect x="178" y="200" width="110" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="233.0" y="230.302" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">Listener</text>
+<text x="233.0" y="249.958" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">:8081</text>
+<rect x="306" y="120" width="560" height="210" rx="12" fill="#ffffff" stroke="#2f4fd8" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="322" y="144" font-size="14" fill="#2f4fd8" text-anchor="start" font-weight="700">http_connection_manager (L4 → L7)</text>
+<rect x="322" y="200" width="160" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="402.0" y="230.383" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="700">Other HTTP filters</text>
+<text x="402.0" y="248.31100000000004" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">CORS, ext_authz…</text>
+<rect x="504" y="200" width="160" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="584.0" y="231.274" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ext_proc</text>
+<text x="584.0" y="250.336" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">external processing</text>
+<rect x="686" y="200" width="160" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="766.0" y="231.274" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">router</text>
+<text x="766.0" y="250.336" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">picks a cluster</text>
+<rect x="892" y="200" width="160" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="972.0" y="231.274" font-size="17" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">cluster</text>
+<text x="972.0" y="250.336" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ORIGINAL_DST</text>
+<text x="322" y="300" font-size="12" fill="#5b6475" text-anchor="start" font-weight="400">Request path (decode): left to right</text>
+<text x="322" y="318" font-size="12" fill="#5b6475" text-anchor="start" font-weight="400">Response path (encode): right to left</text>
+<line x1="138" y1="235" x2="176" y2="235" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<line x1="288" y1="235" x2="320" y2="235" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<line x1="482" y1="235" x2="502" y2="235" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<line x1="664" y1="235" x2="684" y2="235" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<line x1="846" y1="235" x2="890" y2="235" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<rect x="892" y="400" width="160" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="972.0" y="430.97700000000003" font-size="16" fill="#0f8a77" text-anchor="middle" font-weight="700">vLLM pod</text>
+<text x="972.0" y="449.66100000000006" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">10.0.0.11:8000</text>
+<line x1="972" y1="270" x2="972" y2="398" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<rect x="540" y="400" width="160" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="620.0" y="430.97700000000003" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">ext_proc server</text>
+<text x="620.0" y="449.66100000000006" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">(EPP / IPP)</text>
+<line x1="600" y1="270" x2="600" y2="398" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<line x1="640" y1="398" x2="640" y2="272" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f1-arr-blue)"/>
+<text x="592" y="382" font-size="13" fill="#5b6475" text-anchor="end" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ProcessingRequest</text>
+<text x="648" y="382" font-size="13" fill="#5b6475" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ProcessingResponse</text>
+<text x="300" y="440" font-size="13" fill="#5b6475" text-anchor="middle" font-weight="400">one bidirectional gRPC stream per HTTP request</text>
+</svg>

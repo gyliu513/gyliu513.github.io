@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 580" width="1100" height="580" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t02f4-arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t02f4-arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t02f4-arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t02f4-arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t02f4-arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t02f4-arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t02f4-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+</defs>
+<text x="28" y="40" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="700">Figure 4: IPP picks the pool, EPP picks the pod, two ext_proc hops</text>
+<rect x="165" y="136" width="615" height="320" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="1"/>
+<text x="181" y="160" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="700">Gateway proxy (Envoy based)</text>
+<rect x="28" y="265" width="120" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="88.0" y="296.65200000000004" font-size="16" fill="#1b1f2a" text-anchor="middle" font-weight="700">Client</text>
+<text x="88.0" y="314.36400000000003" font-size="12" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">model: Qwen/…</text>
+<rect x="185" y="260" width="160" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="265.0" y="295.68" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ext_proc → IPP</text>
+<text x="265.0" y="313.98600000000005" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400">gateway-level filter</text>
+<rect x="370" y="260" width="205" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="472.5" y="296.35499999999996" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700">HTTPRoute match</text>
+<text x="472.5" y="313.68899999999996" font-size="12" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">X-Gateway-Base-Model-Name</text>
+<rect x="595" y="175" width="170" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="680.0" y="205.68" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">qwen-pool</text>
+<text x="680.0" y="223.98600000000002" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ext_proc → EPP A</text>
+<rect x="595" y="360" width="170" height="70" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="680.0" y="390.68" font-size="15" fill="#2f4fd8" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">deepseek-pool</text>
+<text x="680.0" y="408.98600000000005" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ext_proc → EPP B</text>
+<rect x="185" y="480" width="160" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="265.0" y="508.31449999999995" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">IPP</text>
+<text x="265.0" y="526.5124999999999" font-size="12.5" fill="#1b1f2a" text-anchor="middle" font-weight="400">reads model from body</text>
+<rect x="605" y="62" width="150" height="54" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="680.0" y="93.75200000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">EPP A</text>
+<rect x="605" y="500" width="150" height="54" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="680.0" y="531.7520000000001" font-size="16" fill="#2f4fd8" text-anchor="middle" font-weight="700">EPP B</text>
+<rect x="840" y="175" width="230" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="955.0" y="214.455" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="700">Qwen vLLM pods</text>
+<rect x="840" y="360" width="230" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="955.0" y="399.455" font-size="15" fill="#0f8a77" text-anchor="middle" font-weight="700">DeepSeek vLLM pods</text>
+<line x1="148" y1="300" x2="183" y2="300" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="345" y1="300" x2="368" y2="300" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="250" y1="340" x2="250" y2="478" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="280" y1="478" x2="280" y2="342" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<path d="M 575 290 L 584 290 L 584 210 L 593 210" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<path d="M 575 310 L 584 310 L 584 395 L 593 395" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="665" y1="173" x2="665" y2="118" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="695" y1="118" x2="695" y2="171" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="665" y1="432" x2="665" y2="498" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="695" y1="498" x2="695" y2="434" stroke="#2f4fd8" stroke-width="2" marker-end="url(#t02f4-arr-blue)"/>
+<line x1="765" y1="210" x2="838" y2="210" stroke="#0f8a77" stroke-width="2" marker-end="url(#t02f4-arr-teal)"/>
+<line x1="765" y1="395" x2="838" y2="395" stroke="#0f8a77" stroke-width="2" marker-end="url(#t02f4-arr-teal)"/>
+<text x="28" y="86" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">IPP: sets a routing header, clears route cache</text>
+<text x="28" y="112" font-size="14" fill="#5b6475" text-anchor="start" font-weight="400">EPP: sets x-gateway-destination-endpoint</text>
+</svg>

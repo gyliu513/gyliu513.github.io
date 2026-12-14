@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010">
+<defs>
+<marker id="m03core-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m03core-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m03core-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m03core-pur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m03core-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m03core-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<text x="40" y="50" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 6: Core components on the request path, side paths and ecosystem tools</text>
+<text x="40" y="78" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">The middle row is the online path; offline entry sits above, autoscaling and observability below, tools at the bottom</text>
+<text x="40" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="start">Offline / batch entry (M13)</text>
+<rect x="30" y="132" width="1140" height="150" rx="14" fill="#f5f7fa" stroke="#d5dae3" stroke-width="1.5"/>
+<rect x="50" y="146" width="400" height="122" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="250.0" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">llm-d-batch-gateway</text>
+<text x="250.0" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">OpenAI Batch API: /v1/batches, /v1/files</text>
+<text x="250.0" y="219" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">apiserver + batch-processor</text>
+<text x="250.0" y="240" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">PostgreSQL / Redis / S3</text>
+<rect x="520" y="146" width="400" height="122" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="720.0" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">llm-d-async</text>
+<text x="720.0" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">pulls from Redis or Pub/Sub queues</text>
+<text x="720.0" y="219" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">dispatch gates check EPP saturation</text>
+<text x="720.0" y="240" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">writes results to a result queue</text>
+<line x1="452" y1="207" x2="516" y2="207" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03core-arr)"/>
+<text x="40" y="322" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="start">Online request path (core)</text>
+<rect x="30" y="334" width="1140" height="330" rx="14" fill="#fbfcff" stroke="#2f4fd8" stroke-width="1.5"/>
+<rect x="50" y="370" width="130" height="110" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="115.0" y="432" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#5b6475" font-weight="bold" text-anchor="middle">Client</text>
+<rect x="225" y="370" width="170" height="110" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="310.0" y="418" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Proxy</text>
+<text x="310.0" y="444" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Envoy / Gateway</text>
+<rect x="440" y="360" width="380" height="130" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="630" y="388" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP (llm-d-router)</text>
+<rect x="456" y="402" width="168" height="34" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="540" y="424" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Flow control</text>
+<rect x="636" y="402" width="168" height="34" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="720" y="424" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Scheduler</text>
+<rect x="456" y="444" width="168" height="34" rx="7" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="540" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Data layer</text>
+<rect x="636" y="444" width="168" height="34" rx="7" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="720" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#7a4cc2" font-weight="normal" text-anchor="middle">KV index</text>
+<rect x="865" y="360" width="285" height="130" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="1007.5" y="396" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">Model servers</text>
+<text x="1007.5" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">vLLM / SGLang / TRT-LLM</text>
+<text x="1007.5" y="444" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">decode pods run pd-sidecar</text>
+<line x1="182" y1="425" x2="221" y2="425" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03core-arr)"/>
+<line x1="397" y1="425" x2="436" y2="425" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03core-arr)" marker-start="url(#m03core-arr)"/>
+<path d="M395,470 L420,470 L420,512 L1007,512 L1007,494" fill="none" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03core-arr)"/>
+<text x="426" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="start">HTTP</text>
+<text x="50" y="548" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#5b6475" font-weight="bold" text-anchor="start">Optional pieces on the path</text>
+<rect x="225" y="560" width="170" height="86" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="310.0" y="594" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">IPP</text>
+<text x="310.0" y="620" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">picks model / pool</text>
+<rect x="440" y="560" width="180" height="86" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="530.0" y="594" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Latency predictor</text>
+<text x="530.0" y="620" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">sidecars in EPP pod</text>
+<rect x="640" y="560" width="180" height="86" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="730.0" y="594" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Coordinator</text>
+<text x="730.0" y="620" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">E/P/D, experimental</text>
+<rect x="865" y="560" width="285" height="86" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1007.5" y="594" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Tiered KV cache</text>
+<text x="1007.5" y="620" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">CPU memory / filesystem</text>
+<line x1="310" y1="558" x2="310" y2="484" stroke="#5b6475" stroke-width="1.8" stroke-dasharray="7 6" marker-end="url(#m03core-ctl)" marker-start="url(#m03core-ctl)"/>
+<line x1="530" y1="558" x2="530" y2="494" stroke="#5b6475" stroke-width="1.8" stroke-dasharray="7 6" marker-end="url(#m03core-ctl)" marker-start="url(#m03core-ctl)"/>
+<line x1="1007" y1="558" x2="1007" y2="516" stroke="#7a4cc2" stroke-width="1.8" stroke-dasharray="7 6" marker-end="url(#m03core-pur)" marker-start="url(#m03core-pur)"/>
+<path d="M720,270 L720,300 L310,300 L310,366" fill="none" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03core-arr)"/>
+<rect x="30" y="700" width="560" height="140" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="310.0" y="730" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Observability (M15)</text>
+<text x="310.0" y="756" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Metrics: EPP, vLLM, pd-sidecar, batch</text>
+<text x="310.0" y="778" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Tracing: OTLP to a collector</text>
+<text x="310.0" y="800" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Grafana dashboards and alert rules</text>
+<rect x="610" y="700" width="560" height="140" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="890.0" y="730" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Autoscaling loop (M12)</text>
+<text x="890.0" y="756" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">EPP metrics → Prometheus</text>
+<text x="890.0" y="778" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">→ KEDA ScaledObject → HPA</text>
+<text x="890.0" y="800" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">→ model server replica count</text>
+<path d="M300,668 L300,696" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03core-amb)"/>
+<path d="M1080,696 L1080,670" fill="none" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03core-amb)"/>
+<text x="40" y="878" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="bold" text-anchor="start">Ecosystem tools, not on the request path (M16)</text>
+<rect x="30" y="890" width="565" height="32" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.2"/>
+<text x="46" y="911" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-benchmark: load tests and experiments</text>
+<rect x="605" y="890" width="565" height="32" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.2"/>
+<text x="621" y="911" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-inference-sim: vLLM simulator, no GPU</text>
+<rect x="30" y="930" width="565" height="32" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.2"/>
+<text x="46" y="951" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-prism: benchmark data analysis</text>
+<rect x="605" y="930" width="565" height="32" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.2"/>
+<text x="621" y="951" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">llm-d-pd-utils: preflight and network test skills</text>
+<line x1="40" y1="988" x2="82" y2="988" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m03core-arr)"/>
+<text x="98" y="993" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Request path</text>
+<line x1="225.36" y1="988" x2="267.36" y2="988" stroke="#b26a00" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#m03core-amb)"/>
+<text x="283.36" y="993" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Metrics, control loop</text>
+</svg>

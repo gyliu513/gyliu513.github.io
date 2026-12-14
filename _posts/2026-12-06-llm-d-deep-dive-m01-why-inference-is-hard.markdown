@@ -230,7 +230,8 @@ affinity: hit rate 89.6%, mean TTFT 34 ms, p90 249 ms
 | Question | Article |
 |---|---|
 | What is llm-d made of, and how does it relate to vLLM and Kubernetes? | [M02 What llm-d is](/llm-d-series/m02-what-is-llm-d/) |
-| How does a gateway hand a request to an external scheduler? | [T01 Gateway API and the Inference Extension](/llm-d-series/t01-gateway-api-inference-extension/), T02 Envoy ext_proc |
+| How does a gateway hand a request to an external scheduler? | [T01 Gateway API and the Inference Extension](/llm-d-series/t01-gateway-api-inference-extension/), [T02 Envoy ext_proc](/llm-d-series/t02-envoy-ext-proc/) |
+| Which components does one request pass through? | [M03 The journey of one request](/llm-d-series/m03-request-journey/) |
 
 ## 9. Further reading
 
