@@ -32,3 +32,15 @@ articles:
   part: Part 2 Architecture
   url: /llm-d-series/t01-gateway-api-inference-extension/
   published_at: 2026-12-08 18:14:00 -0500
+- id: T02
+  title: Envoy ext_proc
+  type: Must-read topic
+  part: Part 2 Architecture
+  url: /llm-d-series/t02-envoy-ext-proc/
+  published_at: 2026-12-13 21:11:00 -0500
+- id: M03
+  title: The journey of one request
+  type: Main line
+  part: Part 2 Architecture
+  url: /llm-d-series/m03-request-journey/
+  published_at: 2026-12-13 21:10:00 -0500
