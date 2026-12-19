@@ -249,7 +249,7 @@ Each observation matches a property from section 2.4. The second request hit 912
 - Continuous batching keeps the GPU full every step; chunked prefill uses a token budget so long prefills do not stall decode.
 - vLLM hands its internal state to upper layers through metrics, KV events, render endpoints, KV connectors and endpoint plugins, and llm-d's routing, P/D disaggregation, tiered KV and autoscaling are built on those interfaces.
 
-Main-line articles that depend on this one: [M01 Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/).
+Main-line articles that depend on this one: [M01 Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/), [M04 The Router and EPP](/llm-d-series/m04-router-epp/).
 
 ## 7. Further reading
 

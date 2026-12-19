@@ -117,7 +117,7 @@ The llm-d docs call the proxy plus the EPP the llm-d Router ([router/README.md](
 
 The InferencePool template that the llm-d-router chart renders is in [`_inferencepool.yaml`](https://github.com/llm-d/llm-d-router/blob/c01ba3994606ac4f0d312386f4b95a3992f81c66/config/charts/routerlib/templates/_inferencepool.yaml). It defaults `failureMode` to `FailOpen`, the opposite of the GAIE API default `FailClose`: llm-d prefers to keep serving while the EPP is briefly unavailable, at the cost of losing smart scheduling and flow control during that window.
 
-Multi-model setups add one more layer in front of the InferencePools. The IPP (Inference Payload Processor) reads `model` from the request body and writes an `X-Gateway-Base-Model-Name` header, and HTTPRoutes match on that header to pick an InferencePool (the [multi-model-routing HTTPRoutes](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/multi-model-routing/manifests/httproutes.yaml)). M05 covers this layer in depth.
+Multi-model setups add one more layer in front of the InferencePools. The IPP (Inference Payload Processor) reads `model` from the request body and writes an `X-Gateway-Base-Model-Name` header, and HTTPRoutes match on that header to pick an InferencePool (the [multi-model-routing HTTPRoutes](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/multi-model-routing/manifests/httproutes.yaml)). [M05](/llm-d-series/m05-payload-processor/) covers this layer in depth.
 
 ### 4.2 What replaces it without Kubernetes
 
@@ -229,7 +229,7 @@ Clean up with `kind delete cluster --name gaie-demo`.
 - `InferenceObjective` and `InferenceModelRewrite` now live in llm-d-router under the `llm-d.ai` API group.
 - All of this is Kubernetes. Without Kubernetes, a static Envoy config plus the EPP's `file-discovery` plugin gives the same logical structure.
 
-This article is background for the "gateway" and "InferencePool" parts of [M03 The journey of one request](/llm-d-series/m03-request-journey/).  goes inside the EPP, explains how the IPP picks a pool before the InferencePool is reached.
+This article is background for the "gateway" and "InferencePool" parts of [M03 The journey of one request](/llm-d-series/m03-request-journey/). [M04](/llm-d-series/m04-router-epp/) goes inside the EPP, and [M05](/llm-d-series/m05-payload-processor/) explains how the IPP picks a pool before the InferencePool is reached.
 
 ## 7. Further reading
 

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 740" width="1100" height="740">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="m05f2-arr-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m05f2-arr-2f4fd8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m05f2-arr-0f8a77" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m05f2-arr-7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m05f2-arr-b26a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m05f2-arr-c2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: The IPP processing pipeline and data layer</text>
+<rect x="30" y="80" width="150" height="84" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="105" y="115" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">PreProcessing</text>
+<text x="105" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">global, before pick</text>
+<polyline points="181,122 206,122" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f2-arr-2f4fd8)"/>
+<rect x="208" y="80" width="150" height="84" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="283" y="115" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">ProfilePicker</text>
+<text x="283" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">global, picks one</text>
+<polyline points="359,122 384,122" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f2-arr-2f4fd8)"/>
+<rect x="386" y="80" width="150" height="84" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="461" y="115" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Request plugins</text>
+<text x="461" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">selected profile</text>
+<polyline points="537,122 562,122" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f2-arr-2f4fd8)"/>
+<rect x="564" y="80" width="150" height="84" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="639" y="115" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Model server</text>
+<text x="639" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">via proxy and EPP</text>
+<polyline points="715,122 740,122" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f2-arr-2f4fd8)"/>
+<rect x="742" y="80" width="150" height="84" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="817" y="115" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Response plugins</text>
+<text x="817" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">selected profile</text>
+<polyline points="893,122 918,122" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f2-arr-2f4fd8)"/>
+<rect x="920" y="80" width="150" height="84" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="995" y="115" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">PostProcessing</text>
+<text x="995" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">global, response</text>
+<rect x="30" y="184" width="150" height="66" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.2"/>
+<text x="105" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">(any Request</text>
+<text x="105" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Processor)</text>
+<rect x="208" y="184" width="150" height="106" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.2"/>
+<text x="283" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">single-profile-</text>
+<text x="283" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">picker</text>
+<text x="283" y="248" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">auto-enabled with</text>
+<text x="283" y="268" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">one profile</text>
+<rect x="386" y="184" width="150" height="166" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.2"/>
+<text x="461" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">body-field-</text>
+<text x="461" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">to-header</text>
+<text x="461" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">base-model-</text>
+<text x="461" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">to-header</text>
+<text x="461" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-selector</text>
+<text x="461" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">+ Filter/Scorer/</text>
+<text x="461" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Picker</text>
+<rect x="742" y="184" width="150" height="66" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.2"/>
+<text x="817" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">session-affinity</text>
+<text x="817" y="228" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">(records session)</text>
+<rect x="920" y="184" width="150" height="86" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.2"/>
+<text x="995" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-name-</text>
+<text x="995" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">to-header</text>
+<text x="995" y="248" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">(response headers)</text>
+<rect x="30" y="440" width="1040" height="246" rx="14" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1050" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7a4cc2" font-weight="bold" text-anchor="end">Data layer: cross-request state, maintained off the request path</text>
+<rect x="50" y="478" width="300" height="104" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="200" y="504" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Extractors (event driven)</text>
+<text x="200" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">request-metadata-extractor</text>
+<text x="200" y="554" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-cost-extractor</text>
+<polyline points="200,583 200,604" fill="none" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f2-arr-7a4cc2)"/>
+<rect x="400" y="478" width="300" height="104" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="550" y="504" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="middle">DataSources (watch a source)</text>
+<text x="550" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">model-config-datasource</text>
+<text x="550" y="554" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">(models.json)</text>
+<polyline points="550,583 550,604" fill="none" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f2-arr-7a4cc2)"/>
+<rect x="750" y="478" width="300" height="104" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="900" y="504" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Collectors (polling)</text>
+<text x="900" y="534" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">none in tree yet</text>
+<polyline points="900,583 900,604" fill="none" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f2-arr-7a4cc2)"/>
+<rect x="50" y="606" width="1000" height="66" rx="10" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="550" y="632" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Datastore (in memory)</text>
+<text x="550" y="656" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">models, prices, groups, in-flight counts, cost digests; Filters and Scorers read from here</text>
+<polyline points="470,352 470,404 130,404 130,476" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f2-arr-5b6475)"/>
+<text x="300" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">RequestEvent</text>
+<polyline points="780,252 780,420 230,420 230,476" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f2-arr-5b6475)"/>
+<text x="640" y="413" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">ResponseEvent</text>
+<polyline points="30,716 80,716" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f2-arr-2f4fd8)"/>
+<text x="90" y="721" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Request data path</text>
+<polyline points="280,716 330,716" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f2-arr-5b6475)"/>
+<text x="340" y="721" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Control, events, config</text>
+</svg>

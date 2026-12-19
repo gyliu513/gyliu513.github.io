@@ -123,7 +123,7 @@ llm-d has two ext_proc servers with different jobs ([ipp.md](https://github.com/
 
 ![IPP and EPP chained](/images/llm-d-series/t02-envoy-ext-proc/t02-ipp-epp-chain.svg)
 
-Both require `FULL_DUPLEX_STREAMED`. The EPP docs state it is the only supported body mode ([epp.md](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/router/epp.md)), and the IPP says the same ([IPP architecture](https://github.com/llm-d/llm-d-inference-payload-processor/blob/373c6b25056a848be71792395ce4add108d9d682/docs/architecture.md)). On Istio, the IPP Helm chart creates an `EnvoyFilter` that inserts ext_proc into the gateway's filter chain; on GKE it creates a `GCPRoutingExtension`.  covers the EPP's internal pipeline covers IPP plugins and multi-model routing, and [M03](/llm-d-series/m03-request-journey/) follows one request from IPP to EPP to vLLM.
+Both require `FULL_DUPLEX_STREAMED`. The EPP docs state it is the only supported body mode ([epp.md](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/router/epp.md)), and the IPP says the same ([IPP architecture](https://github.com/llm-d/llm-d-inference-payload-processor/blob/373c6b25056a848be71792395ce4add108d9d682/docs/architecture.md)). On Istio, the IPP Helm chart creates an `EnvoyFilter` that inserts ext_proc into the gateway's filter chain; on GKE it creates a `GCPRoutingExtension`. [M04](/llm-d-series/m04-router-epp/) covers the EPP's internal pipeline, [M05](/llm-d-series/m05-payload-processor/) covers IPP plugins and multi-model routing, and [M03](/llm-d-series/m03-request-journey/) follows one request from IPP to EPP to vLLM.
 
 This is the filter config llm-d uses for the EPP, taken from the no-Kubernetes guide; the standalone chart renders essentially the same thing:
 
@@ -243,7 +243,7 @@ Clean up with `docker rm -f envoy epp sim-0 sim-1`.
 - Envoy docs: [External Processing filter](https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/ext_proc_filter), [ext_proc service proto](https://www.envoyproxy.io/docs/envoy/latest/api-v3/service/ext_proc/v3/external_processor.proto), [Original destination cluster](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/service_discovery#original-destination)
 - [Endpoint Picker Protocol](https://github.com/kubernetes-sigs/gateway-api-inference-extension/tree/v1.6.2/docs/proposals/004-endpoint-picker-protocol)
 - llm-d docs: [Proxy](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/router/proxy.md), [EPP](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/router/epp.md), [IPP](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/router/ipp.md), [Router operations](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/operations/components/router.md)
-- In this series: [M03 The journey of one request](/llm-d-series/m03-request-journey/)
+- In this series: [M03 The journey of one request](/llm-d-series/m03-request-journey/), [M04 The Router and EPP](/llm-d-series/m04-router-epp/), [M05 The IPP](/llm-d-series/m05-payload-processor/)
 {% endraw %}
 
 {% include llm-d-series-nav.html %}

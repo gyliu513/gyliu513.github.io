@@ -44,3 +44,15 @@ articles:
   part: Part 2 Architecture
   url: /llm-d-series/m03-request-journey/
   published_at: 2026-12-13 21:10:00 -0500
+- id: M04
+  title: 'Which pod gets the request: the Router and EPP'
+  type: Main line
+  part: Part 3 Core Components
+  url: /llm-d-series/m04-router-epp/
+  published_at: 2026-12-19 11:28:00 -0500
+- id: M05
+  title: 'One endpoint, many models: the IPP'
+  type: Main line
+  part: Part 3 Core Components
+  url: /llm-d-series/m05-payload-processor/
+  published_at: 2026-12-19 11:27:00 -0500

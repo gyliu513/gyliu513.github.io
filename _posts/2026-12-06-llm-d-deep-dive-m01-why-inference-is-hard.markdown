@@ -142,6 +142,8 @@ Keep the logical components separate from how they are deployed. The EPP, the sc
 
 ## 5. Limitations and what comes next
 
+Prefix affinity and load balancing pull against each other. Sending every request with a given prefix to one instance can make that instance a hotspot; if one popular app's traffic all lands on a single GPU, a high hit rate does not save you. That is why the optimized-baseline filter has a saturation override and why precise routing also pairs an affinity filter with a load scorer. How to set the threshold and when to trade hit rate for balance are discussed in [M04](/llm-d-series/m04-router-epp/).
+
 Approximate prefix routing only remembers what it sent where; it does not know what an instance actually evicted, and under memory pressure its view drifts from reality. Precise routing fixes that at the cost of a render service and a ZMQ event stream. T03 and M06 go through the trade-off.
 
 The experiment in this article runs on a simulator, so its numbers show the trend only. On real GPUs, saved prefill compute turns into capacity for more requests; throughput and tail-latency gains have to be measured for a specific model and hardware with tools such as [llm-d-benchmark](https://github.com/llm-d/llm-d-benchmark/tree/8390501eca29829fc3da4927b14e1624b3df86cb).
@@ -217,6 +219,8 @@ rr: hit rate 37.7%, mean TTFT 160 ms, p90 251 ms
 affinity: hit rate 89.6%, mean TTFT 34 ms, p90 249 ms
 ```
 
+Change a few parameters to see the pattern. Raise `--kv-cache-size` to 4096 so one instance can hold all 16 apps, and round-robin climbs to 62.2% in the author's run while affinity stays at 89.6%; the remaining gap is round-robin cold-starting every app on each of the four instances. Raise `apps` to 64 so the working set exceeds all four instances combined, and round-robin falls to 4.4% while affinity manages only 33.4%; at that point it is time to think about KV tiering () or more capacity. To see the EPP actually make this decision, point the no-kubernetes-deployment guide's `endpoints.yaml` at these four simulated instances; that step is left for [M04](/llm-d-series/m04-router-epp/).
+
 ## 7. Summary
 
 - LLM requests differ from web requests in three fundamental ways: they are stateful (the KV cache lives on one GPU), their cost varies enormously, and they stream for a long time. The premises behind round-robin and least-connections no longer hold.
@@ -232,6 +236,8 @@ affinity: hit rate 89.6%, mean TTFT 34 ms, p90 249 ms
 | What is llm-d made of, and how does it relate to vLLM and Kubernetes? | [M02 What llm-d is](/llm-d-series/m02-what-is-llm-d/) |
 | How does a gateway hand a request to an external scheduler? | [T01 Gateway API and the Inference Extension](/llm-d-series/t01-gateway-api-inference-extension/), [T02 Envoy ext_proc](/llm-d-series/t02-envoy-ext-proc/) |
 | Which components does one request pass through? | [M03 The journey of one request](/llm-d-series/m03-request-journey/) |
+| Which pod gets a request, and how is it scored? | [M04 Which pod gets the request: the Router and EPP](/llm-d-series/m04-router-epp/) |
+| How does one endpoint serve many models? | [M05 One endpoint, many models: the IPP](/llm-d-series/m05-payload-processor/) |
 
 ## 9. Further reading
 

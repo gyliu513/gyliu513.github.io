@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700"><rect width="100%" height="100%" rx="16" fill="#ffffff"/><defs><marker id="m04f3-a0f8a77" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m04f3-a2f4fd8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m04f3-a5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m04f3-a7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m04f3-ab26a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m04f3-ac2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="42" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: The data layer: where data comes from and where it goes</text>
+<rect x="30" y="90" width="170" height="420" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="115" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Model servers</text>
+<text x="115" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">vLLM / SGLang etc.</text>
+<rect x="46" y="227" width="138" height="40" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="115" y="253" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0f8a77" font-weight="normal" text-anchor="middle">/metrics</text>
+<rect x="46" y="332" width="138" height="40" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="115" y="358" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="normal" text-anchor="middle">ZMQ KV events</text>
+<rect x="46" y="437" width="138" height="40" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="115" y="463" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0f8a77" font-weight="normal" text-anchor="middle">/v1/models</text>
+<text x="355" y="80" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">Sources</text>
+<text x="648" y="80" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">Extractors / producers</text>
+<text x="940" y="80" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">Endpoint attributes → consumers</text>
+<rect x="230" y="100" width="250" height="86" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="355.0" y="126.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Endpoint discovery</text>
+<text x="355.0" y="148.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">watch InferencePool</text>
+<text x="355.0" y="170.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">or file-discovery</text>
+<rect x="431.83500000000004" y="133" width="40" height="20" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.2"/>
+<text x="451.83500000000004" y="147.5" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="230" y="205" width="250" height="86" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="355.0" y="242.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">metrics-data-source</text>
+<text x="355.0" y="264.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">polls GET /metrics</text>
+<rect x="230" y="310" width="250" height="86" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="355.0" y="347.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">kv-events-source</text>
+<text x="355.0" y="369.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">ZMQ subscriber (Alpha)</text>
+<rect x="230" y="415" width="250" height="86" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="355.0" y="452.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">models-data-source</text>
+<text x="355.0" y="474.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">GET /v1/models</text>
+<rect x="540" y="100" width="216" height="86" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="648.0" y="137.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">Datastore</text>
+<text x="648.0" y="159.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">candidate endpoints</text>
+<rect x="540" y="205" width="216" height="86" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="648.0" y="242.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">core-metrics-extractor</text>
+<text x="648.0" y="264.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">maps per-engine names</text>
+<rect x="540" y="310" width="216" height="86" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="648.0" y="347.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">precise-prefix-</text>
+<text x="648.0" y="369.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">cache-producer</text>
+<rect x="540" y="415" width="216" height="86" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="648.0" y="452.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="middle">models-data-extractor</text>
+<text x="648.0" y="474.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">loaded models</text>
+<path d="M480,143 L536,143" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M480,248 L536,248" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M480,353 L536,353" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M480,458 L536,458" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M184,247 L226,247" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M184,352 L226,352" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M184,457 L226,457" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<rect x="800" y="100" width="280" height="400" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="816" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">WaitingQueueSize</text>
+<text x="830" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">→ queue-scorer</text>
+<text x="816" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">KVCacheUsagePercent</text>
+<text x="830" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">→ kv-cache-utilization-scorer</text>
+<text x="816" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">RunningRequestsSize</text>
+<text x="830" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">→ running-requests-size-scorer</text>
+<text x="816" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">ActiveModels / WaitingModels</text>
+<text x="830" y="338" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">→ lora-affinity-scorer</text>
+<text x="816" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">PrefixCacheMatchInfo</text>
+<text x="830" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">→ prefix-cache-scorer</text>
+<text x="816" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="bold" text-anchor="start">InFlightLoad</text>
+<text x="830" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">→ token-load-scorer</text>
+<path d="M756,248 L796,248" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M756,353 L796,353" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<path d="M756,458 L796,458" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m04f3-ab26a00)"/>
+<rect x="230" y="530" width="850" height="64" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="655.0" y="556.4" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Request-time producers (run before each scheduling cycle)</text>
+<text x="655.0" y="578.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">approx-prefix-cache-producer, inflight-load-producer</text>
+<path d="M940,530 L940,504" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m04f3-a2f4fd8)"/>
+<rect x="30" y="610" width="1050" height="56" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="46" y="633" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">llm-d-api-extensions serves /plugins/llm-d-server-introspection/{config,devices,kv-cache}</text>
+<text x="46" y="654" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c2362f" font-weight="normal" text-anchor="start">but at the pinned commit the EPP does not consume them yet</text>
+<text x="30" y="690" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="1" fill="#1b1f2a" font-weight="normal" text-anchor="start"></text>
+</svg>
