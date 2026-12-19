@@ -40,6 +40,9 @@ Each block in the diagram and where it is covered:
 |---|---|---|---|
 | Client | Sends OpenAI-compatible requests (`/v1/chat/completions` and so on) | Start | This article |
 | Gateway proxy | Accepts the request, calls ext_proc, forwards, streams tokens back | Yes | [T01](/llm-d-series/t01-gateway-api-inference-extension/), [T02](/llm-d-series/t02-envoy-ext-proc/), this article |
+| IPP (Inference Payload Processor) | Reads the body and picks the pool (pool-level routing) | Optional | [M05](/llm-d-series/m05-payload-processor/) |
+| EPP · scheduling | filter → scorer → picker, chooses a pod within the pool | Yes | [M04](/llm-d-series/m04-router-epp/) |
+| Endpoint pool A: standard | A set of equivalent vLLM replicas | Yes | [M04](/llm-d-series/m04-router-epp/), M14 |
 
 ### 2.1 What to add when reading the overview
 

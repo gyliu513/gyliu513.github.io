@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs><marker id="m05f1-arr-5b6475" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker><marker id="m05f1-arr-2f4fd8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker><marker id="m05f1-arr-0f8a77" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker><marker id="m05f1-arr-7a4cc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker><marker id="m05f1-arr-b26a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker><marker id="m05f1-arr-c2362f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker></defs>
+<text x="30" y="44" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: Two-level routing. IPP picks the pool, EPP picks the pod</text>
+<rect x="30" y="80" width="200" height="150" rx="12" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="130" y="108" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7a4cc2" font-weight="bold" text-anchor="middle">Model mapping</text>
+<text x="130" y="132" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">(labeled ConfigMaps on K8s)</text>
+<text x="130" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Qwen/Qwen3-32B</text>
+<text x="130" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">  food-review-1</text>
+<text x="130" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">deepseek/DeepSeek-r1</text>
+<rect x="290" y="80" width="270" height="150" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="425" y="110" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="middle">IPP (payload processor)</text>
+<text x="425" y="138" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Reads the full body, takes model</text>
+<text x="425" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Maps a LoRA name to its base</text>
+<text x="425" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">X-Gateway-Base-Model-Name</text>
+<text x="425" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">: Qwen/Qwen3-32B</text>
+<polyline points="230,155 288,155" fill="none" stroke="#7a4cc2" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f1-arr-7a4cc2)"/>
+<rect x="30" y="300" width="200" height="110" rx="12" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="130" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="middle">Client</text>
+<text x="130" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">POST /v1/chat/completions</text>
+<text x="130" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b1f2a" font-weight="normal" text-anchor="middle">"model":"food-review-1"</text>
+<rect x="290" y="280" width="270" height="150" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="425" y="310" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Gateway proxy (Envoy)</text>
+<text x="425" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">1. Hands request to IPP</text>
+<text x="425" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">2. Gets new header, re-routes</text>
+<text x="425" y="392" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">3. Header match picks pool</text>
+<polyline points="232,355 288,355" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f1-arr-2f4fd8)"/>
+<polyline points="395,278 395,232" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f1-arr-5b6475)"/>
+<polyline points="455,232 455,278" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f1-arr-5b6475)"/>
+<text x="385" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="end">ext_proc</text>
+<text x="465" y="260" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">adds header</text>
+<rect x="640" y="80" width="430" height="200" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="855" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">qwen-pool</text>
+<text x="855" y="134" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">Base Qwen/Qwen3-32B with LoRA adapters:</text>
+<text x="855" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">food-review-1, travel-assistant</text>
+<rect x="660" y="176" width="150" height="56" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="735" y="201" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="735" y="222" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">picks a pod</text>
+<rect x="850" y="176" width="62" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="881" y="209" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM</text>
+<rect x="922" y="176" width="62" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="953" y="209" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM</text>
+<rect x="994" y="176" width="62" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1025" y="209" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM</text>
+<polyline points="810,204 848,204" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f1-arr-2f4fd8)"/>
+<text x="855" y="264" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="normal" text-anchor="middle">Route when header = Qwen/Qwen3-32B</text>
+<rect x="640" y="330" width="430" height="200" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="855" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="middle">deepseek-pool</text>
+<text x="855" y="384" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">Base model:</text>
+<text x="855" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">deepseek/DeepSeek-r1</text>
+<rect x="660" y="426" width="150" height="56" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="735" y="451" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP</text>
+<text x="735" y="472" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">picks a pod</text>
+<rect x="850" y="426" width="62" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="881" y="459" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM</text>
+<rect x="922" y="426" width="62" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="953" y="459" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM</text>
+<rect x="994" y="426" width="62" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1025" y="459" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" font-weight="bold" text-anchor="middle">vLLM</text>
+<polyline points="810,454 848,454" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f1-arr-2f4fd8)"/>
+<text x="855" y="514" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" font-weight="normal" text-anchor="middle">Route when header = deepseek/DeepSeek-r1</text>
+<polyline points="562,320 600,320 600,180 638,180" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f1-arr-2f4fd8)"/>
+<polyline points="562,400 600,400 600,430 638,430" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f1-arr-2f4fd8)"/>
+<rect x="30" y="470" width="530" height="70" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="1"/>
+<text x="295" y="498" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="middle">IPP: which pool (pool level)</text>
+<text x="295" y="522" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">EPP: which pod in that pool (endpoint level)</text>
+<text x="855" y="562" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">One base model and one EPP per pool</text>
+<polyline points="30,586 80,586" fill="none" stroke="#2f4fd8" stroke-width="2" marker-end="url(#m05f1-arr-2f4fd8)"/>
+<text x="90" y="591" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Request data path</text>
+<polyline points="280,586 330,586" fill="none" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#m05f1-arr-5b6475)"/>
+<text x="340" y="591" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Control, events, config</text>
+<text x="1070" y="591" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="end">On K8s the route rules live in HTTPRoutes; elsewhere in the proxy's own route table</text>
+</svg>
