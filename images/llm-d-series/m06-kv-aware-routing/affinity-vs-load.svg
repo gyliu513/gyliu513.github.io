@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m06flt-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m06flt-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m06flt-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m06flt-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m06flt-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="m06flt-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 3: Trading cache hits against load: affinity filter + token-load-scorer</text>
+<text x="52" y="98" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Candidates: prefix score / in-flight tokens</text>
+<rect x="52" y="116" width="250" height="56" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="72" y="150" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Pod A</text>
+<text x="282" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.95 / 12k</text>
+<rect x="52" y="186" width="250" height="56" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="72" y="220" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Pod B</text>
+<text x="282" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.90 / 40k</text>
+<rect x="52" y="256" width="250" height="56" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="72" y="290" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Pod C</text>
+<text x="282" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.10 / 2k</text>
+<rect x="52" y="326" width="250" height="56" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="72" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="bold">Pod D</text>
+<text x="282" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#1b1f2a" text-anchor="end" font-weight="normal">0.00 / 3k</text>
+<rect x="352" y="116" width="360" height="130" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="372" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">① Sticky set</text>
+<text x="372" y="172" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">score ≥ affinityThreshold (0.80)</text>
+<text x="372" y="198" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">→ {A, B}; none passes → keep all</text>
+<text x="372" y="224" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">explorationProbability: skip at times</text>
+<rect x="352" y="266" width="360" height="150" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="372" y="296" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">② TTFT load gate</text>
+<text x="372" y="322" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">TTFT ≈ in-flight / peakPrefillThroughput</text>
+<text x="372" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">if the best sticky pod is slower than</text>
+<text x="372" y="374" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">the best other by &gt; maxTTFTPenaltyMs,</text>
+<text x="372" y="400" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">keep all (load_override)</text>
+<rect x="352" y="436" width="360" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="372" y="466" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">③ token-load-scorer + max-score-picker</text>
+<text x="372" y="492" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">among survivors, least uncached token load</text>
+<text x="372" y="518" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">→ picks A here</text>
+<line x1="302" y1="180" x2="350" y2="180" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m06flt-blue)"/>
+<line x1="532" y1="246" x2="532" y2="264" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m06flt-blue)"/>
+<line x1="532" y1="416" x2="532" y2="434" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m06flt-blue)"/>
+<rect x="752" y="116" width="416" height="200" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="772" y="146" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c2362f" text-anchor="start" font-weight="bold">The scorer-only dilemma</text>
+<text x="772" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">max-score-picker: always the top score</text>
+<text x="772" y="206" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">→ a hot prefix piles onto one pod</text>
+<text x="772" y="234" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">weighted-random-picker: random by score</text>
+<text x="772" y="262" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">→ often lands cold, hits diluted</text>
+<rect x="752" y="336" width="416" height="210" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="772" y="366" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" text-anchor="start" font-weight="bold">The filter: sticky until saturated</text>
+<text x="772" y="398" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">narrow candidates to warm pods first</text>
+<text x="772" y="426" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">open everything when warm pods back up</text>
+<text x="772" y="454" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">after a break, an uncached-token load</text>
+<text x="772" y="482" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">scorer still credits cached tokens</text>
+<text x="772" y="510" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">do not add a weighted prefix scorer too</text>
+</svg>

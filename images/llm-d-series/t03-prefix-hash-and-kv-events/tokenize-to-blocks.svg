@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t03tok-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t03tok-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t03tok-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t03tok-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t03tok-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t03tok-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 1: From a request to token IDs to KV blocks</text>
+<rect x="32" y="90" width="270" height="250" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="167" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" text-anchor="middle" font-weight="bold">OpenAI request</text>
+<text x="52" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">"messages": [</text>
+<text x="52" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal"> {"role":"system",</text>
+<text x="52" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">  "content":"You are..."},</text>
+<text x="52" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal"> {"role":"user",</text>
+<text x="52" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">  "content":"Hi"}]</text>
+<rect x="352" y="90" width="250" height="250" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="477" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" text-anchor="middle" font-weight="bold">chat template</text>
+<text x="372" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">&lt;|im_start|&gt;system</text>
+<text x="372" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">You are...&lt;|im_end|&gt;</text>
+<text x="372" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">&lt;|im_start|&gt;user</text>
+<text x="372" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">Hi&lt;|im_end|&gt;</text>
+<text x="372" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">&lt;|im_start|&gt;assistant</text>
+<rect x="652" y="90" width="220" height="250" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="762" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" text-anchor="middle" font-weight="bold">tokenizer (illustrative)</text>
+<text x="672" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">151644, 8948,</text>
+<text x="672" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">198, 2610, 525,</text>
+<text x="672" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">...</text>
+<text x="672" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">151645, 198,</text>
+<text x="672" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">151644, 77091</text>
+<rect x="922" y="90" width="246" height="250" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1045" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Split into blocks</text>
+<rect x="946" y="148" width="198" height="34" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="1045" y="171" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="normal">block 0: 16 tokens</text>
+<rect x="946" y="192" width="198" height="34" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="1045" y="215" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="normal">block 1: 16 tokens</text>
+<rect x="946" y="236" width="198" height="34" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="1045" y="259" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#7a4cc2" text-anchor="middle" font-weight="normal">block 2: 16 tokens</text>
+<rect x="946" y="280" width="198" height="34" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="1045" y="303" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">partial tail: not cached</text>
+<line x1="302" y1="215" x2="350" y2="215" stroke="#1b1f2a" stroke-width="2.2" marker-end="url(#t03tok-solid)"/>
+<line x1="602" y1="215" x2="650" y2="215" stroke="#1b1f2a" stroke-width="2.2" marker-end="url(#t03tok-solid)"/>
+<line x1="872" y1="215" x2="920" y2="215" stroke="#1b1f2a" stroke-width="2.2" marker-end="url(#t03tok-solid)"/>
+<rect x="32" y="372" width="1136" height="160" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="52" y="404" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#c2362f" text-anchor="start" font-weight="bold">Why the router must tokenize too, and exactly like the model server</text>
+<text x="52" y="438" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">1. The model server caches KV by token ID, not by string. To query that cache you need the same IDs.</text>
+<text x="52" y="463" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">2. The chat template adds special tokens, role markers and tool schemas; a different template means different tokens.</text>
+<text x="52" y="488" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">3. One differing token changes every block key from that block on (chained hash, Figure 2): no reuse after it.</text>
+<text x="52" y="513" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">4. llm-d's answer: let vLLM render it (/v1/chat/completions/render), so tokens match exactly.</text>
+</svg>

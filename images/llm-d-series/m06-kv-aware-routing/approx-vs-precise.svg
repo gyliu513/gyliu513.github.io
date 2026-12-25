@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m06cmp-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="m06cmp-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m06cmp-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m06cmp-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="m06cmp-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="m06cmp-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 1: Approximate vs precise prefix routing</text>
+<rect x="32" y="80" width="553" height="490" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="52" y="112" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" text-anchor="start" font-weight="bold">Approximate (approx-prefix-cache-producer)</text>
+<rect x="62" y="136" width="493" height="64" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="82" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">token-producer: estimate backend</text>
+<text x="82" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">packs 4 bytes into 1 pseudo-token</text>
+<rect x="62" y="220" width="493" height="64" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="82" y="246" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">xxhash chain, 64-token blocks</text>
+<text x="82" y="270" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">unrelated to engine block boundaries</text>
+<rect x="62" y="304" width="493" height="64" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="82" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">per-pod LRU inside the EPP (31250 by default)</text>
+<text x="82" y="354" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">records "where I sent this prefix"</text>
+<rect x="62" y="388" width="493" height="64" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="82" y="414" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">written after scheduling (PreRequest);</text>
+<text x="82" y="438" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">removed if the request never ran</text>
+<line x1="308" y1="200" x2="308" y2="218" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m06cmp-blue)"/>
+<line x1="308" y1="284" x2="308" y2="302" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m06cmp-blue)"/>
+<line x1="308" y1="368" x2="308" y2="386" stroke="#2f4fd8" stroke-width="2.2" marker-end="url(#m06cmp-blue)"/>
+<text x="62" y="488" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">Dependencies: none</text>
+<text x="62" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start" font-weight="normal">Blind spot: still "hits" after the pod evicted it</text>
+<text x="62" y="544" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="normal">Default in: optimized-baseline guide</text>
+<rect x="615" y="80" width="553" height="490" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="635" y="112" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="start" font-weight="bold">Precise (precise-prefix-cache-producer)</text>
+<rect x="645" y="136" width="493" height="64" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="665" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">token-producer: vllm backend</text>
+<text x="665" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">calls /v1/*/render for real token IDs</text>
+<rect x="645" y="220" width="493" height="64" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="665" y="246" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">request-key chain, block size = vLLM --block-size</text>
+<text x="665" y="270" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">64 in the guide, algorithm xxh64</text>
+<rect x="645" y="304" width="493" height="64" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="665" y="330" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">kvblock.Index: block key → {pod, tier}</text>
+<text x="665" y="354" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">kept current by vLLM's ZMQ KV events</text>
+<rect x="645" y="388" width="493" height="64" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="665" y="414" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">speculative indexing: short-lived entry</text>
+<text x="665" y="438" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">after routing, TTL 2s until BlockStored</text>
+<line x1="891" y1="200" x2="891" y2="218" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m06cmp-green)"/>
+<line x1="891" y1="284" x2="891" y2="302" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m06cmp-green)"/>
+<line x1="891" y1="368" x2="891" y2="386" stroke="#0f8a77" stroke-width="2.2" marker-end="url(#m06cmp-green)"/>
+<text x="645" y="488" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="bold">Dependencies: render endpoint, ZMQ reach to every pod</text>
+<text x="645" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c2362f" text-anchor="start" font-weight="normal">Blind spot: blocks cached before subscribing (section 5)</text>
+<text x="645" y="544" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="normal">Default in: precise-prefix-cache-routing guide</text>
+</svg>

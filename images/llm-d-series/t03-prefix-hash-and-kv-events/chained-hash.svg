@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t03chain-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t03chain-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t03chain-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t03chain-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t03chain-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t03chain-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 2: Chained per-block hashing: a key encodes its whole prefix</text>
+<rect x="32" y="110" width="190" height="110" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="127" y="142" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="middle" font-weight="bold">Initial hash</text>
+<text x="127" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">H(seed, model)</text>
+<text x="127" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5b6475" text-anchor="middle" font-weight="normal">vLLM: NONE_HASH</text>
+<rect x="282" y="90" width="200" height="150" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="382" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Block 0</text>
+<text x="382" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens[0:16]</text>
+<text x="382" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">h0 = H(init,</text>
+<text x="382" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens, extra)</text>
+<line x1="222" y1="165" x2="280" y2="165" stroke="#7a4cc2" stroke-width="2.2" marker-end="url(#t03chain-purple)"/>
+<rect x="502" y="90" width="200" height="150" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="602" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Block 1</text>
+<text x="602" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens[16:32]</text>
+<text x="602" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">h1 = H(h0,</text>
+<text x="602" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens, extra)</text>
+<line x1="482" y1="165" x2="500" y2="165" stroke="#7a4cc2" stroke-width="2.2" marker-end="url(#t03chain-purple)"/>
+<rect x="722" y="90" width="200" height="150" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="822" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Block 2</text>
+<text x="822" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens[32:48]</text>
+<text x="822" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">h2 = H(h1,</text>
+<text x="822" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens, extra)</text>
+<line x1="702" y1="165" x2="720" y2="165" stroke="#7a4cc2" stroke-width="2.2" marker-end="url(#t03chain-purple)"/>
+<rect x="942" y="90" width="200" height="150" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="1042" y="120" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#7a4cc2" text-anchor="middle" font-weight="bold">Block 3</text>
+<text x="1042" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens[48:64]</text>
+<text x="1042" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">h3 = H(h2,</text>
+<text x="1042" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tokens, extra)</text>
+<line x1="922" y1="165" x2="940" y2="165" stroke="#7a4cc2" stroke-width="2.2" marker-end="url(#t03chain-purple)"/>
+<text x="32" y="290" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" text-anchor="start" font-weight="normal">extra = LoRA name, multimodal content hashes, cache_salt (block 0 only)</text>
+<rect x="32" y="320" width="1136" height="210" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="52" y="352" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b1f2a" text-anchor="start" font-weight="bold">What one changed token does</text>
+<text x="52" y="400" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">Request A</text>
+<text x="52" y="460" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b1f2a" text-anchor="start" font-weight="normal">Request B</text>
+<rect x="182" y="378" width="120" height="36" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="242" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="normal">h0</text>
+<rect x="182" y="438" width="120" height="36" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="242" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="normal">h0</text>
+<rect x="332" y="378" width="120" height="36" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="392" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="normal">h1</text>
+<rect x="332" y="438" width="120" height="36" rx="6" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="392" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle" font-weight="normal">h1'</text>
+<rect x="482" y="378" width="120" height="36" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="542" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="normal">h2</text>
+<rect x="482" y="438" width="120" height="36" rx="6" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="542" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle" font-weight="normal">h2'</text>
+<rect x="632" y="378" width="120" height="36" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="692" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7a4cc2" text-anchor="middle" font-weight="normal">h3</text>
+<rect x="632" y="438" width="120" height="36" rx="6" fill="#fde8e6" stroke="#c2362f" stroke-width="1.5"/>
+<text x="692" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c2362f" text-anchor="middle" font-weight="normal">h3'</text>
+<text x="392" y="500" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c2362f" text-anchor="middle" font-weight="normal">↑ one token differs inside block 1</text>
+<text x="812" y="392" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">Only h0 matches: prefix hit = 1 block.</text>
+<text x="812" y="418" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">h2 and h3 differ even with equal tokens,</text>
+<text x="812" y="444" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">which is exactly what causal</text>
+<text x="812" y="470" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">attention needs: block i depends on 0..i-1.</text>
+</svg>

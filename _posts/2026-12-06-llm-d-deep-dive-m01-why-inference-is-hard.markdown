@@ -136,7 +136,7 @@ schedulingProfiles:
 - [`prefix-cache-affinity-filter`](https://github.com/llm-d/llm-d-router/tree/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/filter/prefixcacheaffinity) narrows candidates to "sticky" instances with high prefix reuse, addressing sections 3.1 and 3.2. When those instances run hot, a saturation-aware override spreads load; its threshold, `peakPrefillThroughput`, depends on model and hardware and is measured with a calibration recipe.
 - [`token-load-scorer`](https://github.com/llm-d/llm-d-router/tree/c01ba3994606ac4f0d312386f4b95a3992f81c66/pkg/epp/framework/plugins/scheduling/scorer/tokenload) scores instances by the prefill tokens they are handling, addressing section 3.3.
 
-For more precision, switch to [precise prefix-cache routing](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/precise-prefix-cache-routing/README.md): the model servers publish KV events and the EPP maintains a fleet-wide KV index from real tokens and the event stream. M06 covers it.
+For more precision, switch to [precise prefix-cache routing](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/precise-prefix-cache-routing/README.md): the model servers publish KV events and the EPP maintains a fleet-wide KV index from real tokens and the event stream. [M06](/llm-d-series/m06-kv-aware-routing/) covers it.
 
 Keep the logical components separate from how they are deployed. The EPP, the scheduling plugins and metrics scraping have nothing to do with Kubernetes. On Kubernetes, the set of instances is defined by an InferencePool resource through label selectors and the gateway is configured with the Gateway API; those two are Kubernetes-specific. Without Kubernetes, the [no-kubernetes-deployment guide](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/no-kubernetes-deployment/README.md) uses a standalone Envoy plus the EPP's file-discovery plugin: the instance list lives in an `endpoints.yaml` that the EPP watches and hot-reloads.
 
@@ -144,7 +144,7 @@ Keep the logical components separate from how they are deployed. The EPP, the sc
 
 Prefix affinity and load balancing pull against each other. Sending every request with a given prefix to one instance can make that instance a hotspot; if one popular app's traffic all lands on a single GPU, a high hit rate does not save you. That is why the optimized-baseline filter has a saturation override and why precise routing also pairs an affinity filter with a load scorer. How to set the threshold and when to trade hit rate for balance are discussed in [M04](/llm-d-series/m04-router-epp/).
 
-Approximate prefix routing only remembers what it sent where; it does not know what an instance actually evicted, and under memory pressure its view drifts from reality. Precise routing fixes that at the cost of a render service and a ZMQ event stream. T03 and M06 go through the trade-off.
+Approximate prefix routing only remembers what it sent where; it does not know what an instance actually evicted, and under memory pressure its view drifts from reality. Precise routing fixes that at the cost of a render service and a ZMQ event stream. [T03](/llm-d-series/t03-prefix-hash-and-kv-events/) and M06 go through the trade-off.
 
 The experiment in this article runs on a simulator, so its numbers show the trend only. On real GPUs, saved prefill compute turns into capacity for more requests; throughput and tail-latency gains have to be measured for a specific model and hardware with tools such as [llm-d-benchmark](https://github.com/llm-d/llm-d-benchmark/tree/8390501eca29829fc3da4927b14e1624b3df86cb).
 
@@ -238,6 +238,7 @@ Change a few parameters to see the pattern. Raise `--kv-cache-size` to 4096 so o
 | Which components does one request pass through? | [M03 The journey of one request](/llm-d-series/m03-request-journey/) |
 | Which pod gets a request, and how is it scored? | [M04 Which pod gets the request: the Router and EPP](/llm-d-series/m04-router-epp/) |
 | How does one endpoint serve many models? | [M05 One endpoint, many models: the IPP](/llm-d-series/m05-payload-processor/) |
+| How do we know which pod caches which prefix? | [T03 Tokenizers, prefix hashing and ZMQ event streams](/llm-d-series/t03-prefix-hash-and-kv-events/), [M06 KV-cache-aware routing](/llm-d-series/m06-kv-aware-routing/) |
 
 ## 9. Further reading
 

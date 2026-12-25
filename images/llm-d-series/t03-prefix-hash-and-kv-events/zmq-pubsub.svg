@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t03zmq-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f2a"/></marker>
+<marker id="t03zmq-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t03zmq-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t03zmq-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4cc2"/></marker>
+<marker id="t03zmq-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+<marker id="t03zmq-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+</defs>
+<text x="32" y="46" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" text-anchor="start" font-weight="bold">Figure 3: vLLM publishes KV events over ZMQ PUB/SUB; the EPP subscribes per pod</text>
+<rect x="32" y="90" width="360" height="170" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="52" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="start" font-weight="bold">vLLM Pod A</text>
+<text x="52" y="160" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">KV cache</text>
+<text x="52" y="182" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">manager</text>
+<rect x="172" y="140" width="200" height="52" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="272" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">PUB bind</text>
+<text x="272" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tcp://*:5556</text>
+<rect x="172" y="200" width="200" height="52" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="272" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">ROUTER (replay)</text>
+<text x="272" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tcp://*:5559</text>
+<rect x="32" y="290" width="360" height="170" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="52" y="322" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" text-anchor="start" font-weight="bold">vLLM Pod B</text>
+<text x="52" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">KV cache</text>
+<text x="52" y="382" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" text-anchor="start" font-weight="normal">manager</text>
+<rect x="172" y="340" width="200" height="52" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="272" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">PUB bind</text>
+<text x="272" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tcp://*:5556</text>
+<rect x="172" y="400" width="200" height="52" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="272" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">ROUTER (replay)</text>
+<text x="272" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">tcp://*:5559</text>
+<rect x="560" y="90" width="320" height="370" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="720" y="124" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" text-anchor="middle" font-weight="bold">EPP (llm-d Router)</text>
+<rect x="584" y="146" width="272" height="60" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="720" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">SUB → Pod A</text>
+<text x="720" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">filter: kv@</text>
+<rect x="584" y="216" width="272" height="60" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="720" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">SUB → Pod B</text>
+<text x="720" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">filter: kv@</text>
+<rect x="584" y="292" width="272" height="66" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="720" y="318" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">kvevents.Pool</text>
+<text x="720" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">sharded per pod, in order</text>
+<rect x="584" y="374" width="272" height="66" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="720" y="400" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">kvblock.Index</text>
+<text x="720" y="422" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="normal">block key → pods</text>
+<line x1="720" y1="358" x2="720" y2="372" stroke="#1b1f2a" stroke-width="2.2" marker-end="url(#t03zmq-solid)"/>
+<line x1="720" y1="276" x2="720" y2="290" stroke="#1b1f2a" stroke-width="2.2" marker-end="url(#t03zmq-solid)"/>
+<path d="M 372 166 C 470 166, 480 176, 582 176" fill="none" stroke="#0f8a77" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#t03zmq-green)"/>
+<path d="M 372 366 C 480 366, 470 246, 582 246" fill="none" stroke="#0f8a77" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#t03zmq-green)"/>
+<text x="470" y="156" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0f8a77" text-anchor="middle" font-weight="normal">KV events</text>
+<path d="M 584 262 C 520 330, 470 426, 374 426" fill="none" stroke="#2f4fd8" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#t03zmq-blue)"/>
+<text x="500" y="440" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#2f4fd8" text-anchor="middle" font-weight="normal">replay on gap</text>
+<rect x="920" y="90" width="248" height="370" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="1044" y="122" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" text-anchor="middle" font-weight="bold">One message = 3 frames</text>
+<rect x="940" y="140" width="208" height="64" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1044" y="164" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">frame 0: topic</text>
+<text x="1044" y="186" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">kv@ip:port@model</text>
+<rect x="940" y="214" width="208" height="64" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1044" y="238" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">frame 1: seq</text>
+<text x="1044" y="260" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">uint64 big-endian</text>
+<rect x="940" y="288" width="208" height="152" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1044" y="312" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">frame 2: msgpack batch</text>
+<text x="1044" y="333" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">[ts, events,</text>
+<text x="1044" y="354" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal"> dp_rank]</text>
+<text x="1044" y="375" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">BlockStored</text>
+<text x="1044" y="396" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">BlockRemoved</text>
+<text x="1044" y="417" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" text-anchor="middle" font-weight="normal">AllBlocksCleared</text>
+<rect x="32" y="490" width="1136" height="124" rx="10" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="52" y1="522" x2="102" y2="522" stroke="#0f8a77" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="112" y="527" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">dashed: events / control (not request data)</text>
+<rect x="560" y="509" width="42" height="22" rx="5" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.2"/>
+<text x="581" y="525" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" text-anchor="middle" font-weight="bold">K8s</text>
+<text x="612" y="527" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" text-anchor="start" font-weight="normal">pod discovery comes from K8s or from a file-discovery endpoints file</text>
+<text x="52" y="562" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">Each pod binds, the EPP connects: every EPP replica can subscribe to every pod (pod discovery mode).</text>
+<text x="52" y="588" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" text-anchor="start" font-weight="normal">The old centralized mode (EPP binds, pods connect) trusts the topic for identity and is deprecated.</text>
+</svg>
