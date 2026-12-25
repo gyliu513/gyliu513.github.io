@@ -56,3 +56,15 @@ articles:
   part: Part 3 Core Components
   url: /llm-d-series/m05-payload-processor/
   published_at: 2026-12-19 11:27:00 -0500
+- id: T03
+  title: Tokenizers, prefix hashing and ZMQ event streams
+  type: Topic
+  part: Part 3 Core Components
+  url: /llm-d-series/t03-prefix-hash-and-kv-events/
+  published_at: 2026-12-24 21:58:00 -0500
+- id: M06
+  title: KV-cache-aware routing
+  type: Main line
+  part: Part 3 Core Components
+  url: /llm-d-series/m06-kv-aware-routing/
+  published_at: 2026-12-24 21:57:00 -0500

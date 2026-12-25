@@ -156,6 +156,10 @@ Metrics tell the EPP how much KV an instance uses, not which prefixes it holds. 
 
 The [KV indexer](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/docs/architecture/kv-management/kv-indexer.md) inside the EPP subscribes to these events and keeps a fleet-wide "block → pods" view. Events can be delivered two ways: centralized (every instance connects to one address the EPP binds) or pod discovery (each instance binds its own port and the EPP finds and subscribes to each one through Kubernetes label selectors). Pod discovery is Kubernetes-only; outside Kubernetes, use the centralized mode. SGLang publishes the same three event types when started with `--enable-kv-cache-events` and `--kv-events-config`.
 
+### 4.3 Render endpoints
+
+To compute block hashes for a request you need exactly the token IDs the model server will see, which means applying the chat template and tokenizing. vLLM provides `/v1/completions/render` and `/v1/chat/completions/render`, which render and tokenize without running inference, and `vllm launch render <model>` starts a GPU-less render server. The EPP's `token-producer` plugin calls them for token IDs and hands them to `precise-prefix-cache-producer`, which queries the KV index. [T03](/llm-d-series/t03-prefix-hash-and-kv-events/) and [M06](/llm-d-series/m06-kv-aware-routing/) go into the details.
+
 ### 4.5 Endpoint plugins: llm-d-api-extensions
 
 Everything above is built into vLLM. llm-d also wants information vLLM core does not expose: how the server was launched, what hardware it runs on, how large the KV cache turned out after profiling. [llm-d-api-extensions](https://github.com/llm-d/llm-d-api-extensions/blob/ef39afc0b28024347a420c513427ea1d706076b2/README.md) adds this without patching vLLM by using vLLM's [endpoint plugin framework](https://docs.vllm.ai/en/latest/design/endpoint_plugins/): a Python package registers plugin classes under the `vllm.endpoint_plugins` entry point and vLLM mounts their routes at startup. Plugins are off by default; only those named in the `VLLM_PLUGINS` environment variable load.
@@ -249,7 +253,7 @@ Each observation matches a property from section 2.4. The second request hit 912
 - Continuous batching keeps the GPU full every step; chunked prefill uses a token budget so long prefills do not stall decode.
 - vLLM hands its internal state to upper layers through metrics, KV events, render endpoints, KV connectors and endpoint plugins, and llm-d's routing, P/D disaggregation, tiered KV and autoscaling are built on those interfaces.
 
-Main-line articles that depend on this one: [M01 Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/), [M04 The Router and EPP](/llm-d-series/m04-router-epp/).
+Main-line articles that depend on this one: [M01 Why LLM serving is hard](/llm-d-series/m01-why-inference-is-hard/), [M04 The Router and EPP](/llm-d-series/m04-router-epp/), [M06 KV-cache-aware routing](/llm-d-series/m06-kv-aware-routing/).
 
 ## 7. Further reading
 
