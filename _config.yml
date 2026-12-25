@@ -26,6 +26,8 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://gyliu513.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: gyliu513
 github_username:  gyliu513
+webmaster_verifications:
+  bing: F6FA6F817A73899797205CE68BC83D0F   # Bing Webmaster Tools ownership; keep
 goatcounter: gyliu513   # page views: https://gyliu513.goatcounter.com (private); see _includes/analytics.html
 
 # Build settings
