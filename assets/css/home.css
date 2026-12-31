@@ -164,11 +164,12 @@
   border: 0;
 }
 
+/* Fill the same width as the header so the page has no extra side margins. */
 .docs-layout.home-layout {
   grid-template-columns: 300px minmax(0, 1fr);
-  gap: 56px;
-  max-width: 1240px;
-  margin: 0 auto;
+  gap: 48px;
+  max-width: none;
+  margin: 0;
 }
 
 .home-layout .docs-sidebar {
@@ -178,7 +179,7 @@
 }
 
 .home-main {
-  max-width: 820px;
+  max-width: none;
   font-family: var(--font-sans);
   color: var(--ink);
 }
