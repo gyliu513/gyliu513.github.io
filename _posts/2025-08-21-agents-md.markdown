@@ -4,6 +4,7 @@ title:  "AGENTS.md: The README Your AI Coding Agents Actually Read"
 date:   2025-08-21 08:17:10 -0400
 categories: jekyll update
 tag: [Agents, Coding]
+tags: [agents, ai-engineering, developer-tools]
 ---
 
 > **TL;DR**: `AGENTS.md` is a simple, open Markdown file you add to your repo to give AI coding agents the exact build, test, and contribution instructions they need—without cluttering your human-facing README.

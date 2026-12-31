@@ -4,6 +4,7 @@ title:  "ArgoCD Metrics Collection with Kubernetes KIND Cluster"
 date:   2024-05-13 23:17:10 -0400
 categories: jekyll update
 tag: argoCD Kubernetes KIND
+tags: [gitops, kubernetes, metrics, monitoring]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

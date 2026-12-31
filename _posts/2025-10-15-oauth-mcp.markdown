@@ -4,6 +4,7 @@ title:  "No More Tokens: Why Every Hosted MCP Server Needs OAuth"
 date:   2025-10-15 08:17:10 -0400
 categories: jekyll update
 tag: [oauth, mcp]
+tags: [mcp, security]
 ---
 
 ## The Problem: Tokens Don’t Scale

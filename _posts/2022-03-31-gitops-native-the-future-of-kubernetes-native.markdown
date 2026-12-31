@@ -4,6 +4,7 @@ title:  "GitOps Native: The future of Kubernetes Native"
 date:   2022-03-31 15:17:10 -0400
 categories: jekyll update
 tag: GitOps
+tags: [gitops, kubernetes, cloud-native]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

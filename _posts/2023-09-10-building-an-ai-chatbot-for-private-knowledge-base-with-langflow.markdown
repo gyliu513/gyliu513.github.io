@@ -4,6 +4,7 @@ title:  "Building an AI ChatBot for Private Knowledge Base with LangFlow"
 date:   2023-09-10 08:17:10 -0400
 categories: jekyll update
 tag: langflow
+tags: [langflow, langchain, rag]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

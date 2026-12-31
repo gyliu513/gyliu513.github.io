@@ -4,6 +4,7 @@ title:  "From MCP to A2A: Advancing Agent Evaluation"
 date:   2025-04-14 08:17:10 -0400
 categories: jekyll update
 tag: A2A
+tags: [mcp, a2a, agents]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

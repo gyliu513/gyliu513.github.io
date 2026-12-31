@@ -4,6 +4,7 @@ title:  "Query Language with Observability: Today and Tomorrow"
 date:   2024-12-12 08:17:10 -0400
 categories: jekyll update
 tag: QLS
+tags: [observability, cloud-native, community]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

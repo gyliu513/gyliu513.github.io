@@ -4,6 +4,7 @@ title:  "Instana Observability for watsonx.ai and CrewAI integration"
 date:   2024-10-22 08:17:10 -0400
 categories: jekyll update
 tag: crewai
+tags: [observability, agents, opentelemetry, tracing]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

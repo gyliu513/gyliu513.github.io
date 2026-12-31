@@ -6,6 +6,8 @@
      year and the year of the current post start open.
   The current page is highlighted with aria-current="page". No JavaScript is needed; the small
   script below only collapses the list on narrow screens and scrolls the current item into view.
+  On the home page nothing is highlighted, the series group starts open, and the outer title
+  can be set by passing title="All posts" to the include.
 {%- endcomment -%}
 {%- assign series = site.data.llm_d_series -%}
 {%- assign series_home = series.home | default: "/llm-d-series/" -%}
@@ -16,14 +18,16 @@
 {%- endfor -%}
 
 {%- if page.layout == "home" -%}
-  {%- assign active_url = site.posts.first.url -%}
+  {%- assign active_url = "" -%}
 {%- else -%}
   {%- assign active_url = page.url -%}
 {%- endif -%}
 
 {%- assign active_key = "|" | append: active_url | append: "|" -%}
 {%- assign active_prefix = active_url | slice: 0, series_prefix_len -%}
-{%- if active_prefix == series_home or series_urls contains active_key -%}
+{%- if page.layout == "home" -%}
+  {%- assign in_series = true -%}
+{%- elsif active_prefix == series_home or series_urls contains active_key -%}
   {%- assign in_series = true -%}
 {%- else -%}
   {%- assign in_series = false -%}
@@ -46,7 +50,7 @@
 
 <aside class="docs-sidebar sb" aria-label="Posts">
   <details class="docs-sidebar-toggle" open>
-    <summary class="docs-sidebar-title">Posts</summary>
+    <summary class="docs-sidebar-title">{{ include.title | default: "Posts" }}</summary>
 
     <details class="sb-group sb-series"{% if in_series %} open{% endif %}>
       <summary class="sb-group-title">{{ series.series | default: "llm-d Deep Dive" }} <span class="sb-count">{{ series.articles | size }}</span></summary>

@@ -4,6 +4,7 @@ title:  "Using a Serverless Model to Reduce Footprint for Your Kubernetes/OpenSh
 date:   2021-07-06 23:17:10 -0400
 categories: jekyll update
 tag: serverless footprint
+tags: [kubernetes, serverless, operators, cloud-native]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

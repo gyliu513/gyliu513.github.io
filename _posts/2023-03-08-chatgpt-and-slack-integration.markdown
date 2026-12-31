@@ -4,6 +4,7 @@ title:  "ChatGPT and Slack Integration"
 date:   2023-03-08 11:17:10 -0400
 categories: jekyll update
 tag: ChatGPT
+tags: [openai, python, ai-engineering]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

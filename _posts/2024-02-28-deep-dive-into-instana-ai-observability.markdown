@@ -4,6 +4,7 @@ title:  "Deep Dive into Instana AI Observability"
 date:   2024-02-28 08:17:10 -0400
 categories: jekyll update
 tag: GenAI
+tags: [observability, opentelemetry, tracing, metrics]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

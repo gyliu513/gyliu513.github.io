@@ -4,6 +4,7 @@ title:  "Mastering Drizzle ORM: A TypeScript-First Database Toolkit"
 date:   2025-08-12 08:17:10 -0400
 categories: jekyll update
 tag: [Drizzle, DB]
+tags: [developer-tools, typescript]
 ---
 
 In today's fast-paced development environment, working with databases efficiently is crucial. Whether you're building traditional web applications or AI-powered agents that need persistent memory, a reliable database layer is essential. Enter Drizzle ORM, a lightweight, type-safe, and developer-friendly ORM for TypeScript that's gaining popularity for its simplicity and performance. If you want your AI agents to have memory across sessions or maintain state, you'll need a database solution like Drizzle to store and retrieve that information efficiently. This blog post will explore what Drizzle is, how to use it, and demonstrate a complete end-to-end example.

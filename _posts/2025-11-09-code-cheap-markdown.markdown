@@ -4,6 +4,7 @@ title:  "Code is Cheap, Show Me the Markdown"
 date:   2025-11-09 08:17:10 -0400
 categories: jekyll update
 tag: [SpecKit]
+tags: [ai-engineering, agents]
 ---
 
 > "Talk is cheap, show me the code." — Linus Torvalds  

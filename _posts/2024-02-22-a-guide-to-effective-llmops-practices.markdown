@@ -4,6 +4,7 @@ title:  "A Guide to Effective LLMOps Practices"
 date:   2024-02-22 08:17:10 -0400
 categories: jekyll update
 tag: llmops
+tags: [ai-engineering, observability, monitoring]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

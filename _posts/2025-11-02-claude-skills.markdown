@@ -4,6 +4,7 @@ title:  "Claude Skills: A Deep Dive into Anthropic's Agent Framework"
 date:   2025-11-02 08:17:10 -0400
 categories: jekyll update
 tag: [ClaudeSkills]
+tags: [agents, ai-engineering]
 ---
 
 ## Introduction

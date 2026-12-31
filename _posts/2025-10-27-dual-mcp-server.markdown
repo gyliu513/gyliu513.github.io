@@ -4,6 +4,7 @@ title:  "The Dual MCP Architecture: Bridging External AI and Internal Intelligen
 date:   2025-10-27 08:17:10 -0400
 categories: jekyll update
 tag: [MCP]
+tags: [mcp, agents]
 ---
 
 ## Introduction

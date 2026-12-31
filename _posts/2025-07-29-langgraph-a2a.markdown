@@ -4,6 +4,7 @@ title:  "Building Intelligent Agents with LangGraph and A2A Protocol: A Comprehe
 date:   2025-07-29 08:17:10 -0400
 categories: jekyll update
 tag: LangGraph
+tags: [langgraph, a2a, agents]
 ---
 
 # Building Intelligent Agents with LangGraph and A2A Protocol: A Comprehensive Guide

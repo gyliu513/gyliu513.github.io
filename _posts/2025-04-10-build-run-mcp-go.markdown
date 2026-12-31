@@ -4,6 +4,7 @@ title:  "Build and Run a Go MCP Server in 5Mins"
 date:   2025-04-10 08:17:10 -0400
 categories: jekyll update
 tag: MCP-GO
+tags: [mcp, go]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

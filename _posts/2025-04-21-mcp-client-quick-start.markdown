@@ -4,6 +4,7 @@ title:  "MCP Client Quick Start"
 date:   2025-04-21 08:17:10 -0400
 categories: jekyll update
 tag: MCP
+tags: [mcp, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

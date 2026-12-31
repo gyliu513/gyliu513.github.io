@@ -4,6 +4,7 @@ title:  "Next Generation Agentic Proxy: The Rise of MCP/Agent Gateway for AI Age
 date:   2025-09-03 08:17:10 -0400
 categories: jekyll update
 tag: [Agent, MCP, Gateway, Next Generation]
+tags: [mcp, a2a, agents]
 ---
 
 # Next Generation Agentic Proxy: The Rise of MCP/Agent Gateway for AI Agents and MCP Servers

@@ -4,6 +4,7 @@ title:  "The Next Wave of Generative AI: Trends Shaping the Future"
 date:   2025-02-01 08:17:10 -0400
 categories: jekyll update
 tag: GenAI
+tags: [ai-engineering, agents, open-source]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

@@ -4,6 +4,7 @@ title:  "FastMCP 2.0 Quick Start"
 date:   2025-06-08 08:17:10 -0400
 categories: jekyll update
 tag: FastMCP
+tags: [mcp, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

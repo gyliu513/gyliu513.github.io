@@ -4,6 +4,7 @@ title:  "Building an Intelligent Agent Orchestrator with LangGraph and Ollama"
 date:   2025-10-02 08:17:10 -0400
 categories: jekyll update
 tag: [langgraph, ollam, orchestration]
+tags: [langgraph, agents, llm-inference]
 ---
 
 ## Introduction

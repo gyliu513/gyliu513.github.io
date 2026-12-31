@@ -4,6 +4,7 @@ title:  "The Future of Observability Is Open: A CNCF Perspective"
 date:   2025-03-27 08:17:10 -0400
 categories: jekyll update
 tag: OpenTelemetry
+tags: [observability, opentelemetry, cloud-native, community]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

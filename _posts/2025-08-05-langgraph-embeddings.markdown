@@ -4,6 +4,7 @@ title:  "Building an Intelligent RAG Agent with LangGraph: A Deep Dive into Embe
 date:   2025-08-05 08:17:10 -0400
 categories: jekyll update
 tag: LangGraph
+tags: [langgraph, agents, rag]
 ---
 
 In the rapidly evolving landscape of AI, the ability to create intelligent agents that can understand context, retrieve relevant information, and maintain meaningful conversations is becoming increasingly important. This blog post explores how to build a sophisticated Retrieval-Augmented Generation (RAG) agent using LangGraph, combining the power of vector embeddings with conversational AI.

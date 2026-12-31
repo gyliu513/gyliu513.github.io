@@ -4,6 +4,7 @@ title:  "Deep Dive into OpenTelemetry Baggage: A New Signal Beyond Traces, Metri
 date:   2024-12-30 08:17:10 -0400
 categories: jekyll update
 tag: Baggage
+tags: [opentelemetry, tracing, observability]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

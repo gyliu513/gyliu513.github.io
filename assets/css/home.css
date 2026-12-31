@@ -1,4 +1,4 @@
-/* Home page (_layouts/home.html) and archive (/archive/).
+/* Home page (_layouts/home.html), archive (/archive/) and tags (/tags/).
    Colors and fonts come only from the variables in theme.css. */
 
 .home {
@@ -16,191 +16,6 @@
 .home a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-/* ---------- Hero ---------- */
-
-.home-hero {
-  display: flex;
-  align-items: flex-start;
-  gap: 32px;
-  padding: 24px 0 48px;
-}
-
-.home-avatar {
-  flex: 0 0 auto;
-  width: 112px;
-  height: 112px;
-  border-radius: 50%;
-  border: 1px solid var(--rule);
-  background: var(--bg-soft);
-  object-fit: cover;
-}
-
-.home-hero-text {
-  min-width: 0;
-}
-
-.home .home-name {
-  margin: 0 0 6px;
-  font-size: 2.25rem;
-  line-height: 1.15;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  color: var(--ink-strong);
-}
-
-.home-role {
-  margin: 0 0 14px;
-  font-size: 1rem;
-  color: var(--muted);
-}
-
-.home-intro {
-  margin: 0 0 20px;
-  max-width: 62ch;
-  font-size: 1.125rem;
-  line-height: 1.6;
-  color: var(--ink);
-}
-
-.home-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.home-links li {
-  margin: 0;
-}
-
-.home-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  font-size: 0.875rem;
-  line-height: 1.4;
-  color: var(--ink);
-  background: var(--bg);
-}
-
-.home-links a:hover,
-.home-links a:focus-visible {
-  border-color: var(--accent);
-  color: var(--accent);
-  text-decoration: none;
-}
-
-.home-links svg {
-  width: 14px;
-  height: 14px;
-  fill: currentColor;
-  flex: 0 0 auto;
-}
-
-/* ---------- Series card ---------- */
-
-.home-series {
-  margin: 0 0 56px;
-  padding: 28px 32px;
-  background: var(--bg-soft);
-  border: 1px solid var(--rule);
-  border-radius: 10px;
-}
-
-.home-kicker {
-  margin: 0 0 6px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.home .home-series-title {
-  margin: 0 0 8px;
-  font-size: 1.5rem;
-  line-height: 1.25;
-  font-weight: 700;
-}
-
-.home .home-series-title a {
-  color: var(--ink-strong);
-}
-
-.home-series-pitch {
-  margin: 0 0 6px;
-  font-size: 1.0625rem;
-  line-height: 1.55;
-  color: var(--ink);
-}
-
-.home-series-meta {
-  margin: 0 0 18px;
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
-.home-series-latest {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 12px;
-  margin: 0 0 18px;
-  padding: 14px 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
-}
-
-.home-series-label {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.home-series-latest a {
-  font-weight: 600;
-  color: var(--ink-strong);
-}
-
-.home-series-id {
-  font-family: var(--font-mono);
-  font-size: 0.875em;
-  font-weight: 600;
-  color: var(--accent);
-}
-
-.home-series-date {
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
-.home-series-cta {
-  margin: 0;
-}
-
-.home-series-cta a {
-  display: inline-block;
-  padding: 7px 16px;
-  border-radius: 6px;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--bg);
-  background: var(--accent);
-}
-
-.home-series-cta a:hover,
-.home-series-cta a:focus-visible {
-  text-decoration: none;
-  opacity: 0.9;
 }
 
 /* ---------- Post lists (home and archive) ---------- */
@@ -306,18 +121,14 @@
 
 /* ---------- Motion ---------- */
 
-.home-links a,
 .home .post-index-title a,
-.home a.post-index-title,
-.home-series-cta a {
-  transition: color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+.home a.post-index-title {
+  transition: color 0.15s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-links a,
   .home .post-index-title a,
-  .home a.post-index-title,
-  .home-series-cta a {
+  .home a.post-index-title {
     transition: none;
   }
 }
@@ -325,34 +136,6 @@
 /* ---------- Small screens ---------- */
 
 @media (max-width: 640px) {
-  .home-hero {
-    flex-direction: column;
-    gap: 18px;
-    padding: 8px 0 36px;
-  }
-
-  .home-avatar {
-    width: 96px;
-    height: 96px;
-  }
-
-  .home .home-name {
-    font-size: 1.875rem;
-  }
-
-  .home-intro {
-    font-size: 1.0625rem;
-  }
-
-  .home-series {
-    margin-bottom: 44px;
-    padding: 22px 20px;
-  }
-
-  .home .home-series-title {
-    font-size: 1.3125rem;
-  }
-
   .post-index-compact .post-index-item {
     display: block;
   }
@@ -364,3 +147,271 @@
 
 /* Pages that opt out of the sidebar and TOC (sidebar: false). */
 .docs-layout.no-sidebar { display: block; max-width: 1040px; margin: 0 auto; }
+
+/* ==================================================================
+   Home page: "All posts" list on the left, feed of newest posts on the right
+   ================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.docs-layout.home-layout {
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 56px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.home-layout .docs-sidebar {
+  height: calc(100vh - 32px);
+  padding-right: 12px;
+  border-right: 1px solid var(--rule);
+}
+
+.home-main {
+  max-width: 820px;
+  font-family: var(--font-sans);
+  color: var(--ink);
+}
+
+.home-main a { text-decoration: none; }
+
+/* Top block: one-line intro and the series link */
+.home-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 4px 0 20px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.home-tagline {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.home-series-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.home-series-count {
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.home-series-link:hover .home-series-name,
+.home-series-link:focus-visible .home-series-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Feed items */
+.feed-item {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.home-main .feed-title {
+  margin: 0 0 6px;
+  font-size: 1.625rem;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+.home-main .feed-title a {
+  color: var(--ink-strong);
+}
+
+.home-main .feed-title a:hover,
+.home-main .feed-title a:focus-visible {
+  color: var(--ink-strong);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+.feed-meta {
+  margin: 0 0 14px;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.feed-meta span[aria-hidden] { margin: 0 6px; }
+
+.feed-preview {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.feed-preview p { margin: 0 0 12px; }
+.feed-preview p:last-child { margin-bottom: 0; }
+
+.feed-preview a {
+  color: var(--accent);
+}
+
+.feed-preview a:hover,
+.feed-preview a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.feed-preview code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--code-bg);
+  border: 0;
+}
+
+.feed-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-top: 18px;
+}
+
+.feed-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.feed-tags-label {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  margin-right: 2px;
+}
+
+.tag-chip {
+  display: inline-block;
+  padding: 1px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--accent);
+  background: var(--bg);
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+a.tag-chip:hover,
+a.tag-chip:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  text-decoration: none;
+}
+
+.feed-more {
+  margin-left: auto;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.feed-more:hover,
+.feed-more:focus-visible,
+.feed-older a:hover,
+.feed-older a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.feed-older {
+  margin: 28px 0 8px;
+}
+
+.feed-older a {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tag-chip { transition: none; }
+}
+
+/* Laptop: the shared docs-layout rule at 1200px would shrink the list; keep it at 300px */
+@media screen and (max-width: 1200px) {
+  .docs-layout.home-layout { grid-template-columns: 300px minmax(0, 1fr); gap: 40px; }
+}
+
+/* Narrow: one column, "All posts" collapses into a box above the feed */
+@media screen and (max-width: 900px) {
+  .docs-layout.home-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .home-layout .docs-sidebar {
+    height: auto;
+    padding-right: 14px;
+    border-right: 1px solid var(--rule);
+  }
+  .feed-item { padding: 24px 0; }
+  .home-main .feed-title { font-size: 1.375rem; }
+}
+
+/* ==================================================================
+   Tags page (/tags/)
+   ================================================================== */
+
+.tags-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 40px;
+  padding: 0;
+  list-style: none;
+}
+
+.tags-cloud li { margin: 0; }
+
+.tag-chip .tag-count {
+  margin-left: 4px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tag-section {
+  margin-bottom: 36px;
+  scroll-margin-top: 16px;
+}
+
+.home .tag-section .home-section-title .tag-count {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.tag-section:target .home-section-title {
+  color: var(--accent);
+}

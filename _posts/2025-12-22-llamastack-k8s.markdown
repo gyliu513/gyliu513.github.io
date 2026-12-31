@@ -5,6 +5,7 @@ title:  "From Containers to Intelligence: Is LlamaStack the Kubernetes of LLMs?
 date:   2025-12-22 08:17:10 -0400
 categories: jekyll update
 tag: [llamastack]
+tags: [llamastack, kubernetes, cloud-native]
 ---
 
 Kubernetes became the default control plane for running software by standardizing *how* containers are deployed, scaled, and operated across environments.

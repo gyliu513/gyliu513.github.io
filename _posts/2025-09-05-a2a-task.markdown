@@ -4,6 +4,7 @@ title:  "Task in A2A Protocol: The Core Abstraction of Distributed AI Systems"
 date:   2025-09-05 08:17:10 -0400
 categories: jekyll update
 tag: [A2A, Task]
+tags: [a2a, agents]
 ---
 
 # Task in A2A Protocol: The Core Abstraction of Distributed AI Systems

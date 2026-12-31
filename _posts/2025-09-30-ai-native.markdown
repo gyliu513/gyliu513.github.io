@@ -4,6 +4,7 @@ title:  "From Cloud‑Native to AI‑Native"
 date:   2025-09-30 08:17:10 -0400
 categories: jekyll update
 tag: [AI-Native]
+tags: [cloud-native, agents, ai-engineering]
 ---
 
 **A Practical Playbook for Engineers, Platform Teams, and SREs**

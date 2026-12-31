@@ -4,6 +4,7 @@ title:  "From Chains to Graphs: How LangGraph and MCP Are Redefining the Future 
 date:   2025-04-12 08:17:10 -0400
 categories: jekyll update
 tag: LangGraph
+tags: [langchain, langgraph, mcp, agents]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
