@@ -1,0 +1,366 @@
+/* Home page (_layouts/home.html) and archive (/archive/).
+   Colors and fonts come only from the variables in theme.css. */
+
+.home {
+  max-width: 1040px;
+  margin: 0 auto;
+  font-family: var(--font-sans);
+  color: var(--ink);
+}
+
+.home a {
+  text-decoration: none;
+}
+
+.home a:hover,
+.home a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Hero ---------- */
+
+.home-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 24px 0 48px;
+}
+
+.home-avatar {
+  flex: 0 0 auto;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 1px solid var(--rule);
+  background: var(--bg-soft);
+  object-fit: cover;
+}
+
+.home-hero-text {
+  min-width: 0;
+}
+
+.home .home-name {
+  margin: 0 0 6px;
+  font-size: 2.25rem;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-strong);
+}
+
+.home-role {
+  margin: 0 0 14px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.home-intro {
+  margin: 0 0 20px;
+  max-width: 62ch;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-links li {
+  margin: 0;
+}
+
+.home-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.home-links a:hover,
+.home-links a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.home-links svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  flex: 0 0 auto;
+}
+
+/* ---------- Series card ---------- */
+
+.home-series {
+  margin: 0 0 56px;
+  padding: 28px 32px;
+  background: var(--bg-soft);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+}
+
+.home-kicker {
+  margin: 0 0 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.home .home-series-title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.home .home-series-title a {
+  color: var(--ink-strong);
+}
+
+.home-series-pitch {
+  margin: 0 0 6px;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.home-series-meta {
+  margin: 0 0 18px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.home-series-latest {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 0 0 18px;
+  padding: 14px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.home-series-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.home-series-latest a {
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+
+.home-series-id {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.home-series-date {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.home-series-cta {
+  margin: 0;
+}
+
+.home-series-cta a {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--bg);
+  background: var(--accent);
+}
+
+.home-series-cta a:hover,
+.home-series-cta a:focus-visible {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* ---------- Post lists (home and archive) ---------- */
+
+.home .home-section-title {
+  margin: 0 0 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+.post-index {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-index-item {
+  margin: 0;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.post-index-date {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.home .post-index-title {
+  margin: 0;
+  font-size: 1.1875rem;
+  line-height: 1.35;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.home .post-index-title a,
+.home a.post-index-title {
+  color: var(--ink-strong);
+}
+
+.home .post-index-title a:hover,
+.home a.post-index-title:hover,
+.home .post-index-title a:focus-visible,
+.home a.post-index-title:focus-visible {
+  color: var(--accent);
+}
+
+.post-index-summary {
+  margin: 6px 0 0;
+  max-width: 75ch;
+  font-size: 0.9688rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.home-more {
+  margin: 20px 0 0;
+}
+
+.home-more a {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* Archive: one line per post. */
+
+.archive-count {
+  margin: 0 0 32px;
+  color: var(--muted);
+}
+
+.archive-count a {
+  color: var(--accent);
+}
+
+.archive-year {
+  margin-bottom: 40px;
+}
+
+.post-index-compact .post-index-item {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.post-index-compact .post-index-date {
+  flex: 0 0 7.5em;
+  margin: 0;
+}
+
+.home a.post-index-title {
+  font-size: 1rem;
+  font-weight: 500;
+  min-width: 0;
+}
+
+/* ---------- Motion ---------- */
+
+.home-links a,
+.home .post-index-title a,
+.home a.post-index-title,
+.home-series-cta a {
+  transition: color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-links a,
+  .home .post-index-title a,
+  .home a.post-index-title,
+  .home-series-cta a {
+    transition: none;
+  }
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+  .home-hero {
+    flex-direction: column;
+    gap: 18px;
+    padding: 8px 0 36px;
+  }
+
+  .home-avatar {
+    width: 96px;
+    height: 96px;
+  }
+
+  .home .home-name {
+    font-size: 1.875rem;
+  }
+
+  .home-intro {
+    font-size: 1.0625rem;
+  }
+
+  .home-series {
+    margin-bottom: 44px;
+    padding: 22px 20px;
+  }
+
+  .home .home-series-title {
+    font-size: 1.3125rem;
+  }
+
+  .post-index-compact .post-index-item {
+    display: block;
+  }
+
+  .post-index-compact .post-index-date {
+    margin-bottom: 2px;
+  }
+}
+
+/* Pages that opt out of the sidebar and TOC (sidebar: false). */
+.docs-layout.no-sidebar { display: block; max-width: 1040px; margin: 0 auto; }

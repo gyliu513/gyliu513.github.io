@@ -1,0 +1,22 @@
+{%- comment -%}
+  Share-card image (Open Graph / Twitter). Cards are pre-rendered by
+  scripts/og/make_og_images.py into images/og/<key>.png, where <key> is
+  page.url without ".html", slashes turned into "-" and trimmed.
+  Pages without their own card use images/og/default.png.
+  Skipped when the page sets `image:` itself (jekyll-seo-tag handles that).
+{%- endcomment -%}
+{%- unless page.image -%}
+  {%- assign og_key = page.url | replace: ".html", "" | replace: "/", " " | strip | replace: " ", "-" -%}
+  {%- assign og_path = "/images/og/" | append: og_key | append: ".png" -%}
+  {%- assign og_hit = site.static_files | where: "path", og_path | first -%}
+  {%- unless og_hit -%}
+    {%- assign og_path = "/images/og/default.png" -%}
+  {%- endunless -%}
+  {%- assign og_url = og_path | absolute_url -%}
+<meta property="og:image" content="{{ og_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.title | default: site.title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ og_url }}">
+{%- endunless %}

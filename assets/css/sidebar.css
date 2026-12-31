@@ -1,0 +1,144 @@
+/* Left sidebar (post list). Loaded after custom.css and theme.css, so it overrides both.
+   Colors and fonts come only from the shared theme tokens. */
+
+.docs-sidebar.sb {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ink);
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+}
+
+/* Outer "Posts" title (a toggle only on narrow screens) */
+.sb .docs-sidebar-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+/* All summaries: custom disclosure marker, no native triangle */
+.sb summary {
+  list-style: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.sb summary::-webkit-details-marker { display: none; }
+.sb summary:focus-visible,
+.sb a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.sb .sb-group > summary::before,
+.sb .sb-year > summary::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 8px 0 2px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(-45deg);
+  transition: transform 0.15s ease;
+  opacity: 0.7;
+}
+.sb .sb-group[open] > summary::before,
+.sb .sb-year[open] > summary::before {
+  transform: translateY(-3px) rotate(45deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sb summary::before { transition: none; }
+}
+
+/* Group headers */
+.sb .sb-group { margin: 0 0 14px; }
+.sb .sb-group-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--ink-strong);
+  padding: 4px 2px;
+  margin: 0;
+}
+.sb .sb-group > summary.sb-group-title:hover { color: var(--accent); }
+.sb .sb-static {
+  padding: 4px 2px 6px;
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+
+.sb .sb-count {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Years inside "Other posts" */
+.sb .sb-year { margin: 0 0 4px; }
+.sb .sb-year > summary {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  padding: 3px 2px;
+}
+.sb .sb-year > summary:hover { color: var(--accent); }
+
+/* Item lists */
+.sb .sb-list {
+  list-style: none;
+  margin: 2px 0 6px;
+  padding: 0 0 0 8px;
+  border-left: 1px solid var(--rule);
+  margin-left: 5px;
+}
+.sb .sb-list li { margin: 0; }
+.docs-sidebar.sb .sb-list a {
+  display: block;
+  padding: 4px 8px;
+  margin-left: -9px;
+  border-left: 2px solid transparent;
+  border-radius: 0 4px 4px 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  background: none;
+}
+.docs-sidebar.sb .sb-list a:hover {
+  color: var(--accent);
+  background: var(--bg-soft);
+}
+.docs-sidebar.sb .sb-list a.active,
+.docs-sidebar.sb .sb-list a[aria-current="page"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+.docs-sidebar.sb .sb-list a.sb-home {
+  color: var(--muted);
+  font-size: 13px;
+}
+.docs-sidebar.sb .sb-list a.sb-home:hover { color: var(--accent); }
+.docs-sidebar.sb .sb-list a.sb-home[aria-current="page"] { color: var(--accent); }
+
+/* Narrow screens: the whole list collapses into a box above the post */
+@media screen and (max-width: 900px) {
+  .docs-sidebar.sb {
+    border-color: var(--rule);
+    background: var(--bg);
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .sb .docs-sidebar-title { margin: 0; padding: 2px 0; }
+  .sb .docs-sidebar-toggle > summary::after { color: var(--muted); }
+  .sb .docs-sidebar-toggle[open] > summary { margin-bottom: 10px; }
+  .docs-sidebar.sb .sb-list a { padding: 6px 8px; }
+}

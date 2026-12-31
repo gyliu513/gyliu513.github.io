@@ -1,40 +1,90 @@
 {%- comment -%}
-  Left column: every post, grouped by year, newest first. The year of the post being read
-  (or of the newest post, on the home page) starts open, and that post is highlighted.
+  Left column, two groups:
+  1. "llm-d Deep Dive": the published articles from _data/llm_d_series.yml, in reading order
+     (the file's order). Collapsed unless the current page belongs to the series.
+  2. "Other posts": every post outside the series, grouped by year, newest first. The newest
+     year and the year of the current post start open.
+  The current page is highlighted with aria-current="page". No JavaScript is needed; the small
+  script below only collapses the list on narrow screens and scrolls the current item into view.
 {%- endcomment -%}
+{%- assign series = site.data.llm_d_series -%}
+{%- assign series_home = series.home | default: "/llm-d-series/" -%}
+{%- assign series_prefix_len = series_home | size -%}
+{%- assign series_urls = "|" -%}
+{%- for a in series.articles -%}
+  {%- assign series_urls = series_urls | append: a.url | append: "|" -%}
+{%- endfor -%}
+
 {%- if page.layout == "home" -%}
   {%- assign active_url = site.posts.first.url -%}
-  {%- assign active_year = site.posts.first.date | date: "%Y" -%}
-{%- elsif page.layout == "post" -%}
-  {%- assign active_url = page.url -%}
-  {%- assign active_year = page.date | date: "%Y" -%}
 {%- else -%}
-  {%- assign active_url = "" -%}
-  {%- assign active_year = site.posts.first.date | date: "%Y" -%}
+  {%- assign active_url = page.url -%}
 {%- endif -%}
-{%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
-<aside class="docs-sidebar" aria-label="All posts">
+
+{%- assign active_key = "|" | append: active_url | append: "|" -%}
+{%- assign active_prefix = active_url | slice: 0, series_prefix_len -%}
+{%- if active_prefix == series_home or series_urls contains active_key -%}
+  {%- assign in_series = true -%}
+{%- else -%}
+  {%- assign in_series = false -%}
+{%- endif -%}
+
+{%- assign others = "" | split: "" -%}
+{%- for p in site.posts -%}
+  {%- assign p_key = "|" | append: p.url | append: "|" -%}
+  {%- assign p_prefix = p.url | slice: 0, series_prefix_len -%}
+  {%- unless p_prefix == series_home or series_urls contains p_key -%}
+    {%- assign others = others | push: p -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign years = others | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- assign newest_year = years.first.name -%}
+{%- assign active_year = "" -%}
+{%- if page.date and in_series == false -%}
+  {%- assign active_year = page.date | date: "%Y" -%}
+{%- endif -%}
+
+<aside class="docs-sidebar sb" aria-label="Posts">
   <details class="docs-sidebar-toggle" open>
-    <summary class="docs-sidebar-title">All posts</summary>
-    {%- for y in years %}
-    <details class="docs-year"{% if y.name == active_year %} open{% endif %}>
-      <summary>{{ y.name }} <span class="docs-count">{{ y.size }}</span></summary>
-      <ul>
-        {%- for p in y.items %}
-        <li><a href="{{ p.url | relative_url }}"{% if p.url == active_url %} class="active" aria-current="page"{% endif %}>{{ p.title | escape }}</a></li>
+    <summary class="docs-sidebar-title">Posts</summary>
+
+    <details class="sb-group sb-series"{% if in_series %} open{% endif %}>
+      <summary class="sb-group-title">{{ series.series | default: "llm-d Deep Dive" }} <span class="sb-count">{{ series.articles | size }}</span></summary>
+      <ul class="sb-list">
+        <li><a class="sb-home{% if active_url == series_home %} active{% endif %}" href="{{ series_home | relative_url }}"{% if active_url == series_home %} aria-current="page"{% endif %}>Series overview</a></li>
+        {%- for a in series.articles %}
+        {%- if a.id == "intro" -%}
+          {%- assign label = "Introduction" -%}
+        {%- else -%}
+          {%- assign label = a.id | append: " · " | append: a.title -%}
+        {%- endif %}
+        <li><a href="{{ a.url | relative_url }}"{% if a.url == active_url %} class="active" aria-current="page"{% endif %}>{{ label | escape }}</a></li>
         {%- endfor %}
       </ul>
     </details>
-    {%- endfor %}
+
+    <div class="sb-group sb-others">
+      <p class="sb-group-title sb-static">Other posts</p>
+      {%- for y in years %}
+      <details class="sb-year"{% if y.name == newest_year or y.name == active_year %} open{% endif %}>
+        <summary>{{ y.name }} <span class="sb-count">{{ y.size }}</span></summary>
+        <ul class="sb-list">
+          {%- for p in y.items %}
+          <li><a href="{{ p.url | relative_url }}"{% if p.url == active_url %} class="active" aria-current="page"{% endif %}>{{ p.title | escape }}</a></li>
+          {%- endfor %}
+        </ul>
+      </details>
+      {%- endfor %}
+    </div>
   </details>
 </aside>
 <script>
   (function () {
     var toggle = document.querySelector('.docs-sidebar-toggle');
     if (toggle && window.matchMedia('(max-width: 900px)').matches) toggle.removeAttribute('open');
-    // Scroll the post list (not the page) so the current post is visible, only if it is not already.
+    // Scroll the post list (not the page) so the current item is visible, only if it is not already.
     var side = document.querySelector('.docs-sidebar');
-    var active = side && side.querySelector('a.active');
+    var active = side && side.querySelector('a[aria-current="page"]');
     if (active && side.scrollHeight > side.clientHeight) {
       var top = active.getBoundingClientRect().top - side.getBoundingClientRect().top;
       if (top > side.clientHeight - 60) side.scrollTop = top - side.clientHeight / 3;

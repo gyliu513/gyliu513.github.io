@@ -1,8 +1,8 @@
 ---
 layout: default
 ---
-<div class="docs-layout">
-{%- include post-sidebar.html -%}
+<div class="docs-layout{% if page.sidebar == false %} no-sidebar{% endif %}">
+{%- unless page.sidebar == false -%}{%- include post-sidebar.html -%}{%- endunless -%}
 <div class="docs-main">
 <article class="post">
 
@@ -16,7 +16,7 @@ layout: default
 
 </article>
 </div>
-{%- include post-toc.html -%}
+{%- unless page.sidebar == false -%}{%- include post-toc.html -%}{%- endunless -%}
 </div>
 
 <!-- Made with Bob -->
