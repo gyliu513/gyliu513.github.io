@@ -1,4 +1,4 @@
-// Waline comment server for https://gyliu513.github.io
+// Waline comment server for https://gyliu.dev
 // Creates the Waline tables on first start (idempotent), then serves the API.
 const { Pool } = require('pg');
 const Application = require('@waline/vercel');

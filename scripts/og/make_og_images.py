@@ -70,7 +70,7 @@ RULE_ON_DARK = (44, 50, 58)
 RULE_ON_TEAL = (52, 142, 151)
 
 AUTHOR = "Guangya Liu"
-SITE = "gyliu513.github.io"
+SITE = "gyliu.dev"
 FOOTER = f"{AUTHOR}  \u00b7  {SITE}"
 TAGLINE = "LLM inference \u00b7 AI infrastructure \u00b7 Observability"
 SERIES_PREFIX = "/llm-d-series/"
