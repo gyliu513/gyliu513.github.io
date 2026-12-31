@@ -1,0 +1,13 @@
+{
+  "name": "blog-comments",
+  "private": true,
+  "description": "Waline comment server for gyliu513.github.io",
+  "dependencies": {
+    "@waline/vercel": "1.45.0",
+    "pg": "8.23.1",
+    "esbuild": "0.25.10"
+  },
+  "scripts": {
+    "postinstall": "node fix-esm.cjs"
+  }
+}

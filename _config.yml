@@ -60,7 +60,13 @@ exclude:
     - vendor/
 
 comments:
-  provider: utterances
+  # waline: anonymous comments (nickname required, email optional) or sign-in.
+  # Server: Vercel project blog-comments (source in _waline/), data in Neon Postgres.
+  provider: waline
+  waline:
+    server_url: https://blog-comments-guangya-lius-projects.vercel.app
+    client_version: 3.18.0
+  # Previous provider, kept so it can be switched back; old threads stay in GitHub Issues.
   utterances:
     repo: gyliu513/gyliu513.github.io
     issue_term: pathname
