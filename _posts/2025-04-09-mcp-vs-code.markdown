@@ -4,6 +4,7 @@ title:  "Developer Quick Start with MCP Server in VS Code"
 date:   2025-04-09 08:17:10 -0400
 categories: jekyll update
 tag: VSCode
+tags: [mcp, developer-tools]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

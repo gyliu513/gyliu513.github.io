@@ -4,6 +4,7 @@ title:  "Think in Intents, Not APIs: MCP Architecture Patterns for AI-Centric Au
 date:   2025-06-10 08:17:10 -0400
 categories: jekyll update
 tag: MCP
+tags: [mcp, agents, ai-engineering]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

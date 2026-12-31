@@ -4,6 +4,7 @@ title:  "From Freedom to Reliability: Why Enterprise Products Stand on Open Sour
 date:   2025-10-16 08:17:10 -0400
 categories: jekyll update
 tag: [open-source]
+tags: [open-source, observability]
 ---
 
 > *“Open source lets you walk freely. Enterprise helps you run safely.”*

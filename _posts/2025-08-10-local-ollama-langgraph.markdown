@@ -4,6 +4,7 @@ title:  "Building a Local-First Multi-Agent System with LangGraph and Ollama"
 date:   2025-08-10 08:17:10 -0400
 categories: jekyll update
 tag: [LangGraph, ollama]
+tags: [langgraph, agents, llm-inference]
 ---
 
 # Building a Local-First Multi-Agent System with LangGraph and Ollama

@@ -4,6 +4,7 @@ title:  "Secure Your FastMCP Server: 3 Auth Patterns That Scale"
 date:   2025-08-12 08:17:10 -0400
 categories: jekyll update
 tag: [Auth, FastMCP]
+tags: [mcp, security]
 ---
 
 

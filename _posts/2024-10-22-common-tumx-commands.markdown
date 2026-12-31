@@ -4,6 +4,7 @@ title:  "Common Tmux Commands"
 date:   2024-11-06 08:17:10 -0400
 categories: jekyll update
 tag: tmux
+tags: [developer-tools, linux]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

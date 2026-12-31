@@ -4,6 +4,7 @@ title:  "Building Robust AI Agents with LangGraph: The Agentic Workflow Pattern"
 date:   2025-08-21 08:17:10 -0400
 categories: jekyll update
 tag: [Agentic, Workflow, LangGraph]
+tags: [langgraph, agents]
 ---
 
 In the rapidly evolving landscape of AI applications, creating agents that can solve complex problems through structured reasoning and dynamic adaptation has become increasingly important. This blog post explores the implementation of the **Agentic Workflow** pattern using LangGraph, a powerful framework for building stateful, multi-step AI applications.

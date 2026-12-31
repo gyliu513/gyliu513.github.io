@@ -4,6 +4,7 @@ title:  "Open Source Contribution: From Individual Impact to Strategic Business 
 date:   2025-04-27 08:17:10 -0400
 categories: jekyll update
 tag: Open Source
+tags: [open-source, community]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

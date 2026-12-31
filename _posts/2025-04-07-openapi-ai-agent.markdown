@@ -4,6 +4,7 @@ title:  "MCP: The OpenAPI for AI Agents"
 date:   2025-04-07 08:17:10 -0400
 categories: jekyll update
 tag: OpenAPI
+tags: [mcp, agents]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

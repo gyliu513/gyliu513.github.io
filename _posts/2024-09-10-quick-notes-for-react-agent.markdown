@@ -4,6 +4,7 @@ title:  "Quick Notes for React Agent"
 date:   2024-09-10 08:17:10 -0400
 categories: jekyll update
 tag: react
+tags: [agents, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

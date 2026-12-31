@@ -4,6 +4,7 @@ title:  "OpenTelemetry Collector Deep Dive"
 date:   2024-03-03 08:17:10 -0400
 categories: jekyll update
 tag: OpenTelemetry
+tags: [opentelemetry, observability, metrics, tracing]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

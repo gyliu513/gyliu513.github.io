@@ -4,6 +4,7 @@ title:  "LLM Observability Deep Dive"
 date:   2023-10-18 08:17:10 -0400
 categories: jekyll update
 tag: Observability
+tags: [observability, opentelemetry, tracing, metrics]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

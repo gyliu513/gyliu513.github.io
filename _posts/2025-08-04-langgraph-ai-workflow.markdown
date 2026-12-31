@@ -4,6 +4,7 @@ title:  "Design Smarter AI Workflows with LangGraph: State, Messages, Context, a
 date:   2025-08-04 08:17:10 -0400
 categories: jekyll update
 tag: LangGraph
+tags: [langgraph, agents, rag]
 ---
 
 LangGraph isn't just another workflow engine—it's a flexible, stateful, and intelligent system for managing complex AI flows. Whether you're building a chatbot, a multi-agent orchestration system, or a retrieval-augmented generator (RAG), LangGraph gives you tools to:

@@ -4,6 +4,7 @@ title:  "MCPB: The Future of MCP Bundles for AI-Native Applications"
 date:   2025-09-29 08:17:10 -0400
 categories: jekyll update
 tag: [mcpb, mcp]
+tags: [mcp, agents]
 ---
 
 ## Introduction

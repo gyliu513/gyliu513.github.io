@@ -4,6 +4,7 @@ title:  "Deep Dive into MCP Remote Server"
 date:   2025-04-23 08:17:10 -0400
 categories: jekyll update
 tag: MCP
+tags: [mcp, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

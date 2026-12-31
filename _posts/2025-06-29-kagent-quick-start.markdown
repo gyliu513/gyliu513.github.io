@@ -4,6 +4,7 @@ title:  "kagent quick start"
 date:   2025-06-29 08:17:10 -0400
 categories: jekyll update
 tag: MCP
+tags: [agents, kubernetes, cloud-native]
 ---
 
 # Getting Started with kagent: Your Gateway to Agentic AI in Cloud-Native Environments

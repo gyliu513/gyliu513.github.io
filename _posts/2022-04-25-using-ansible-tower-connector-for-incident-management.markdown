@@ -4,6 +4,7 @@ title:  "Using Ansible Tower Connector for Incident Management"
 date:   2022-04-25 15:17:10 -0400
 categories: jekyll update
 tag: Ansible
+tags: [monitoring, observability, ibm-cloud]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

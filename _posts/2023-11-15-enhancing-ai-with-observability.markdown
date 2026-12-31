@@ -4,6 +4,7 @@ title:  "Enhancing AI with Observability: Using OpenTelemetry in IBM Watsonx.ai 
 date:   2023-11-15 08:17:10 -0400
 categories: jekyll update
 tag: Watsonx
+tags: [observability, opentelemetry, tracing, ibm-cloud, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

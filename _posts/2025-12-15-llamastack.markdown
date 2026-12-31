@@ -4,6 +4,7 @@ title:  "Understanding Llama Stack: Building the Next Generation of AI Applicati
 date:   2025-12-15 08:17:10 -0400
 categories: jekyll update
 tag: [llamastack]
+tags: [llamastack, agents, ai-engineering]
 ---
 
 > Have you ever struggled with different APIs from different providers, needing to rewrite code when switching providers, or facing challenges migrating from development to production? Llama Stack solves these problems through a unified API layer and flexible Provider architecture.

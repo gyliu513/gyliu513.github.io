@@ -4,6 +4,7 @@ title:  "IBM Watsonx as a Custom Component for LangFlow"
 date:   2023-10-02 08:17:10 -0400
 categories: jekyll update
 tag: langflow
+tags: [langflow, ibm-cloud, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

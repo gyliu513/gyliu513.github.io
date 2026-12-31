@@ -4,6 +4,7 @@ title:  "Building Memory-Efficient AI Agents with Mem0"
 date:   2025-09-18 08:17:10 -0400
 categories: jekyll update
 tag: [Memory, mem0]
+tags: [agents, ai-engineering]
 ---
 
 > Make your agents feel “personal” without blowing up context windows or latency.  

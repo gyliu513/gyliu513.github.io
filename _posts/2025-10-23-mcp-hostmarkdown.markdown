@@ -4,6 +4,7 @@ title:  "Why Every Product Should Become an MCP Host: The Future of AI-Native So
 date:   2025-10-23 08:17:10 -0400
 categories: jekyll update
 tag: [AI-Native, MCP]
+tags: [mcp, agents]
 ---
 
 ## Introduction

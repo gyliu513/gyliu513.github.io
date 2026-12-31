@@ -4,6 +4,7 @@ title:  "Connect the Dots: How ChatGPT and Claude Are Opening Up to MCP Connecto
 date:   2025-10-13 08:17:10 -0400
 categories: jekyll update
 tag: [chatgpt, connector, mcp]
+tags: [mcp, openai, agents]
 ---
 
 The world of AI assistants is evolving fast, and a quiet revolution is happening right on your desktop. Both **ChatGPT** and **Claude** now support adding **connectors** powered by the **Model Context Protocol (MCP)**, letting users link their favorite AI directly to custom tools, APIs, or even secure on-prem systems.

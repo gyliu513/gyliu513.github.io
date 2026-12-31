@@ -4,6 +4,7 @@ title:  "Fixing the Invisible Wall: Making Your MCP Server Play Nice with AWS AL
 date:   2025-07-26 08:17:10 -0400
 categories: jekyll update
 tag: FastMCP
+tags: [mcp, containers, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

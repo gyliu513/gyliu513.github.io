@@ -4,6 +4,7 @@ title:  "OpenTelemetry Profiling with Elastic OTel Profiling Agent"
 date:   2024-05-07 08:17:10 -0400
 categories: jekyll update
 tag: OpenTelemetry
+tags: [opentelemetry, observability, monitoring]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

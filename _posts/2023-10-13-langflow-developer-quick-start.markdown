@@ -4,6 +4,7 @@ title:  "Langflow Developer Quick Start"
 date:   2023-10-13 08:17:10 -0400
 categories: jekyll update
 tag: langflow
+tags: [langflow, python, open-source]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

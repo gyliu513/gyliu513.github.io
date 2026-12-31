@@ -4,6 +4,7 @@ title:  "3 Factors for Successful Open Source Contributions"
 date:   2019-05-15 23:17:10 -0400
 categories: jekyll update
 tag: open source contributions
+tags: [open-source, community]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

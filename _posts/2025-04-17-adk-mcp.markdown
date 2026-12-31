@@ -4,6 +4,7 @@ title:  "Building Modular AI Agents with Google ADK and MCP"
 date:   2025-04-17 08:17:10 -0400
 categories: jekyll update
 tag: ADK
+tags: [mcp, agents, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

@@ -4,6 +4,7 @@ title:  "MCP Sampling: Architecture, Workflow, and Practical Guide"
 date:   2025-08-21 08:17:10 -0400
 categories: jekyll update
 tag: [MCP, Sampling]
+tags: [mcp, agents]
 ---
 
 ## Background

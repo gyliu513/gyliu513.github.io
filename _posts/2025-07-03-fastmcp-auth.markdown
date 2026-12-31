@@ -4,6 +4,7 @@ title:  "FastMCP Bearer Token Authentication: A Technical Deep Dive"
 date:   2025-07-03 08:17:10 -0400
 categories: jekyll update
 tag: FastMCP
+tags: [mcp, security, python]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

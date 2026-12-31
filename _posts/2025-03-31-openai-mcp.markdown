@@ -4,6 +4,7 @@ title:  "From OpenAI API Compatibility APIs to MCP-Compatible Agents: An Evoluti
 date:   2025-03-31 08:17:10 -0400
 categories: jekyll update
 tag: OpenAI
+tags: [mcp, openai, agents]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

@@ -2,73 +2,140 @@
 layout: default
 ---
 {%- comment -%}
-  Landing page: a short introduction, the llm-d Deep Dive series card, and the newest posts.
-  The series card reads only _data/llm_d_series.yml, which lists published articles only.
+  Home page, two columns:
+  - left: the "All posts" list (_includes/post-sidebar.html), sticky with its own scroll;
+    on narrow screens it collapses into a box above the feed;
+  - right: a one-line intro, a link to the llm-d Deep Dive series, and a feed of the
+    10 newest posts, each with a short preview, reading time, tags and a "Read more" link.
+
+  Preview extraction (no plugins, Liquid only): the rendered post is split on "</p>". In each
+  piece, the text after its "<p>" is one paragraph. A paragraph is kept only if:
+  - its "<p>" has no attributes (drops the generated series header line);
+  - it is top level: the "<p>" starts a line, so paragraphs indented inside blockquotes,
+    list items and the series nav are dropped. The one exception is the series
+    "In one sentence:" line, which is kept without its label;
+  - it has no image and real text, is not a "Table of Contents" (doctoc) line, and does not
+    end with ":" (a lead-in to a list or code).
+  Headings, code blocks and tables are never "<p>" paragraphs, so they never appear.
+  Paragraphs are added whole (formatting kept) up to 3 paragraphs and about 120 words; if the
+  first one alone is longer, it is shown as plain text cut to 120 words. If nothing is found,
+  post.description is used.
 {%- endcomment -%}
 {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-<div class="home">
+{%- assign max_words = 120 -%}
+{%- assign series = site.data.llm_d_series -%}
+<div class="docs-layout home-layout">
+{%- include post-sidebar.html title="All posts" -%}
+<div class="docs-main home-main">
+  <h1 class="sr-only">{{ site.title | escape }}</h1>
 
-  <section class="home-hero" aria-label="Introduction">
-    <img class="home-avatar" src="{{ '/images/avatar.png' | relative_url }}" alt="Guangya Liu" width="112" height="112">
-    <div class="home-hero-text">
-      <h1 class="home-name">{{ site.title | escape }}</h1>
-      <p class="home-role">Executive Director, AI Infrastructure at JPMorganChase · llm-d SIG Observability lead</p>
-      <p class="home-intro">I write about how LLM inference systems actually work: routing, KV cache, scheduling and observability, mostly through llm-d and vLLM.</p>
-      <ul class="home-links">
-        <li><a href="https://github.com/{{ site.github_username }}" rel="me">
-          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/guangya-liu-ibm/" rel="me">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a></li>
-        <li><a href="https://gyliu513.medium.com/" rel="me">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="6.75" cy="12" rx="6.75" ry="6.75"/><ellipse cx="17.55" cy="12" rx="3.4" ry="6.4"/><ellipse cx="22.6" cy="12" rx="1.2" ry="5.8"/></svg>Medium</a></li>
-        <li><a href="https://twitter.com/{{ site.twitter_username }}" rel="me">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X</a></li>
-        <li><a href="{{ '/feed.xml' | relative_url }}">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg>RSS</a></li>
-        <li><a href="{{ '/about/' | relative_url }}">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2.25c-3 0-9 1.5-9 4.5V21h18v-2.25c0-3-6-4.5-9-4.5z"/></svg>About</a></li>
-      </ul>
-    </div>
+  <section class="home-top" aria-label="About this blog">
+    <p class="home-tagline">Notes on LLM inference, AI infrastructure and observability.</p>
+    {%- if series and series.articles and series.articles.size > 0 -%}
+    {%- assign count = series.articles | size %}
+    <a class="home-series-link" href="{{ series.home | default: '/llm-d-series/' | relative_url }}">
+      <span class="home-series-name">{{ series.series | default: "llm-d Deep Dive" | escape }} series</span>
+      <span class="home-series-count">{{ count }} {% if count == 1 %}article{% else %}articles{% endif %}</span>
+      <span aria-hidden="true">→</span>
+    </a>
+    {%- endif %}
   </section>
 
-  {%- assign series = site.data.llm_d_series -%}
-  {%- if series and series.articles and series.articles.size > 0 -%}
-  {%- assign latest = series.articles | sort: "published_at" | last -%}
-  {%- assign count = series.articles | size %}
-  <section class="home-series" aria-labelledby="home-series-title">
-    <p class="home-kicker">Featured series</p>
-    <h2 class="home-series-title" id="home-series-title"><a href="{{ series.home | relative_url }}">{{ series.series | default: "llm-d Deep Dive" | escape }}</a></h2>
-    <p class="home-series-pitch">A guided tour of how llm-d serves LLMs, from the gateway to the KV cache.</p>
-    <p class="home-series-meta">{{ count }} {% if count == 1 %}article{% else %}articles{% endif %} published so far</p>
-    <p class="home-series-latest">
-      <span class="home-series-label">Latest</span>
-      <a href="{{ latest.url | relative_url }}">{% if latest.id != "intro" %}<span class="home-series-id">{{ latest.id }}</span> {% endif %}{{ latest.title | escape }}</a>
-      <span class="home-series-date">{{ latest.published_at | date: date_format }}</span>
-    </p>
-    <p class="home-series-cta"><a href="{{ series.home | relative_url }}">Start reading →</a></p>
-  </section>
-  {%- endif %}
+  <section class="home-feed" aria-label="Latest posts">
+    {%- for post in site.posts limit: 10 %}
+    {%- assign words = post.content | strip_html | number_of_words -%}
+    {%- assign minutes = words | divided_by: 200.0 | ceil -%}
+    {%- if minutes < 1 -%}{%- assign minutes = 1 -%}{%- endif -%}
 
-  <section class="home-posts" aria-labelledby="home-posts-title">
-    <h2 class="home-section-title" id="home-posts-title">Latest posts</h2>
-    <ul class="post-index">
-      {%- for post in site.posts limit: 10 %}
-      <li class="post-index-item">
-        <time class="post-index-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
-        <h3 class="post-index-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-        {%- if post.description %}
-        <p class="post-index-summary">{{ post.description | strip_html | escape }}</p>
-        {%- else %}
-        {%- assign summary = post.excerpt | strip_html | normalize_whitespace | truncatewords: 32 -%}
-        {%- if summary != "" %}
-        <p class="post-index-summary">{{ summary }}</p>
+    {%- assign preview = "" -%}
+    {%- assign pwords = 0 -%}
+    {%- assign pcount = 0 -%}
+    {%- assign chunks = post.content | split: "</p>" -%}
+    {%- for chunk in chunks -%}
+      {%- unless chunk contains "<p>" -%}{%- continue -%}{%- endunless -%}
+      {%- assign parts = chunk | split: "<p>" -%}
+      {%- if parts.size != 2 -%}{%- continue -%}{%- endif -%}
+      {%- assign before = parts.first -%}
+      {%- assign body = parts.last | strip -%}
+      {%- assign text = body | strip_html | strip -%}
+      {%- if text == "" or body contains "<img" -%}{%- continue -%}{%- endif -%}
+      {%- assign toc_label = text | slice: 0, 17 -%}
+      {%- if toc_label == "Table of Contents" -%}{%- continue -%}{%- endif -%}
+
+      {%- assign label = text | slice: 0, 16 -%}
+      {%- if label == "In one sentence:" -%}
+        {%- assign body = body | remove_first: "In one sentence:" | strip -%}
+        {%- assign text = text | remove_first: "In one sentence:" | strip -%}
+        {%- comment -%}
+          The line continues the label in lower case ("In one sentence: change the ..."), so
+          capitalize its first letter, unless the first word is a name kept lower case
+          (llm-d) or has capitals of its own (vLLM).
+        {%- endcomment -%}
+        {%- assign first_word = text | split: " " | first -%}
+        {%- assign first_word_lc = first_word | downcase -%}
+        {%- assign first_body_char = body | slice: 0, 1 -%}
+        {%- assign first_text_char = text | slice: 0, 1 -%}
+        {%- if first_word == first_word_lc and first_body_char == first_text_char -%}
+          {%- unless first_word contains "-" -%}
+            {%- assign rest = body | slice: 1, body.size -%}
+            {%- assign body = first_body_char | upcase | append: rest -%}
+            {%- assign rest = text | slice: 1, text.size -%}
+            {%- assign text = first_text_char | upcase | append: rest -%}
+          {%- endunless -%}
+        {%- endif -%}
+      {%- else -%}
+        {%- comment -%} Top level only: the "<p>" must open the content or start a line. {%- endcomment -%}
+        {%- if before != "" -%}
+          {%- assign last_char = before | slice: -1, 1 | newline_to_br -%}
+          {%- unless last_char contains "<br" -%}{%- continue -%}{%- endunless -%}
+        {%- endif -%}
+        {%- assign end_char = text | slice: -1, 1 -%}
+        {%- if end_char == ":" -%}{%- continue -%}{%- endif -%}
+      {%- endif -%}
+
+      {%- assign n = text | number_of_words -%}
+      {%- assign total = pwords | plus: n -%}
+      {%- if total > max_words -%}
+        {%- if pcount == 0 -%}
+          {%- assign preview = text | truncatewords: max_words | prepend: "<p>" | append: "</p>" -%}
+          {%- assign pcount = 1 -%}
+        {%- endif -%}
+        {%- break -%}
+      {%- endif -%}
+      {%- assign preview = preview | append: "<p>" | append: body | append: "</p>" -%}
+      {%- assign pwords = total -%}
+      {%- assign pcount = pcount | plus: 1 -%}
+      {%- if pcount >= 3 -%}{%- break -%}{%- endif -%}
+    {%- endfor -%}
+    {%- if preview == "" and post.description -%}
+      {%- assign preview = post.description | strip_html | escape | prepend: "<p>" | append: "</p>" -%}
+    {%- endif %}
+    <article class="feed-item">
+      <h2 class="feed-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p class="feed-meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
+        <span aria-hidden="true">·</span>
+        <span>{{ minutes }} min read</span>
+      </p>
+      {%- if preview != "" %}
+      <div class="feed-preview">{{ preview }}</div>
+      {%- endif %}
+      <div class="feed-footer">
+        {%- if post.tags and post.tags.size > 0 %}
+        <div class="feed-tags">
+          <span class="feed-tags-label">Tags:</span>
+          {%- for tag in post.tags %}
+          <a class="tag-chip" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>
+          {%- endfor %}
+        </div>
         {%- endif %}
-        {%- endif %}
-      </li>
-      {%- endfor %}
-    </ul>
-    <p class="home-more"><a href="{{ '/archive/' | relative_url }}">All posts →</a></p>
+        <a class="feed-more" href="{{ post.url | relative_url }}" aria-label="Read more: {{ post.title | escape }}">Read more →</a>
+      </div>
+    </article>
+    {%- endfor %}
+    <p class="feed-older"><a href="{{ '/archive/' | relative_url }}">Older posts →</a></p>
   </section>
 
   {{ content }}
+</div>
 </div>

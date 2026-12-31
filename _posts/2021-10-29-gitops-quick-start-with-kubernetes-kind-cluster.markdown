@@ -4,6 +4,7 @@ title:  "GitOps Quick Start with Kubernetes KIND Cluster"
 date:   2021-10-29 23:17:10 -0400
 categories: jekyll update
 tag: gitops Kubernetes KIND
+tags: [gitops, kubernetes, cloud-native]
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
