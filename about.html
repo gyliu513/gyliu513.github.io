@@ -1,0 +1,151 @@
+---
+layout: default
+title: About
+permalink: /about/
+wide: true
+description: "Guangya Liu: Executive Director, AI Infrastructure at JPMorganChase, llm-d SIG Observability lead, open-source maintainer and IBM Master Inventor."
+---
+<style>
+.about{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--font-sans);overflow-x:clip}
+.about a{color:var(--teal)}
+.about .band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.about .wrap{max-width:1040px;margin:0 auto}
+.about .hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.about h1{font-weight:800;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 10px}
+.about .role{font-size:20px;font-weight:600;margin:0 0 18px}
+.about .lede{font-size:18px;max-width:62ch;margin:0 0 18px}
+.about .links{display:flex;flex-wrap:wrap;gap:10px}
+.about .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.about .facts{background:var(--paper);border-radius:14px;padding:22px}
+.about .fact{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.about .fact:last-child{border:0}
+.about .fact b{font-size:38px;font-weight:800;color:var(--teal);line-height:1;flex:none;min-width:2.6em}
+.about .fact span{color:var(--muted)}
+.about h2{font-size:26px;font-weight:800;margin:0 0 14px;line-height:1.15}
+.about .paper{background:var(--paper)}
+.about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.about .card h3{margin:0 0 6px;font-size:18px}.about .card h3 a{color:var(--ink);text-decoration-color:var(--teal);text-underline-offset:3px}.about .card h3 a::after{content:" ↗";color:var(--teal);font-size:.85em}
+.about .card p{margin:0;color:var(--muted)}
+.about .card .tag{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--claret)}
+.about .tl{list-style:none;margin:0;padding:0}
+.about .tl li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
+.about .tl time{font-weight:600;color:var(--teal);font-variant-numeric:tabular-nums}
+.about .tl h3{margin:0;font-size:17px}.about .tl p{margin:2px 0 0;color:var(--muted)}
+.about .bar{height:8px;border-radius:4px;background:var(--teal);margin-top:8px;opacity:.85}
+.about .talks li{margin:8px 0}
+.about .talklist{list-style:none;margin:0;padding:0}.about .talklist li{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:12px 0;border-top:1px solid var(--rule)}.about .talklist .yr{font-weight:600;color:var(--teal);font-variant-numeric:tabular-nums}.about .talklist h3{margin:0;font-size:16.5px}.about .talklist p{margin:2px 0 0;color:var(--muted);font-size:15px}.about .talklist .lk{display:flex;gap:12px;white-space:nowrap;font-size:15px;font-weight:600}@media(max-width:600px){.about .talklist li{grid-template-columns:3em minmax(0,1fr)}.about .talklist .lk{grid-column:2}}
+.about .note{font-size:14px;color:var(--muted);border-top:1px solid var(--rule);padding-top:14px;margin-top:22px}
+@media(max-width:720px){.about .hero{grid-template-columns:1fr}.about .tl li{grid-template-columns:1fr;gap:2px}}
+.about{--paper:var(--bg-soft);--teal:var(--accent);--claret:var(--accent);max-width:1040px;margin:0 auto}
+.about .band{padding:clamp(22px,3vw,36px) clamp(16px,3vw,36px);border-radius:14px;margin-bottom:16px}
+.about header.band{padding-top:8px}
+</style>
+<div class="about">
+<header class="band">
+<div class="wrap hero">
+  <div>
+    <h1>Guangya Liu</h1>
+    <p class="role">Executive Director, AI Infrastructure at JPMorganChase</p>
+    <p class="lede">I'm an engineering leader and architect working on AI inference, AI infrastructure, cloud platforms, observability and large-scale distributed systems. I've spent about two decades building open source infrastructure, from grid scheduling and OpenStack to Apache Mesos, Kubernetes and now LLM serving with llm-d and vLLM.</p>
+    <p class="lede">This blog is where I write down how these systems actually work, most recently the <a href="/llm-d-series/">llm-d Deep Dive</a> series.</p>
+    <nav class="links" aria-label="Elsewhere">
+      <a href="https://github.com/gyliu513">GitHub</a>
+      <a href="https://www.linkedin.com/in/guangya-liu-ibm/">LinkedIn</a>
+      <a href="https://medium.com/@gyliu513">Medium</a>
+      <a href="https://twitter.com/gyliu513">X / Twitter</a>
+      <a href="https://scholar.google.com/citations?user=jGolOvcAAAAJ&amp;hl=en">Google Scholar</a>
+    </nav>
+  </div>
+  <div class="facts" aria-label="At a glance">
+    <div class="fact"><b>40+</b><span>patents (<a href="https://scholar.google.com/citations?user=jGolOvcAAAAJ&amp;hl=en">Google Scholar</a>)</span></div>
+    <div class="fact"><b>IBM</b><span>Master Inventor (2025)</span></div>
+    <div class="fact"><b>5</b><span>open source maintainer roles: OpenTelemetry, Apache Mesos, Istio, Cluster API, OpenStack</span></div>
+    <div class="fact"><b>llm-d</b><span>SIG Observability lead</span></div>
+  </div>
+</div>
+</header>
+
+<section class="band paper">
+<div class="wrap">
+  <h2>What I work on now</h2>
+  <div class="cols">
+    <div class="card"><h3>Inference serving</h3><p>Request routing, KV-cache-aware scheduling, autoscaling on signals that matter, and observability for LLM inference.</p></div>
+    <div class="card"><h3>GPU platforms</h3><p>Scheduling and quota for shared GPU fleets, and the Kubernetes layer underneath: operators, controllers, nodes and runtimes.</p></div>
+    <div class="card"><h3>Observability for AI</h3><p>End-to-end tracing and metrics for LLM serving and AI agents, built on OpenTelemetry.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+  <h2>Open source</h2>
+  <div class="cols">
+    <div class="card"><h3><a href="https://github.com/llm-d/llm-d">llm-d</a></h3><p>Distributed LLM inference on Kubernetes and beyond. I lead SIG Observability: tracing, metrics and dashboards across the gateway, router, KV cache and vLLM.</p><span class="tag">SIG Observability lead</span></div>
+    <div class="card"><h3><a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/">OpenTelemetry GenAI</a></h3><p>Helped set the GenAI and AI agent semantic conventions with Microsoft, Traceloop and Honeycomb; contributed OpenLLMetry instrumentation for MCP, LangChain, the OpenAI Agents SDK and watsonx.ai.</p><span class="tag">GenAI semconv approver, 2025 to 2026</span></div>
+    <div class="card"><h3><a href="https://github.com/ogx-ai/ogx">Llama Stack (OGX)</a></h3><p>At Red Hat, worked on the open Responses API support and end-to-end observability.</p><span class="tag">2025 to 2026</span></div>
+    <div class="card"><h3><a href="https://mesos.apache.org/">Apache Mesos</a></h3><p>Allocator performance and the first release of persistent volume support.</p><span class="tag">Committer and PMC member, 2016 to 2025</span></div>
+    <div class="card"><h3><a href="https://istio.io/">Istio</a></h3><p>Service mesh work during the IBM Cloud Private years.</p><span class="tag">Maintainer, 2017 to 2019</span></div>
+    <div class="card"><h3><a href="https://github.com/kubernetes-sigs/cluster-api-provider-ibmcloud">Cluster API Provider IBM Cloud</a></h3><p>Kubernetes cluster lifecycle management on IBM Cloud.</p><span class="tag">Creator and maintainer, 2019 to 2023</span></div>
+    <div class="card"><h3><a href="https://github.com/IBM/operand-deployment-lifecycle-manager">Operand Deployment Lifecycle Manager</a></h3><p>Started this operator that installs and manages other operators; adopted across IBM Automation products.</p><span class="tag">Creator</span></div>
+    <div class="card"><h3><a href="https://github.com/instana/mcp-instana">Instana MCP server</a></h3><p>Started the MCP server that lets people query their observability data from AI assistants.</p><span class="tag">Creator</span></div>
+    <div class="card"><h3><a href="https://docs.openstack.org/magnum/latest/">OpenStack Magnum</a></h3><p>Led the Kubernetes and Mesos integration in OpenStack's container service.</p><span class="tag">Core member, 2015 to 2017</span></div>
+  </div>
+</div>
+</section>
+
+<section class="band paper">
+<div class="wrap">
+  <h2>Career</h2>
+  <ol class="tl">
+    <li><time>2026 to now</time><div><h3>JPMorganChase, Executive Director, AI Infrastructure</h3><p>Architecture and global engineering execution for AI infrastructure platform optimization.</p></div></li>
+    <li><time>2025 to 2026</time><div><h3>Red Hat, Senior Principal Software Engineer</h3><p>Llama Stack (OGX): open Responses API support and end-to-end observability.</p></div></li>
+    <li><time>2018 to 2025</time><div><h3>IBM, Senior Technical Staff Member</h3><p>Led architecture and global engineering for IBM Instana: scalability, infrastructure modernization, LLM observability, MCP and AI agents. Before that, IBM Cloud Pak for Watson AIOps and Multicloud Management (multi-cluster lifecycle, GitOps deployment, operator patterns) and IBM Cloud Private with Kubernetes, Federation, Istio and Knative.</p></div></li>
+    <li><time>2012 to 2018</time><div><h3>IBM, OpenStack and DC/OS</h3><p>OpenStack Nova integration with the EGO scheduler, then IBM Conductor for Containers, built on Kubernetes, Mesos and Docker Swarm before Kubernetes matured.</p></div></li>
+    <li><time>2006 to 2012</time><div><h3>Platform Symphony, EGO and ISF</h3><p>Enterprise grid and cloud products: the EGO resource manager, the Symphony SOA platform and the ISF private cloud.</p></div></li>
+  </ol>
+</div>
+</section>
+
+<section class="band paper">
+<div class="wrap">
+  <h2>Talks</h2>
+  <ul class="talklist">
+    <li><span class="yr">2026</span><div><h3>Seeing Inside LLM Inference: Observability and Cost Visibility for llm-d on Kubernetes</h3><p>KubeCon + CloudNativeCon North America, Salt Lake City (Cloud Native Theater) · with Nili Guy (IBM)</p></div><span class="lk"><a href="https://www.youtube.com/watch?v=68m9PQsSvyE">Video</a></span></li>
+    <li><span class="yr">2026</span><div><h3>llm-d Observability: Observing LLM Inference at Scale on Kubernetes</h3><p>KubeCon NA co-located Observability Day and Cloud Native AI + Inference Day, Salt Lake City · with Nicole Xin (Google)</p></div><span class="lk"><a href="https://sessionize.com/download/ikyatirimolge~JqvD9gTir77ccpxEiKJhNu.pdf~seeing-through-the-stack_-end-to-end-observability-for-llm-d-kubecon-na-2026.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=kFykRUPpOqU">Video</a></span></li>
+    <li><span class="yr">2026</span><div><h3>From Tools To Platforms: MCP Patterns for Building Open Agent Ecosystems</h3><p>Open Source Summit North America</p></div><span class="lk"><a href="https://hosted-files.sched.co/osselcna2026/16/From%20Tools%20to%20Platforms.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=nNO8kD6pfM0">Video</a></span></li>
+    <li><span class="yr">2025</span><div><h3>Deep Dive To AI Agent Observability</h3><p>KubeCon + CloudNativeCon Europe, London · with Karthik Kalyanaraman (Langtrace AI)</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccnceu2025/f5/Deep%20Dive%20to%20AI%20Agent%20Observability.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=1B9WZ6H0cn4">Video</a></span></li>
+    <li><span class="yr">2025</span><div><h3>The Road to Use OpenTelemetry for LLM Observability</h3><p>Linux Foundation Member Summit · with Hiten Gupta (IBM)</p></div><span class="lk"></span></li>
+    <li><span class="yr">2024</span><div><h3>Observability for Large Language Models with OpenTelemetry</h3><p>OSA CON · with Nir Gazit (Traceloop)</p></div><span class="lk"><a href="https://osacon.io/slides/2024/Observability-for-Large-Language-Models-with-OpenTelemetry.pdf">Slides</a> <a href="https://youtu.be/r2bLtcHoqpA">Video</a></span></li>
+    <li><span class="yr">2024</span><div><h3>Examining the Principles of Observability and Its Relevance in LLM Applications</h3><p>AI_dev Europe, Paris · with Jean Detoeuf (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/aideveu24/03/LLM%20Observability.pptx">Slides</a> <a href="https://www.youtube.com/watch?v=ZCi6H9qTSK8">Video</a></span></li>
+    <li><span class="yr">2024</span><div><h3>Empowering the GitOps Future with AI</h3><p>GitOpsCon North America, Seattle</p></div><span class="lk"><a href="https://hosted-files.sched.co/gitopsconna2024/06/Empowering%20the%20GitOps%20Future%20with%20AI.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=AyylmyfQYh0">Video</a></span></li>
+    <li><span class="yr">2021</span><div><h3>Kubernetes Provider IBM Cloud Project Overview and Deep Dive</h3><p>KubeCon + CloudNativeCon + Open Source Summit China (virtual) · with Sahdev Zala, WenTao Zhang, Emma Yang (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccncosschn21/ac/Cluster_API_Provider_IBM_Cloud_HyperShift_Dec_10_WentaoZhang.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=ieiLpTIS6YM">Video</a></span></li>
+    <li><span class="yr">2021</span><div><h3>Beyond Infra/Service Provision: The Crossplane Essentials and Adoption</h3><p>KubeCon + CloudNativeCon + Open Source Summit China (virtual) · with Ying Mo (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccncosschn21/13/KubeCon-China-2021-Crossplane.pdf">Slides</a></span></li>
+    <li><span class="yr">2021</span><div><h3>Kubernetes Cloud Provider IBM Project Overview and Deep Dive</h3><p>KubeCon + CloudNativeCon North America, Los Angeles · with Sahdev Zala, Richard Theis, Brad Topol (IBM)</p></div><span class="lk"><a href="https://www.youtube.com/watch?v=UxxK3hNVGYU">Video</a></span></li>
+    <li><span class="yr">2019</span><div><h3>Istio Performance and Best Practices in Large Scale Kubernetes Cluster</h3><p>KubeCon + CloudNativeCon + Open Source Summit China, Shanghai · with Chun Lin Yang (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccncosschn19eng/b8/KubeCon-China-2019-ISTIO-Scalability.pdf">Slides</a> <a href="https://youtu.be/wzQtNaE15KI">Video</a></span></li>
+    <li><span class="yr">2019</span><div><h3>Intro: SIG IBMCloud</h3><p>KubeCon + CloudNativeCon + Open Source Summit China, Shanghai · with Brad Topol (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccncosschn19eng/b9/KubeCon-China-2019-SIG-IBMCloud.pdf">Slides</a> <a href="https://youtu.be/5W9YVsl8QHY">Video</a></span></li>
+    <li><span class="yr">2018</span><div><h3>Deep Dive: SIG IBMCloud</h3><p>KubeCon + CloudNativeCon China, Shanghai · with Sahdev Zala (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccncchina2018english/fb/IBMCloudSIG-KubeConShanghai18-Sahdev-GunagYa-DeepDive.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=jzgyT63_Nss">Video</a></span></li>
+    <li><span class="yr">2018</span><div><h3>Cloud Native Application Management and Service Mesh Across Multi-Cloud</h3><p>KubeCon + CloudNativeCon China, Shanghai</p></div><span class="lk"><a href="https://hosted-files.sched.co/kccncchina2018english/47/multicloud.pptx">Slides</a></span></li>
+    <li><span class="yr">2018</span><div><h3>Not One Size Fits All: How to Size Kubernetes Clusters (BoF)</h3><p>LinuxCon + ContainerCon + CloudOpen China, Beijing · with Sahdev Zala (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/lc32018/25/LC3-June262018-SahdevZala-GuangYa.pdf">Slides</a></span></li>
+    <li><span class="yr">2017</span><div><h3>Mesos vs Kubernetes: What We Learned Working With Both From Chinese Customers</h3><p>MesosCon Asia, Beijing · with Yong Feng (IBM)</p></div><span class="lk"><a href="https://hosted-files.sched.co/mesosconasia2017/7a/MesosCon_Engagement-Container-Cloud.pdf">Slides</a> <a href="https://www.youtube.com/watch?v=XrfrsV4CNyc">Video</a></span></li>
+    <li><span class="yr">2016</span><div><h3>External Volume Support in Mesos Using Docker Volume Isolator</h3><p>MesosCon Asia, Hangzhou · with Gilbert Song, Jie Yu (Mesosphere)</p></div><span class="lk"><a href="https://www.slideshare.net/slideshow/docker-volumeisolatorinmesos-86800823/86800823">Slides</a> <a href="https://www.youtube.com/watch?v=opFjrCpks9U">Video</a></span></li>
+    <li><span class="yr">2014</span><div><h3>User Group Panel: India, Japan, China</h3><p>OpenStack Summit, Paris</p></div><span class="lk"></span></li>
+  </ul>
+  <p class="note" style="border:0;margin-top:10px">Teaching: guest hands-on session on Llama Stack and building production GenAI systems at San José State University.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+  <div>
+    <h2>Selected writing</h2>
+    <ul class="talks">
+      <li><a href="/llm-d-series/">llm-d Deep Dive</a>, a series on how llm-d serves LLMs, on this blog.</li>
+      <li><a href="https://llm-d.ai/blog/end-to-end-and-fine-grained-tracing-in-llm-d">Seeing Through the Stack: End-to-End and Fine-Grained Tracing in llm-d</a>, with Prateek Kumar (llm-d blog).</li>
+      <li><a href="https://opentelemetry.io/blog/2025/ai-agent-observability/">AI Agent Observability: Evolving Standards and Best Practices</a>, with Sujay Solomon (OpenTelemetry blog).</li>
+      <li><a href="/jekyll/update/2025/03/31/openai-mcp.html">From OpenAI-compatible APIs to MCP-compatible agents</a>, on this blog.</li>
+    </ul>
+  </div>
+</div>
+<div class="wrap note">Education: M.S. Software Engineering, Xi'an Jiaotong University; B.S. Computer Science, Chang'an University. Recognition: IBM Master Inventor; IBM Outstanding Technical Achievement Awards. Views on this blog are my own and do not represent my employer.</div>
+</section>
+</div>
