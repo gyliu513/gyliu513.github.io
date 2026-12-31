@@ -22,7 +22,29 @@ layout: default
     {{ content }}
   </div>
 
-  {%- if site.comments and site.comments.provider == 'utterances' -%}
+  {%- if site.comments and site.comments.provider == 'waline' -%}
+  {%- assign wl = site.comments.waline -%}
+  <section class="post-comments" aria-label="Comments">
+    <h2 class="post-comments-title">Comments</h2>
+    <link rel="stylesheet" href="https://unpkg.com/@waline/client@{{ wl.client_version }}/dist/waline.css">
+    <div id="waline"></div>
+    <script type="module">
+      import { init } from 'https://unpkg.com/@waline/client@{{ wl.client_version }}/dist/waline.js';
+      init({
+        el: '#waline',
+        serverURL: '{{ wl.server_url }}',
+        path: window.location.pathname,
+        dark: 'auto',
+        meta: ['nick', 'mail', 'link'],
+        requiredMeta: ['nick'],
+        login: 'enable',
+        reaction: false,
+        pageview: false,
+        comment: false,
+      });
+    </script>
+  </section>
+  {%- elsif site.comments and site.comments.provider == 'utterances' -%}
 <script src="https://utteranc.es/client.js"
         repo="{{ site.comments.utterances.repo }}"
         issue-term="{{ site.comments.utterances.issue_term | default: 'pathname' }}"
