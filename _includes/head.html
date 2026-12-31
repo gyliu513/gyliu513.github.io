@@ -2,9 +2,16 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- seo -%}
+  <meta name="color-scheme" content="light dark">
+  {%- include og-image.html -%}
+  {%- capture seo_tags -%}{%- seo -%}{%- endcapture -%}
+  {%- comment -%} og-image.html sets twitter:card summary_large_image; drop the seo tag's own card {%- endcomment -%}
+  {{ seo_tags | replace: '<meta name="twitter:card" content="summary" />', '' }}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: "%s" }}">
   <link rel="stylesheet" href="{{ "/assets/css/custom.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+  <link rel="stylesheet" href="{{ "/assets/css/theme.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+  <link rel="stylesheet" href="{{ "/assets/css/sidebar.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+  <link rel="stylesheet" href="{{ "/assets/css/home.css" | relative_url }}?v={{ site.time | date: "%s" }}">
   {%- feed_meta -%}
   {%- include analytics.html -%}
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
@@ -17,7 +24,7 @@
     document.addEventListener("DOMContentLoaded", function() {
       mermaid.initialize({
         startOnLoad: true,
-        theme: 'default',
+        theme: window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default',
         securityLevel: 'loose'
       });
     });

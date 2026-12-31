@@ -18,10 +18,11 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Guangya's Roadmap
+title: Guangya Liu
+tagline: LLM inference · AI infrastructure · Observability
 email: gyliu513@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Roadmap for Guangya
+  Notes on LLM inference, AI infrastructure and observability, from an engineer who builds them.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://gyliu513.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: gyliu513
@@ -29,6 +30,8 @@ github_username:  gyliu513
 webmaster_verifications:
   bing: F6FA6F817A73899797205CE68BC83D0F   # Bing Webmaster Tools ownership; keep
 goatcounter: gyliu513   # page views: https://gyliu513.goatcounter.com (private); see _includes/analytics.html
+
+timezone: UTC   # GitHub Pages builds in UTC; keeps local builds and post URLs the same
 
 # Build settings
 theme: minima
@@ -58,6 +61,7 @@ plugins:
 #   - vendor/ruby/
 exclude:
     - vendor/
+    - scripts/
 
 comments:
   # waline: anonymous comments (nickname required, email optional) or sign-in.
