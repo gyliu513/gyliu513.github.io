@@ -3,6 +3,33 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <script>
+    // Theme before first paint: the header toggle's saved choice (localStorage "theme"),
+    // else the system setting, which is also followed live until the reader picks one.
+    (function () {
+      var d = document.documentElement, sys = matchMedia('(prefers-color-scheme: dark)');
+      function apply(choice) {
+        if (choice !== 'light' && choice !== 'dark') choice = null;
+        d.dataset.theme = choice || (sys.matches ? 'dark' : 'light');
+        if (choice) d.dataset.themeChoice = choice; else delete d.dataset.themeChoice;
+        var next = d.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.querySelectorAll('.theme-toggle').forEach(function (b) {
+          b.setAttribute('aria-label', 'Switch to ' + next + ' theme'); b.title = 'Switch to ' + next + ' theme';
+        });
+      }
+      var saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      apply(saved);
+      d.classList.add('js');
+      sys.addEventListener('change', function () { apply(d.dataset.themeChoice); });
+      document.addEventListener('DOMContentLoaded', function () { apply(d.dataset.themeChoice); });
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest || !e.target.closest('.theme-toggle')) return;
+        var choice = d.dataset.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', choice); } catch (e2) {}
+        apply(choice);
+      });
+    })();
+  </script>
   {%- include og-image.html -%}
   {%- capture seo_tags -%}{%- seo -%}{%- endcapture -%}
   {%- comment -%} og-image.html sets twitter:card summary_large_image; drop the seo tag's own card {%- endcomment -%}
@@ -24,7 +51,7 @@
     document.addEventListener("DOMContentLoaded", function() {
       mermaid.initialize({
         startOnLoad: true,
-        theme: window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default',
+        theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default',
         securityLevel: 'loose'
       });
     });
