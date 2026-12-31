@@ -1,7 +1,7 @@
 {
   "name": "blog-comments",
   "private": true,
-  "description": "Waline comment server for gyliu513.github.io",
+  "description": "Waline comment server for gyliu.dev",
   "dependencies": {
     "@waline/vercel": "1.45.0",
     "pg": "8.23.1",
