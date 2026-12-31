@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="560" viewBox="0 0 1180 560">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t04f4-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t04f4-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t04f4-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t04f4-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t04f4-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 4: one prediction, two uses: scheduling scores and autoscaling signals</text>
+<rect x="40" y="200" width="200" height="110" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="140" y="248" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Predicted TTFT / TPOT</text>
+<text x="140" y="274" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">one pair per candidate pod</text>
+<text x="300" y="96" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Scheduling (every request)</text>
+<rect x="300" y="110" width="270" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="435.0" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">LatencyPredictionInfo</text>
+<text x="435.0" y="170" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">stored on the endpoint</text>
+<rect x="600" y="110" width="250" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="725.0" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">headroom</text>
+<text x="725.0" y="170" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">= SLO − predicted</text>
+<rect x="880" y="110" width="260" height="80" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1010.0" y="144" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2f4fd8" font-weight="bold" text-anchor="middle">filter / score / pick</text>
+<text x="1010.0" y="170" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">see M07</text>
+<line x1="572" y1="150" x2="596" y2="150" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#t04f4-data)"/>
+<line x1="852" y1="150" x2="876" y2="150" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#t04f4-data)"/>
+<path d="M242,230 L270,230 L270,150 L296,150" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#t04f4-data)"/>
+<text x="300" y="318" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Autoscaling (every 15 s)</text>
+<rect x="300" y="330" width="400" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="500" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">EPP histogram metrics</text>
+<text x="500" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1b1f2a" font-weight="normal" text-anchor="middle">llm_d_epp_request_predicted_ttft_seconds</text>
+<text x="500" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1b1f2a" font-weight="normal" text-anchor="middle">llm_d_epp_request_predicted_tpot_seconds</text>
+<rect x="740" y="330" width="400" height="100" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="940" y="360" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">Prometheus recording rules</text>
+<text x="940" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">s = max(P90 TTFT / 3 s, P90 TPOT / 0.1 s)</text>
+<text x="940" y="408" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">clamp to 2.0, then 45 s average</text>
+<rect x="740" y="450" width="400" height="70" rx="10" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="940" y="474" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b26a00" font-weight="bold" text-anchor="middle">KEDA ScaledObject</text>
+<text x="940" y="496" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">scale up if s &gt; 0.55, down if &lt; 0.40</text>
+<text x="940" y="514" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">hysteresis band in between</text>
+<rect x="1090" y="456" width="44" height="22" rx="5" fill="#fdf0dc"/><text x="1112" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="520" y="450" width="180" height="70" rx="10" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="610" y="478" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">HPA</text>
+<text x="610" y="502" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">replicas</text>
+<rect x="650" y="456" width="44" height="22" rx="5" fill="#fdf0dc"/><text x="672" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<path d="M242,280 L270,280 L270,380 L296,380" fill="none" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t04f4-ctl)"/>
+<line x1="702" y1="380" x2="736" y2="380" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t04f4-ctl)"/>
+<line x1="940" y1="432" x2="940" y2="446" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t04f4-ctl)"/>
+<line x1="738" y1="485" x2="704" y2="485" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#t04f4-ctl)"/>
+<text x="40" y="548" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">The 3 s / 100 ms SLOs are the guide's example values. KEDA and HPA are K8s-only; the Prometheus signal itself works anywhere</text>
+</svg>

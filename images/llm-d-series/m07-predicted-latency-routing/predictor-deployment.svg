@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m07f2-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m07f2-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m07f2-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m07f2-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m07f2-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: how the latency predictor is deployed and called</text>
+<rect x="40" y="200" width="150" height="90" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="115" y="238" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="middle">Proxy</text>
+<text x="115" y="264" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Envoy etc.</text>
+<rect x="240" y="80" width="890" height="400" rx="14" fill="#f5f7fa" stroke="#5b6475" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="262" y="108" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="bold" text-anchor="start">Sidecar mode: one EPP pod</text>
+<rect x="1070" y="92" width="44" height="22" rx="5" fill="#fdf0dc"/><text x="1092" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<rect x="262" y="128" width="340" height="330" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="432" y="162" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#2f4fd8" font-weight="bold" text-anchor="middle">EPP (llm-d-router)</text>
+<rect x="282" y="182" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="432" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">approx-prefix-cache-producer</text>
+<rect x="282" y="248" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="432" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">predicted-latency-producer</text>
+<rect x="282" y="314" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="432" y="345" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">filters / latency-scorer</text>
+<rect x="282" y="380" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fb0f0" stroke-width="1.5"/>
+<text x="432" y="411" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">weighted-random-picker</text>
+<rect x="780" y="128" width="330" height="120" rx="12" fill="#fdf0dc" stroke="#b26a00" stroke-width="2"/>
+<text x="945" y="160" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#b26a00" font-weight="bold" text-anchor="middle">training-server :8000</text>
+<text x="945" y="190" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Keeps bucketed samples, retrains</text>
+<text x="945" y="216" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">XGBoost: one TTFT and one TPOT model</text>
+<rect x="796" y="334" width="330" height="124" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<rect x="788" y="326" width="330" height="124" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<rect x="780" y="318" width="330" height="124" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="945" y="350" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#2f4fd8" font-weight="bold" text-anchor="middle">prediction-server-N :8001+</text>
+<text x="945" y="380" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Many workers, scales out</text>
+<text x="945" y="406" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Pulls the newest models, hot reload</text>
+<line x1="604" y1="350" x2="776" y2="350" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f2-data)"/>
+<text x="690" y="340" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="middle">bulk predict</text>
+<text x="690" y="370" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">one row per pod</text>
+<line x1="776" y1="412" x2="606" y2="412" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f2-data)"/>
+<text x="690" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="middle">TTFT / TPOT</text>
+<line x1="604" y1="188" x2="776" y2="188" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m07f2-ctl)"/>
+<text x="690" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">training samples</text>
+<text x="690" y="208" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">measured latency</text>
+<line x1="945" y1="250" x2="945" y2="314" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m07f2-ctl)"/>
+<text x="957" y="288" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">pull models</text>
+<rect x="240" y="540" width="890" height="100" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="262" y="568" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0f8a77" font-weight="bold" text-anchor="start">Model servers (vLLM / SGLang)</text>
+<rect x="560" y="556" width="120" height="68" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="620" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Pod 1</text>
+<text x="620" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">GPU</text>
+<rect x="700" y="556" width="120" height="68" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="760" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Pod 2</text>
+<text x="760" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">GPU</text>
+<rect x="840" y="556" width="120" height="68" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="900" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Pod 3</text>
+<text x="900" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">GPU</text>
+<rect x="980" y="556" width="120" height="68" rx="8" fill="#ffffff" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="1040" y="586" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0f8a77" font-weight="bold" text-anchor="middle">Pod 4</text>
+<text x="1040" y="608" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">GPU</text>
+<path d="M115,292 L115,590 L236,590" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f2-data)"/>
+<text x="127" y="450" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="start">request</text>
+<line x1="192" y1="245" x2="258" y2="245" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m07f2-ctl)"/>
+<text x="225" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b6475" font-weight="normal" text-anchor="middle">ext_proc</text>
+<line x1="432" y1="538" x2="432" y2="462" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m07f2-ctl)"/>
+<text x="444" y="508" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">metrics: KV usage, waiting, running</text>
+<rect x="40" y="657" width="44" height="22" rx="5" fill="#fdf0dc"/><text x="62" y="673" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#b26a00" font-weight="bold" text-anchor="middle">K8s</text>
+<text x="94" y="673" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Service mode: one Deployment + Service each for training and prediction</text>
+<text x="40" y="701" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1b1f2a" font-weight="normal" text-anchor="start">Without K8s: two uvicorn processes; EPP points at them via TRAINING_SERVER_URL / PREDICTION_SERVER_URL</text>
+<line x1="40" y1="736" x2="86" y2="736" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f2-data)"/>
+<text x="96" y="741" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Requests and predict calls</text>
+<line x1="317.20000000000005" y1="736" x2="363.20000000000005" y2="736" stroke="#5b6475" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#m07f2-ctl)"/>
+<text x="373.20000000000005" y="741" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Metrics, samples, model sync</text>
+</svg>

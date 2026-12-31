@@ -68,3 +68,15 @@ articles:
   part: Part 3 Core Components
   url: /llm-d-series/m06-kv-aware-routing/
   published_at: 2026-12-24 21:57:00 -0500
+- id: T04
+  title: Online latency prediction with gradient-boosted trees
+  type: Topic
+  part: Part 3 Core Components
+  url: /llm-d-series/t04-gbdt-latency-prediction/
+  published_at: 2026-12-30 22:10:00 -0500
+- id: M07
+  title: Predicted-latency routing
+  type: Main line
+  part: Part 3 Core Components
+  url: /llm-d-series/m07-predicted-latency-routing/
+  published_at: 2026-12-30 22:09:00 -0500

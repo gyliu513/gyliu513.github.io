@@ -142,7 +142,7 @@ Keep the logical components separate from how they are deployed. The EPP, the sc
 
 ## 5. Limitations and what comes next
 
-Prefix affinity and load balancing pull against each other. Sending every request with a given prefix to one instance can make that instance a hotspot; if one popular app's traffic all lands on a single GPU, a high hit rate does not save you. That is why the optimized-baseline filter has a saturation override and why precise routing also pairs an affinity filter with a load scorer. How to set the threshold and when to trade hit rate for balance are discussed in [M04](/llm-d-series/m04-router-epp/).
+Prefix affinity and load balancing pull against each other. Sending every request with a given prefix to one instance can make that instance a hotspot; if one popular app's traffic all lands on a single GPU, a high hit rate does not save you. That is why the optimized-baseline filter has a saturation override and why precise routing also pairs an affinity filter with a load scorer. How to set the threshold and when to trade hit rate for balance are discussed in [M04](/llm-d-series/m04-router-epp/) and [M07](/llm-d-series/m07-predicted-latency-routing/).
 
 Approximate prefix routing only remembers what it sent where; it does not know what an instance actually evicted, and under memory pressure its view drifts from reality. Precise routing fixes that at the cost of a render service and a ZMQ event stream. [T03](/llm-d-series/t03-prefix-hash-and-kv-events/) and M06 go through the trade-off.
 
@@ -239,6 +239,7 @@ Change a few parameters to see the pattern. Raise `--kv-cache-size` to 4096 so o
 | Which pod gets a request, and how is it scored? | [M04 Which pod gets the request: the Router and EPP](/llm-d-series/m04-router-epp/) |
 | How does one endpoint serve many models? | [M05 One endpoint, many models: the IPP](/llm-d-series/m05-payload-processor/) |
 | How do we know which pod caches which prefix? | [T03 Tokenizers, prefix hashing and ZMQ event streams](/llm-d-series/t03-prefix-hash-and-kv-events/), [M06 KV-cache-aware routing](/llm-d-series/m06-kv-aware-routing/) |
+| Can we predict latency first and route on the prediction? | [T04 Online latency prediction with gradient-boosted trees](/llm-d-series/t04-gbdt-latency-prediction/), [M07 Predicted-latency routing](/llm-d-series/m07-predicted-latency-routing/) |
 
 ## 9. Further reading
 

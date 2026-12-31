@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="670" viewBox="0 0 1180 670">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m07f3-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m07f3-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m07f3-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m07f3-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m07f3-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 3: the plugin pipelines of the two scheduling modes</text>
+<text x="40" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Mode 1: route on predicted latency only (SLO_AWARE=false, streamingMode: false)</text>
+<rect x="40" y="110" width="300" height="110" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="190" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="middle">approx-prefix-cache-producer</text>
+<text x="190" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="middle">predicted-latency-producer</text>
+<text x="190" y="184" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Prefix hit ratio, then</text>
+<text x="190" y="206" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">TTFT / TPOT per candidate pod</text>
+<rect x="380" y="110" width="240" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="500.0" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">loose-affinity-filter</text>
+<text x="500.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Prefer prefix hit ≥ 0.8;</text>
+<text x="500.0" y="200" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">let go if TTFT 5000 ms worse</text>
+<rect x="660" y="110" width="220" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="770.0" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">latency-scorer</text>
+<text x="770.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Score on headroom:</text>
+<text x="770.0" y="200" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">0.8 TTFT + 0.2 TPOT</text>
+<rect x="920" y="110" width="220" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1030.0" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="middle">weighted-random-picker</text>
+<text x="1030.0" y="178" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Weighted random</text>
+<text x="1030.0" y="200" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">pick by score</text>
+<line x1="342" y1="165" x2="376" y2="165" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<line x1="622" y1="165" x2="656" y2="165" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<line x1="882" y1="165" x2="916" y2="165" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<text x="40" y="264" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="bold" text-anchor="start">Mode 2: SLO-aware (SLO_AWARE=true, streamingMode: true, requests must set "stream": true)</text>
+<rect x="40" y="280" width="300" height="110" rx="10" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="190" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="middle">approx-prefix-cache-producer</text>
+<text x="190" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7a4cc2" font-weight="bold" text-anchor="middle">predicted-latency-producer</text>
+<text x="190" y="354" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Prefix hit ratio, then</text>
+<text x="190" y="376" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">TTFT / TPOT per candidate pod</text>
+<rect x="380" y="280" width="240" height="110" rx="10" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="500.0" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c2362f" font-weight="bold" text-anchor="middle">latency-slo-admitter</text>
+<text x="500.0" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">priority &lt; 0 and no pod</text>
+<text x="500.0" y="370" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">can meet the SLO: 429</text>
+<rect x="660" y="280" width="220" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="770.0" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="middle">strict-affinity-filter</text>
+<text x="770.0" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Prefer pods with</text>
+<text x="770.0" y="370" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">prefix hit ≥ 0.99</text>
+<rect x="920" y="280" width="220" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1030.0" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="middle">slo-headroom-tier-filter</text>
+<text x="1030.0" y="348" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Keep the meets-SLO tier 99%,</text>
+<text x="1030.0" y="370" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">explore the other 1%</text>
+<line x1="342" y1="335" x2="376" y2="335" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<line x1="622" y1="335" x2="656" y2="335" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<line x1="882" y1="335" x2="916" y2="335" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<rect x="380" y="448" width="240" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="500.0" y="482" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">loose-affinity-filter</text>
+<text x="500.0" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Prefer prefix hit ≥ 0.8;</text>
+<text x="500.0" y="538" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">let go if TTFT 5000 ms worse</text>
+<rect x="660" y="448" width="220" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="770.0" y="482" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#2f4fd8" font-weight="bold" text-anchor="middle">latency-scorer</text>
+<text x="770.0" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Score on headroom:</text>
+<text x="770.0" y="538" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">0.8 TTFT + 0.2 TPOT</text>
+<rect x="920" y="448" width="220" height="110" rx="10" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="1030.0" y="482" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2f4fd8" font-weight="bold" text-anchor="middle">weighted-random-picker</text>
+<text x="1030.0" y="516" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">Weighted random</text>
+<text x="1030.0" y="538" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1b1f2a" font-weight="normal" text-anchor="middle">pick by score</text>
+<path d="M1030,392 L1030,420 L500,420 L500,444" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<line x1="622" y1="503" x2="656" y2="503" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<line x1="882" y1="503" x2="916" y2="503" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f3-data)"/>
+<rect x="40" y="586" width="22" height="18" rx="4" fill="#efe7fb" stroke="#7a4cc2" stroke-width="2"/>
+<text x="72" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">DataProducer</text>
+<rect x="196" y="586" width="22" height="18" rx="4" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="228" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Admission</text>
+<rect x="328" y="586" width="22" height="18" rx="4" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="360" y="600" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Filter / Scorer / Picker</text>
+<text x="40" y="640" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">strict / loose are two instances of the same plugin, prefix-cache-affinity-filter, with different thresholds</text>
+</svg>
