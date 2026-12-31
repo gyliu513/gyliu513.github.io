@@ -122,7 +122,7 @@ That is why both the optimized-baseline and precise-prefix-cache-routing guides 
 
 The filter README adds one constraint that is easy to miss: with this filter in place, do not also add a weighted prefix scorer. Otherwise, after the gate opens up, the prefix scorer drags requests back to the hot pod and the gate stops working.
 
-`peakPrefillThroughput` depends on hardware and model. The default of 15928 tokens/s was measured for Qwen 32B on 2 × H100 (TP=2) as the prefill throughput of one 8192-token chunk; the precise routing guide uses 15926, measured with the [calibration script](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/recipes/router/calibration/README.md). Re-measure for another model or accelerator, or set `ttftSource` to `latencyPredictor` to use the latency predictor instead (see M07).
+`peakPrefillThroughput` depends on hardware and model. The default of 15928 tokens/s was measured for Qwen 32B on 2 × H100 (TP=2) as the prefill throughput of one 8192-token chunk; the precise routing guide uses 15926, measured with the [calibration script](https://github.com/llm-d/llm-d/blob/234d1c785fef0af582a1e0412ada6c8154b15899/guides/recipes/router/calibration/README.md). Re-measure for another model or accelerator, or set `ttftSource` to `latencyPredictor` to use the latency predictor instead (see [M07](/llm-d-series/m07-predicted-latency-routing/)).
 
 ### 3.4 EPP configuration for precise routing
 

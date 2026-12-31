@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="m07f1-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="m07f1-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="m07f1-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="m07f1-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="m07f1-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 1: same load metrics, very different latency</text>
+<text x="40" y="76" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="start">Numbers come from the T04 experiment: llm-d-latency-predictor trained on synthetic data; they show the trend only</text>
+<rect x="370" y="100" width="360" height="56" rx="12" fill="#e8edff" stroke="#2f4fd8" stroke-width="2"/>
+<text x="550" y="135" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2f4fd8" font-weight="bold" text-anchor="middle">New request: a 6000-token prompt</text>
+<path d="M470,158 L470,180 L275,180 L275,206" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f1-data)"/>
+<path d="M630,158 L630,180 L825,180 L825,206" fill="none" stroke="#2f4fd8" stroke-width="2.5" marker-end="url(#m07f1-data)"/>
+<rect x="60" y="210" width="430" height="220" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="275" y="245" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" font-weight="bold" text-anchor="middle">Pod A (vLLM)</text>
+<rect x="90" y="262" width="370" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="275" y="284" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8 running requests</text>
+<rect x="90" y="302" width="370" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="275" y="324" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">1 waiting request</text>
+<rect x="90" y="342" width="370" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="275" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">KV cache 35% used</text>
+<text x="275" y="410" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">0% prefix hit: prefill all 6000 tokens</text>
+<rect x="60" y="450" width="430" height="40" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="275" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">Load-based score: identical</text>
+<rect x="60" y="500" width="430" height="44" rx="8" fill="#fde8e6" stroke="#c2362f" stroke-width="2"/>
+<text x="275" y="528" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c2362f" font-weight="bold" text-anchor="middle">Predicted TTFT p90 ≈ 871 ms</text>
+<rect x="610" y="210" width="430" height="220" rx="12" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="825" y="245" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#0f8a77" font-weight="bold" text-anchor="middle">Pod B (vLLM)</text>
+<rect x="640" y="262" width="370" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="825" y="284" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">8 running requests</text>
+<rect x="640" y="302" width="370" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="825" y="324" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">1 waiting request</text>
+<rect x="640" y="342" width="370" height="32" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="825" y="364" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b1f2a" font-weight="normal" text-anchor="middle">KV cache 35% used</text>
+<text x="825" y="410" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7a4cc2" font-weight="bold" text-anchor="middle">90% prefix hit: prefill ~600 tokens</text>
+<rect x="610" y="450" width="430" height="40" rx="8" fill="#f5f7fa" stroke="#5b6475" stroke-width="2"/>
+<text x="825" y="476" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#5b6475" font-weight="normal" text-anchor="middle">Load-based score: identical</text>
+<rect x="610" y="500" width="430" height="44" rx="8" fill="#e0f4f0" stroke="#0f8a77" stroke-width="2"/>
+<text x="825" y="528" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#0f8a77" font-weight="bold" text-anchor="middle">Predicted TTFT p90 ≈ 236 ms</text>
+<text x="550" y="578" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="middle">Load metrics count requests; they ignore how expensive each one is and what the cache saves</text>
+</svg>

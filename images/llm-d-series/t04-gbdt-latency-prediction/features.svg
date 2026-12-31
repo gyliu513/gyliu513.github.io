@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="690" viewBox="0 0 1140 690">
+<rect width="100%" height="100%" rx="16" fill="#ffffff"/>
+<defs>
+<marker id="t04f2-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4fd8"/></marker>
+<marker id="t04f2-ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+<marker id="t04f2-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f8a77"/></marker>
+<marker id="t04f2-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b26a00"/></marker>
+<marker id="t04f2-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2362f"/></marker>
+</defs>
+<text x="40" y="48" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b1f2a" font-weight="bold" text-anchor="start">Figure 2: the features the TTFT and TPOT models actually use</text>
+<text x="40" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">TTFT model (13 columns)</text>
+<rect x="40" y="106" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">is_queued</text>
+<rect x="340" y="106" width="200" height="28" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="440" y="125" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">derived</text>
+<rect x="40" y="140" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">kv_cache_percentage</text>
+<rect x="340" y="140" width="200" height="28" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="440" y="159" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">model server metric</text>
+<rect x="40" y="174" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="193" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">input_token_length</text>
+<rect x="340" y="174" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="440" y="193" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">request itself</text>
+<rect x="40" y="208" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">num_request_waiting</text>
+<rect x="340" y="208" width="200" height="28" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="440" y="227" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">model server metric</text>
+<rect x="40" y="242" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">num_request_running</text>
+<rect x="340" y="242" width="200" height="28" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="440" y="261" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">model server metric</text>
+<rect x="40" y="276" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">prefill_tokens_in_flight</text>
+<rect x="340" y="276" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="440" y="295" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">EPP in-flight count</text>
+<rect x="40" y="310" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">decode_tokens_in_flight</text>
+<rect x="340" y="310" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="440" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">EPP in-flight count</text>
+<rect x="40" y="344" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="363" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">encoder_matched_size</text>
+<rect x="340" y="344" width="200" height="28" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="440" y="363" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" font-weight="normal" text-anchor="middle">cache match</text>
+<rect x="40" y="378" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">encoder_input_size</text>
+<rect x="340" y="378" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="440" y="397" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">request itself</text>
+<rect x="40" y="412" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">prefix_cache_score</text>
+<rect x="340" y="412" width="200" height="28" rx="6" fill="#efe7fb" stroke="#7a4cc2" stroke-width="1.5"/>
+<text x="440" y="431" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7a4cc2" font-weight="normal" text-anchor="middle">cache match</text>
+<rect x="40" y="446" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="465" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">effective_input_tokens</text>
+<rect x="340" y="446" width="200" height="28" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="440" y="465" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">derived</text>
+<rect x="40" y="480" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="499" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">prefill_score_bucket</text>
+<rect x="340" y="480" width="200" height="28" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="440" y="499" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">derived</text>
+<rect x="40" y="514" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="52" y="533" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">pod_type_cat</text>
+<rect x="340" y="514" width="200" height="28" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="440" y="533" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="normal" text-anchor="middle">pod role</text>
+<text x="600" y="92" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b1f2a" font-weight="bold" text-anchor="start">TPOT model (9 columns)</text>
+<rect x="600" y="106" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">is_queued</text>
+<rect x="900" y="106" width="200" height="28" rx="6" fill="#f5f7fa" stroke="#5b6475" stroke-width="1.5"/>
+<text x="1000" y="125" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5b6475" font-weight="normal" text-anchor="middle">derived</text>
+<rect x="600" y="140" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">kv_cache_percentage</text>
+<rect x="900" y="140" width="200" height="28" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="1000" y="159" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">model server metric</text>
+<rect x="600" y="174" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="193" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">input_token_length</text>
+<rect x="900" y="174" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="1000" y="193" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">request itself</text>
+<rect x="600" y="208" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">num_request_waiting</text>
+<rect x="900" y="208" width="200" height="28" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="1000" y="227" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">model server metric</text>
+<rect x="600" y="242" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">num_request_running</text>
+<rect x="900" y="242" width="200" height="28" rx="6" fill="#e0f4f0" stroke="#0f8a77" stroke-width="1.5"/>
+<text x="1000" y="261" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0f8a77" font-weight="normal" text-anchor="middle">model server metric</text>
+<rect x="600" y="276" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">prefill_tokens_in_flight</text>
+<rect x="900" y="276" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="1000" y="295" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">EPP in-flight count</text>
+<rect x="600" y="310" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">decode_tokens_in_flight</text>
+<rect x="900" y="310" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="1000" y="329" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">EPP in-flight count</text>
+<rect x="600" y="344" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="363" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">num_tokens_generated</text>
+<rect x="900" y="344" width="200" height="28" rx="6" fill="#e8edff" stroke="#2f4fd8" stroke-width="1.5"/>
+<text x="1000" y="363" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2f4fd8" font-weight="normal" text-anchor="middle">request itself</text>
+<rect x="600" y="378" width="290" height="28" rx="6" fill="#ffffff" stroke="#d5dae3" stroke-width="1.5"/>
+<text x="612" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#1b1f2a" font-weight="normal" text-anchor="start">pod_type_cat</text>
+<rect x="900" y="378" width="200" height="28" rx="6" fill="#fdf0dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="1000" y="397" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#b26a00" font-weight="normal" text-anchor="middle">pod role</text>
+<text x="40" y="578" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">effective_input_tokens = (1 − prefix_cache_score) × input_token_length</text>
+<text x="40" y="604" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">prefill_score_bucket: prefix hit split into 4 bins of 0.25, used as a categorical feature</text>
+<text x="40" y="630" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">is_queued = num_request_waiting &gt; 0; pod_type_cat ∈ {monolithic, prefill, decode}</text>
+<text x="40" y="656" font-family="-apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#5b6475" font-weight="normal" text-anchor="start">encoder_*: only non-zero for multimodal; tokens-in-flight and encoder groups can be disabled by env var</text>
+</svg>
